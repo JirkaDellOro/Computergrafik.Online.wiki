@@ -17,5 +17,32 @@
 - Bytegröße => ändern in MB , GB ,TB 
 
 
-# Unsicher 
--  Farbdarstellung - LCD / TFT 
+# Sitzung 25-04-2018
+
+## Vorläufige Struktur
+
+- Farbsysteme
+- Druck / Auflösung
+
+- Vektorgrafiken
+- Farbmischmodi 
+
+
+- Szenenaufbau 
+    - Objekt
+    - Licht
+    - Kamera 
+- 3D Modelling
+- 3D Animation
+- Texturen 
+- Shader 
+- Rendering
+
+
+- Bilddatenreduktion
+- Digitale Video
+
+Fehlende Themen  
+- Bits und Bytes
+- Elektronisches Bild
+- Pixelgrafik
