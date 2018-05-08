@@ -1,42 +1,29 @@
+# Bits und Bytes
+- Einführung
+- Analog  & Digitalisierung
+- Dezimal & Binärsystem + Hexadez.
+- Bits und Bytes 
+- Bytegröße => ändern in MB , GB ,TB 
+# Farbsysteme
+# Druck / Auflösung
 # Rastergrafik 
-
 - Rasterbildschirm
 - Farbtiefe Graustufen
 - Farbcode 
-- Fabrtiefe 16/24 Bit
+- Farbtiefe 16/24 Bit
 - indizierte Farben
 - Speicherbedarf
 - Zusammenfassung ( Auch bei Anderen ergänzen)
-
-# Bits und Bytes
-
-- Einführung
-- Analog  & Digitalisierung
--Dezimal & Binärsystem + Hexadez.
-- Bits und Bytes 
-- Bytegröße => ändern in MB , GB ,TB 
-
-
-## Vorläufige Struktur
-
-- Farbsysteme
-- Druck / Auflösung
-
-- Vektorgrafiken
-- Farbmischmodi 
-
-
-- Szenenaufbau 
-    - Objekt
-    - Licht
-    - Kamera 
-- 3D Modelling
-- 3D Animation
-- Texturen 
-- Shader 
-- Rendering
-
-
-- Bilddatenreduktion
-- Digitale Video
-
+# Farbmischmodi 
+# Vektorgrafiken
+# Szenenaufbau 
+- Objekt
+- Licht
+- Kamera 
+# 3D Modelling
+# 3D Animation
+# Texturen 
+# Shader 
+# Rendering
+# Bilddatenreduktion
+# Digitale Video
