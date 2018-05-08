@@ -42,7 +42,3 @@
 - Bilddatenreduktion
 - Digitale Video
 
-Fehlende Themen  
-- Bits und Bytes
-- Elektronisches Bild
-- Pixelgrafik
