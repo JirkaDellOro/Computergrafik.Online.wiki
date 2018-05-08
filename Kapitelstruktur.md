@@ -17,8 +17,6 @@
 - Bytegröße => ändern in MB , GB ,TB 
 
 
-# Sitzung 25-04-2018
-
 ## Vorläufige Struktur
 
 - Farbsysteme
