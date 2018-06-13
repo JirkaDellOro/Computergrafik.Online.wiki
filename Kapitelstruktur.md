@@ -23,7 +23,7 @@
 ## 3D Modelling
 ## 3D Animation
 ## Texturen 
-- Was sind Texturen?
+- Was sind Texturen? (Einführung)
 - Texturkoordinaten und UV-Mapping
 - Mip Mapping
 - Bump Mapping
