@@ -23,6 +23,12 @@
 ## 3D Modelling
 ## 3D Animation
 ## Texturen 
+- Was sind Texturen?
+- Texturkoordinaten und UV-Mapping
+- Mip Mapping
+- Bump Mapping
+- Displacement Mapping
+- Environment Mapping
 ## Shader 
 ## Rendering
 ## Bilddatenreduktion
