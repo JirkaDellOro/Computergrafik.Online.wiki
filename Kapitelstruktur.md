@@ -16,12 +16,27 @@
 - Zusammenfassung ( Auch bei Anderen ergänzen)
 ## Farbmischmodi 
 ## Vektorgrafiken
+- Einführung
+- Aufbau von Vektoren
+- Kurven
+- Eigenschaften
+- Transformationen
+- Verkettung
+- Rasterung von Vektorgrafiken
+- Vektorisieren von Rastergrafiken
+- Einsatz von Vektorgrafiken
+- Transformationen
 ## Szenenaufbau 
 - Objekt
 - Licht
 - Kamera 
 ## 3D Modelling
 ## 3D Animation
+- Einführung
+- Animationstechniken
+- Interpolationsmethoden
+- Kinematikmethoden
+- Partikelanimation
 ## Texturen 
 - Was sind Texturen? (Einführung)
 - Texturkoordinaten und UV-Mapping
