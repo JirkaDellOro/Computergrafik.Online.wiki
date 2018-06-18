@@ -5,6 +5,16 @@
 - Bits und Bytes 
 - Bytegröße => ändern in MB , GB ,TB 
 ## Farbsysteme
+- Was sind Farbsysteme?
+- Farbsehen
+- Additive Farbsysteme
+  - RGB-Farbsystem
+  - HSB-Farbsystem
+  - YUV-Farbsystem
+  - Websichere Farben
+- Subtraktive Farbsysteme
+  - CMYK-Farbsystem
+- LAB-Farbsystem
 ## Druck / Auflösung
 ## Rastergrafik 
 - Rasterbildschirm
