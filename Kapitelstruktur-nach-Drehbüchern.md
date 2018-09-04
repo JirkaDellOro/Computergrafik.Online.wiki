@@ -125,6 +125,18 @@
 - Sphärisches Environment-Mapping
 - Kubisches Environment-Mapping
 ## Shader 
+- Einführung
+- Vertex Shader
+- Vertex Shader - Interaktion
+- Geometry Shader
+- Pixel- / Fragment-Shader
+- Flat-Shading
+- Flat-Shading - Interaktion
+- Gouraud-Shading
+- Phong-Shading
+- Interaktion: Vergleich zwischen Flat-, Gouraud- und Phong-Shading
+- Toon-/Cell-Shading
+- Interaktion: Code-Beispiel 
 ## Rendering
 ## Bilddatenreduktion
 ## Digitale Video
