@@ -47,21 +47,26 @@
 - Speicherbedarf - Interaktion
 ## Farbmischmodi 
 - Farbmischmodi: Definition
- - Modus Halbtransparenz fehlt!!
+  - Modus Halbtransparenz fehlt!!
 - Unterschiede der Farbmischmodi: Erklärung
 - Unterschiede der Farbmischmodi: Interaktion
 - Histogramme - Erklärung
-## Vektorgrafiken
+## Vektorgrafik
 - Einführung
 - Aufbau von Vektoren
+- Aufbau von Vektoren - Interaktion
 - Kurven
-- Eigenschaften
+- Kurven - Interaktion
+- Eigenschaften (von was?)
+- Eigenschaften Interaktion
 - Transformationen
 - Verkettung
+- Verkettung - Interaktion
 - Rasterung von Vektorgrafiken
+- Rasterung von Vektorgrafiken - Interaktion
 - Vektorisieren von Rastergrafiken
+- Vektorisieren von Rastergrafiken - Interaktion
 - Einsatz von Vektorgrafiken
-- Transformationen
 ## Szenenaufbau 
 - Objekt
 - Licht
