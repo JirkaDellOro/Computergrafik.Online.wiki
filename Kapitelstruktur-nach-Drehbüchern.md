@@ -11,7 +11,7 @@
 - Einleitung
 - Farbsehen
 - Normfarbtafel
--> Additive Farbsysteme
+- Additive Farbsysteme
 - RGB-Farbsystem
 - RGB-Farbsystem - Interaktion
 - HSB-Farbsystem
