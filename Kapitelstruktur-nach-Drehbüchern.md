@@ -8,16 +8,21 @@
 - Warum eine Festplatte nicht 1TB anzeigt
   - doofer Titel
 ## Farbsysteme
-- Was sind Farbsysteme?
+- Einleitung
 - Farbsehen
-- Additive Farbsysteme
-  - RGB-Farbsystem
-  - HSB-Farbsystem
-  - YUV-Farbsystem
-  - Websichere Farben
+- Normfarbtafel
+-> Additive Farbsysteme
+- RGB-Farbsystem
+- RGB-Farbsystem - Interaktion
+- HSB-Farbsystem
+- HSB-Farbsystem - Interaktion
+- YUV- und YCbCr-Farbsystem
 - Subtraktive Farbsysteme
-  - CMYK-Farbsystem
+- CMYK-Farbsystem
+- CMYK-Farbsystem - Interaktion
 - LAB-Farbsystem
+- LAB-Farbsystem - Interaktion
+- Vergleich - Interaktion
 ## Druck / Auflösung
 ## Rastergrafik 
 - Rasterbildschirm
