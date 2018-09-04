@@ -35,8 +35,7 @@
 - Rasterung - Interaktionsseite
 - Rasterungwinkelung
 - Rasterungwinkelung - Interaktionsseite
-## Rastergrafik
- - Überschrift unpassend, besser "Farbkodierung"
+## Rastergrafik (Überschrift unpassend, besser "Farbkodierung")
 - Farbtiefe Graustufen
 - Farbtiefe Graustufen - Interaktion
 - Hexadezimaler Farbcode 
