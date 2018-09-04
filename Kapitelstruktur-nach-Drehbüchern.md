@@ -159,4 +159,16 @@
 - Radiosity - Interaktion
 - Volumengrafik
 ## Bilddatenreduktion
-## Digitale Video
+- Einführung
+- Skalieren und Beschneiden
+- Farbtiefenreduktion
+- Farbtiefenreduktion - Interaktion
+- RLE
+- LZW
+- Huffman-Kodierung
+- JPG
+- JPG - Interaktion
+- GIF
+- PNG
+- Tipps & Tricks
+## Digitales Video (entfällt vorerst)
