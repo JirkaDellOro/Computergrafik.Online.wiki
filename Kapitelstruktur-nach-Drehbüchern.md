@@ -46,6 +46,11 @@
 - Speicherbedarf
 - Speicherbedarf - Interaktion
 ## Farbmischmodi 
+- Farbmischmodi: Definition
+ - Modus Halbtransparenz fehlt!!
+- Unterschiede der Farbmischmodi: Erklärung
+- Unterschiede der Farbmischmodi: Interaktion
+- Histogramme - Erklärung
 ## Vektorgrafiken
 - Einführung
 - Aufbau von Vektoren
