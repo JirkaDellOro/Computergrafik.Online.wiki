@@ -113,12 +113,17 @@
 - Partikelsysteme
 - Partikelsysteme - Interaktion
 ## Texturen 
-- Was sind Texturen? (Einführung)
+- Einleitung
+- Einleitung - Interaktion
 - Texturkoordinaten und UV-Mapping
-- Mip Mapping
-- Bump Mapping
-- Displacement Mapping
-- Environment Mapping
+- Mip-Mapping
+- Bump-Mapping
+- Bump-Mapping - Interaktion
+- Displacement-Mapping
+- Displacement-Mapping - Interaktion
+- Environment-Mapping
+- Sphärisches Environment-Mapping
+- Kubisches Environment-Mapping
 ## Shader 
 ## Rendering
 ## Bilddatenreduktion
