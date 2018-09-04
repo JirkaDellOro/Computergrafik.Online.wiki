@@ -68,9 +68,22 @@
 - Vektorisieren von Rastergrafiken - Interaktion
 - Einsatz von Vektorgrafiken
 ## Szenenaufbau 
-- Objekt
-- Licht
+- Aufbau von Objekten
+- Aufbau von Objekten - Interaktion
+- Transformationen
+- Transformationen - Interaktion
+- Hierarchie
+- Hierarchie - Interaktion
+- Farbe und Licht
+- Farbe und Licht - Interaktion
+- Lichtquellen-Typen
+- Lichtquellen-Typen - Interaktion
+- Globale und lokale Beleuchtungsberechnung
 - Kamera 
+- Kamera - Interaktion
+- Perspektivische Projektion
+- Parallelprojektion
+- Parallelprojektion - Interaktion 
 ## 3D Modelling
 ## 3D Animation
 - Einführung
