@@ -105,9 +105,13 @@
 ## 3D Animation
 - Einführung
 - Animationstechniken
+- Animationstechniken - Interaktion
 - Interpolationsmethoden
+- Interpolationsmethoden - Interaktion
 - Kinematikmethoden
-- Partikelanimation
+- Kinematikmethoden - Interaktion
+- Partikelsysteme
+- Partikelsysteme - Interaktion
 ## Texturen 
 - Was sind Texturen? (Einführung)
 - Texturkoordinaten und UV-Mapping
