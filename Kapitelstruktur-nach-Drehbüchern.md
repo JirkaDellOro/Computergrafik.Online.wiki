@@ -23,7 +23,18 @@
 - LAB-Farbsystem
 - LAB-Farbsystem - Interaktion
 - Vergleich - Interaktion
-## Druck / Auflösung
+## Druck und Auflösung
+- Auflösung einer Digitalkamera
+- Pixel per Inch
+- PPI - Interaktionsseite
+- Auflösung eines Monitors
+- Auflösung eines Monitors -  Interaktionsseite
+- Drucktechnik
+- Drucktechnik - Interaktionsseite
+- Rasterung
+- Rasterung - Interaktionsseite
+- Rasterungwinkelung
+- Rasterungwinkelung - Interaktionsseite
 ## Rastergrafik 
 - Rasterbildschirm
 - Farbtiefe Graustufen
