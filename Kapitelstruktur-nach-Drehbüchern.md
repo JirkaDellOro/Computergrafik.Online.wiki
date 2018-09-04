@@ -35,14 +35,17 @@
 - Rasterung - Interaktionsseite
 - Rasterungwinkelung
 - Rasterungwinkelung - Interaktionsseite
-## Rastergrafik 
-- Rasterbildschirm
+## Rastergrafik
+ - Überschrift unpassend, besser "Farbkodierung"
 - Farbtiefe Graustufen
-- Farbcode 
+- Farbtiefe Graustufen - Interaktion
+- Hexadezimaler Farbcode 
+- Hexadezimaler Farbcode - Interaktion
 - Farbtiefe 16/24 Bit
+- Farbtiefe 16/24 Bit - Interaktion
 - indizierte Farben
 - Speicherbedarf
-- Zusammenfassung ( Auch bei Anderen ergänzen)
+- Speicherbedarf - Interaktion
 ## Farbmischmodi 
 ## Vektorgrafiken
 - Einführung
