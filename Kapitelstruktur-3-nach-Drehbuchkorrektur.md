@@ -1,4 +1,4 @@
-1. Bits und By1tes
+## 1. Bits und Bytes
 - Einführung
 - Dezimalsystem
 - Binärsystem
@@ -6,7 +6,7 @@
 - Interaktion: Zahlensysteme
 - Bits und Bytes
 - Maßeinheiten für Datenmengen
-## Farbsysteme
+## 1. Farbsysteme
 - Einleitung
 - Farbsehen
 - Additive Farbmischung
