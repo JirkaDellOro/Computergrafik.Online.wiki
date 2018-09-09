@@ -1,49 +1,49 @@
 ## 1. Bits und Bytes
-- Einführung
-- Dezimalsystem
-- Binärsystem
-- Hexadezimalsystem
-- Interaktion: Zahlensysteme
-- Bits und Bytes
-- Maßeinheiten für Datenmengen
-## 1. Farbsysteme
-- Einleitung
-- Farbsehen
-- Additive Farbmischung
-- RGB-Farbsystem
-- RGB-Farbsystem - Interaktion
-- HSB-Farbsystem
-- HSB-Farbsystem - Interaktion
-- YUV- und YCbCr-Farbsystem
-- Subtraktive Farbmischung (CMY)
-- CMYK-Farbsystem
-- LAB-Farbsystem
-## Rastergrafik und Farbtiefe
-- Farbtiefe Graustufen
-- Farbtiefe Graustufen - Interaktion
-- Hexadezimaler Farbcode 
-- Farbtiefe 16/24 Bit
-- Farbtiefe - Interaktion
-- indizierte Farben
-- Speicherbedarf
-- Speicherbedarf - Interaktion
-## Farbmischmodi 
-- Farbmischmodi: Definition
-- Unterschiede der Farbmischmodi: Erklärung
-- Unterschiede der Farbmischmodi: Interaktion
-- Histogramme - Erklärung
-## Druck und Auflösung
-- Auflösung einer Digitalkamera
-- Pixel per Inch
-- PPI - Interaktionsseite
-- Auflösung eines Monitors
-- Auflösung eines Monitors -  Interaktionsseite
-- Drucktechnik
-- Drucktechnik - Interaktionsseite
-- Rasterung
-- Rasterung - Interaktionsseite
-- Rasterungwinkelung
-- Rasterungwinkelung - Interaktionsseite
+- (A) Einleitung
+- (A) Dezimalsystem
+- (A) Binärsystem
+- (A) Hexadezimalsystem
+- (I) Zahlensysteme
+- (A) Bits und Bytes
+- (A) Maßeinheiten für Datenmengen
+## 2. Farbsysteme
+- (A) Einleitung
+- (A) Farbsehen
+- (A) Additive Farbmischung
+- (A) RGB-Farbsystem
+- (I) RGB-Farbsystem
+- (A) HSB-Farbsystem
+- (I) HSB-Farbsystem
+- (A) YUV- und YCbCr-Farbsystem
+- (A) Subtraktive Farbmischung (CMY)
+- (A) CMYK-Farbsystem
+- (A) LAB-Farbsystem
+## 3. Rastergrafik und Farbtiefe
+- (A) Farbtiefe Graustufen
+- (A) Farbtiefe Graustufen - Interaktion
+- (A) Hexadezimaler Farbcode 
+- (A) Farbtiefe 16/24 Bit
+- (I) Farbtief
+- (A) Indizierte Farben
+- (A) Speicherbedarf
+- (I) Speicherbedarf
+## 4. Farbmischmodi 
+- (A) Einleitung
+- (A) Verschiedene Farbmischmodi
+- (I) Verschiedene Farbmischmodi
+- (A) Histogramme
+## Auflösung und Ausgabe
+- (A) Einleitung
+- (A) Pixel per Inch
+- (I) Pixel per Inch
+- (A) Monitorauflösung
+- (I) Monitorauflösung
+- (A) Drucktechnik
+- (I) Drucktechnik
+- (A) Rasterung im Druck
+- (I) Rasterung im Druck
+- (A) Rasterungwinkelung
+- (I) Rasterungwinkelung
 ## Vektorgrafik
 - Einführung
 - Aufbau von Vektoren
