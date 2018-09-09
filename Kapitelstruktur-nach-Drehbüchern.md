@@ -6,7 +6,6 @@
 - Interaktion: Zahlensysteme
 - Bits und Bytes
 - Warum eine Festplatte nicht 1TB anzeigt
-  - doofer Titel
 ## Farbsysteme
 - Einleitung
 - Farbsehen
@@ -47,7 +46,6 @@
 - Speicherbedarf - Interaktion
 ## Farbmischmodi 
 - Farbmischmodi: Definition
-  - Modus Halbtransparenz fehlt!!
 - Unterschiede der Farbmischmodi: Erklärung
 - Unterschiede der Farbmischmodi: Interaktion
 - Histogramme - Erklärung
