@@ -1,27 +1,37 @@
-## Bits und Bytes
+1. Bits und By1tes
 - Einführung
 - Dezimalsystem
 - Binärsystem
 - Hexadezimalsystem
 - Interaktion: Zahlensysteme
 - Bits und Bytes
-- Warum eine Festplatte nicht 1TB anzeigt
+- Maßeinheiten für Datenmengen
 ## Farbsysteme
 - Einleitung
 - Farbsehen
-- Normfarbtafel
-- Additive Farbsysteme
+- Additive Farbmischung
 - RGB-Farbsystem
 - RGB-Farbsystem - Interaktion
 - HSB-Farbsystem
 - HSB-Farbsystem - Interaktion
 - YUV- und YCbCr-Farbsystem
-- Subtraktive Farbsysteme
+- Subtraktive Farbmischung (CMY)
 - CMYK-Farbsystem
-- CMYK-Farbsystem - Interaktion
 - LAB-Farbsystem
-- LAB-Farbsystem - Interaktion
-- Vergleich - Interaktion
+## Rastergrafik und Farbtiefe
+- Farbtiefe Graustufen
+- Farbtiefe Graustufen - Interaktion
+- Hexadezimaler Farbcode 
+- Farbtiefe 16/24 Bit
+- Farbtiefe - Interaktion
+- indizierte Farben
+- Speicherbedarf
+- Speicherbedarf - Interaktion
+## Farbmischmodi 
+- Farbmischmodi: Definition
+- Unterschiede der Farbmischmodi: Erklärung
+- Unterschiede der Farbmischmodi: Interaktion
+- Histogramme - Erklärung
 ## Druck und Auflösung
 - Auflösung einer Digitalkamera
 - Pixel per Inch
@@ -34,21 +44,6 @@
 - Rasterung - Interaktionsseite
 - Rasterungwinkelung
 - Rasterungwinkelung - Interaktionsseite
-## Rastergrafik (Überschrift unpassend, besser "Farbkodierung")
-- Farbtiefe Graustufen
-- Farbtiefe Graustufen - Interaktion
-- Hexadezimaler Farbcode 
-- Hexadezimaler Farbcode - Interaktion
-- Farbtiefe 16/24 Bit
-- Farbtiefe 16/24 Bit - Interaktion
-- indizierte Farben
-- Speicherbedarf
-- Speicherbedarf - Interaktion
-## Farbmischmodi 
-- Farbmischmodi: Definition
-- Unterschiede der Farbmischmodi: Erklärung
-- Unterschiede der Farbmischmodi: Interaktion
-- Histogramme - Erklärung
 ## Vektorgrafik
 - Einführung
 - Aufbau von Vektoren
