@@ -1,0 +1,172 @@
+## Bits und Bytes
+- Einführung
+- Dezimalsystem
+- Binärsystem
+- Hexadezimalsystem
+- Interaktion: Zahlensysteme
+- Bits und Bytes
+- Warum eine Festplatte nicht 1TB anzeigt
+## Farbsysteme
+- Einleitung
+- Farbsehen
+- Normfarbtafel
+- Additive Farbsysteme
+- RGB-Farbsystem
+- RGB-Farbsystem - Interaktion
+- HSB-Farbsystem
+- HSB-Farbsystem - Interaktion
+- YUV- und YCbCr-Farbsystem
+- Subtraktive Farbsysteme
+- CMYK-Farbsystem
+- CMYK-Farbsystem - Interaktion
+- LAB-Farbsystem
+- LAB-Farbsystem - Interaktion
+- Vergleich - Interaktion
+## Druck und Auflösung
+- Auflösung einer Digitalkamera
+- Pixel per Inch
+- PPI - Interaktionsseite
+- Auflösung eines Monitors
+- Auflösung eines Monitors -  Interaktionsseite
+- Drucktechnik
+- Drucktechnik - Interaktionsseite
+- Rasterung
+- Rasterung - Interaktionsseite
+- Rasterungwinkelung
+- Rasterungwinkelung - Interaktionsseite
+## Rastergrafik (Überschrift unpassend, besser "Farbkodierung")
+- Farbtiefe Graustufen
+- Farbtiefe Graustufen - Interaktion
+- Hexadezimaler Farbcode 
+- Hexadezimaler Farbcode - Interaktion
+- Farbtiefe 16/24 Bit
+- Farbtiefe 16/24 Bit - Interaktion
+- indizierte Farben
+- Speicherbedarf
+- Speicherbedarf - Interaktion
+## Farbmischmodi 
+- Farbmischmodi: Definition
+- Unterschiede der Farbmischmodi: Erklärung
+- Unterschiede der Farbmischmodi: Interaktion
+- Histogramme - Erklärung
+## Vektorgrafik
+- Einführung
+- Aufbau von Vektoren
+- Aufbau von Vektoren - Interaktion
+- Kurven
+- Kurven - Interaktion
+- Eigenschaften (von was?)
+- Eigenschaften Interaktion
+- Transformationen
+- Verkettung
+- Verkettung - Interaktion
+- Rasterung von Vektorgrafiken
+- Rasterung von Vektorgrafiken - Interaktion
+- Vektorisieren von Rastergrafiken
+- Vektorisieren von Rastergrafiken - Interaktion
+- Einsatz von Vektorgrafiken
+## Szenenaufbau 
+- Aufbau von Objekten
+- Aufbau von Objekten - Interaktion
+- Transformationen
+- Transformationen - Interaktion
+- Hierarchie
+- Hierarchie - Interaktion
+- Farbe und Licht
+- Farbe und Licht - Interaktion
+- Lichtquellen-Typen
+- Lichtquellen-Typen - Interaktion
+- Globale und lokale Beleuchtungsberechnung
+- Kamera 
+- Kamera - Interaktion
+- Perspektivische Projektion
+- Parallelprojektion
+- Parallelprojektion - Interaktion 
+## 3D Modelling
+- Grundformen der 3D-Modellierung
+- Grundformen der 3D-Modellierung - Interaktion
+- Polygone
+- High- und Low-Poly-Modelle
+- High- und Low-Poly-Modelle - Interaktion
+- Extrudieren
+- Subdivision
+- Subdivision - Interaktion
+- Lathe / Rotationskörper
+- Edge-Flow
+- Sculpting
+- Modifier und Operationen
+- Definition von Modifier und Operationen
+- Mirror-Modifier / Operation
+- Mirror-Modifier / Operation - Interaktion
+- Boolean Modifier / Operation
+- Boolean Modifier / Operation - Interaktion
+## 3D Animation
+- Einführung
+- Animationstechniken
+- Animationstechniken - Interaktion
+- Interpolationsmethoden
+- Interpolationsmethoden - Interaktion
+- Kinematikmethoden
+- Kinematikmethoden - Interaktion
+- Partikelsysteme
+- Partikelsysteme - Interaktion
+## Texturen 
+- Einleitung
+- Einleitung - Interaktion
+- Texturkoordinaten und UV-Mapping
+- Mip-Mapping
+- Bump-Mapping
+- Bump-Mapping - Interaktion
+- Displacement-Mapping
+- Displacement-Mapping - Interaktion
+- Environment-Mapping
+- Sphärisches Environment-Mapping
+- Kubisches Environment-Mapping
+## Shader 
+- Einführung
+- Vertex Shader
+- Vertex Shader - Interaktion
+- Geometry Shader
+- Pixel- / Fragment-Shader
+- Flat-Shading
+- Flat-Shading - Interaktion
+- Gouraud-Shading
+- Phong-Shading
+- Interaktion: Vergleich zwischen Flat-, Gouraud- und Phong-Shading
+- Toon-/Cell-Shading
+- Interaktion: Code-Beispiel 
+## Rendering
+- Einleitung
+- Geometrie und Primitive
+- Geometrie und Primitive - Interaktion
+- Stufen der Rendering-Pipeline
+- Modell-Transformation
+- Modell-Transformation - Interaktion
+- Viewing-Transformation
+- Per-Vertex-Transformation
+- Projektions-Transformation
+- Culling und Clipping
+- Rasterisierung
+- Texturierung
+- Blending
+- Echtzeit-Rendering
+- Echtzeit-Rendering - Interaktion
+- Realistisches Rendern
+- Raytracing
+- Radiosity
+- Radiosity - Interaktion
+- Volumengrafik
+## Bilddatenreduktion
+- Einführung
+- Skalieren und Beschneiden
+- Farbtiefenreduktion
+- Farbtiefenreduktion - Interaktion
+- RLE
+- LZW
+- Huffman-Kodierung
+- JPG
+- JPG - Interaktion
+- GIF
+- PNG
+- Tipps & Tricks
+## Digitales Video (entfällt vorerst)
