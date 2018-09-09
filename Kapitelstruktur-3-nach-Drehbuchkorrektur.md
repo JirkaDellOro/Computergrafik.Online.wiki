@@ -32,7 +32,7 @@
 - (A) Verschiedene Farbmischmodi
 - (I) Verschiedene Farbmischmodi
 - (A) Histogramme
-## Auflösung und Ausgabe
+## 5. Auflösung und Ausgabe
 - (A) Einleitung
 - (A) Pixel per Inch
 - (I) Pixel per Inch
@@ -44,39 +44,49 @@
 - (I) Rasterung im Druck
 - (A) Rasterungwinkelung
 - (I) Rasterungwinkelung
-## Vektorgrafik
-- Einführung
-- Aufbau von Vektoren
-- Aufbau von Vektoren - Interaktion
-- Kurven
-- Kurven - Interaktion
-- Eigenschaften (von was?)
-- Eigenschaften Interaktion
-- Transformationen
-- Verkettung
-- Verkettung - Interaktion
-- Rasterung von Vektorgrafiken
-- Rasterung von Vektorgrafiken - Interaktion
-- Vektorisieren von Rastergrafiken
-- Vektorisieren von Rastergrafiken - Interaktion
-- Einsatz von Vektorgrafiken
+## 6. Bilddatenreduktion
+- (A) Einleitung
+- (A) Skalieren und Beschneiden
+- (A) Farbtiefenreduktion
+- (I) Farbtiefenreduktion
+- (A) RLE
+- (A) LZW
+- (A) Huffman-Kodierung
+- (A) JPG
+- (I) JPG
+- (A) GIF
+- (A) PNG
+- (A) Tipps & Tricks
+## 7. Vektorgrafik
+- (A) Einleitung
+- (A) Eigenschaften
+- (I) Eigenschaften
+- (A) Kurven
+- (I) Kurven
+- (A) Transformationen
+- (A) Verkettung
+- (I) Verkettung
+- (A) Rasterung
+- (I) Rasterung
+- (A) Vektorisieren
+- (I) Vektorisieren
+- (A) Einsatz von Vektorgrafiken
 ## Szenenaufbau 
-- Aufbau von Objekten
-- Aufbau von Objekten - Interaktion
-- Transformationen
-- Transformationen - Interaktion
-- Hierarchie
-- Hierarchie - Interaktion
-- Farbe und Licht
-- Farbe und Licht - Interaktion
-- Lichtquellen-Typen
-- Lichtquellen-Typen - Interaktion
-- Globale und lokale Beleuchtungsberechnung
-- Kamera 
-- Kamera - Interaktion
-- Perspektivische Projektion
-- Parallelprojektion
-- Parallelprojektion - Interaktion 
+- (A) Einleitung
+- (A) Polygonnetze/Meshes
+- (I) Polygonnetze/Meshes
+- (A) Transformationen
+- (I) Transformationen
+- (A) Hierarchie
+- (I) Hierarchie
+- (A) Farbe und Licht
+- (A) Lichtquellen-Typen
+- (I) Lichtquellen-Typen
+- (A) Kamera 
+- (I) Kamera
+- (A) Perspektivische Projektion
+- (A) Parallelprojektion
+- (I) Projektion
 ## 3D Modelling
 - Grundformen der 3D-Modellierung
 - Grundformen der 3D-Modellierung - Interaktion
@@ -151,17 +161,5 @@
 - Radiosity
 - Radiosity - Interaktion
 - Volumengrafik
-## Bilddatenreduktion
-- Einführung
-- Skalieren und Beschneiden
-- Farbtiefenreduktion
-- Farbtiefenreduktion - Interaktion
-- RLE
-- LZW
-- Huffman-Kodierung
-- JPG
-- JPG - Interaktion
-- GIF
-- PNG
-- Tipps & Tricks
+
 ## Digitales Video (entfällt vorerst)
