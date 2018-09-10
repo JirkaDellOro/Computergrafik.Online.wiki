@@ -71,7 +71,7 @@
 - (A) Vektorisieren
 - (I) Vektorisieren
 - (A) Einsatz von Vektorgrafiken
-## Szenenaufbau 
+## 8. Szenenaufbau 
 - (A) Einleitung
 - (A) Polygonnetze/Meshes
 - (I) Polygonnetze/Meshes
@@ -87,24 +87,35 @@
 - (A) Perspektivische Projektion
 - (A) Parallelprojektion
 - (I) Projektion
+## 9. Rendering
+- muss komplett überarbeitet werden
+## Shader 
+- (A) Einleitung
+- (A) Vertex Shader
+- (I) Vertex Shader
+- (A) Geometry Shader
+- (A) Pixel- / Fragment-Shader
+- (A) Flat-Shading
+- (A) Gouraud-Shading
+- (A) Phong-Shading
+- (I) Vergleich der Shader
+- (A) Toon-/Cell-Shading
 ## 3D Modelling
-- Grundformen der 3D-Modellierung
-- Grundformen der 3D-Modellierung - Interaktion
-- Polygone
-- High- und Low-Poly-Modelle
-- High- und Low-Poly-Modelle - Interaktion
-- Extrudieren
-- Subdivision
-- Subdivision - Interaktion
-- Lathe / Rotationskörper
-- Edge-Flow
-- Sculpting
-- Modifier und Operationen
-- Definition von Modifier und Operationen
-- Mirror-Modifier / Operation
-- Mirror-Modifier / Operation - Interaktion
-- Boolean Modifier / Operation
-- Boolean Modifier / Operation - Interaktion
+- (A) Einleitung 
+- (A) Grundformen
+- (A) Polygonnetze
+- (A) High- und Low-Poly-Modelle
+- (I) High- und Low-Poly-Modelle
+- (A) Extrudieren
+- (A) Subdivision
+- (I) Subdivision
+- (A) Lathe / Rotationskörper
+- (A) Edge-Flow
+- (A) Sculpting
+- (A) Mirror-Modifier
+- (I) Mirror-Modifier
+- (A) Boolean Operation
+- (I) Boolean Operation
 ## 3D Animation
 - Einführung
 - Animationstechniken
@@ -127,19 +138,6 @@
 - Environment-Mapping
 - Sphärisches Environment-Mapping
 - Kubisches Environment-Mapping
-## Shader 
-- Einführung
-- Vertex Shader
-- Vertex Shader - Interaktion
-- Geometry Shader
-- Pixel- / Fragment-Shader
-- Flat-Shading
-- Flat-Shading - Interaktion
-- Gouraud-Shading
-- Phong-Shading
-- Interaktion: Vergleich zwischen Flat-, Gouraud- und Phong-Shading
-- Toon-/Cell-Shading
-- Interaktion: Code-Beispiel 
 ## Rendering
 - Einleitung
 - Geometrie und Primitive
