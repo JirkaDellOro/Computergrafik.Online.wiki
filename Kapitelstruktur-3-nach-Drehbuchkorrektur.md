@@ -89,7 +89,7 @@
 - (I) Projektion
 ## 9. Rendering
 - muss komplett überarbeitet werden
-## Shader 
+## 10. Shader 
 - (A) Einleitung
 - (A) Vertex Shader
 - (I) Vertex Shader
@@ -100,7 +100,7 @@
 - (A) Phong-Shading
 - (I) Vergleich der Shader
 - (A) Toon-/Cell-Shading
-## 3D Modelling
+## 11. Modelling
 - (A) Einleitung 
 - (A) Grundformen
 - (A) Polygonnetze
@@ -116,48 +116,28 @@
 - (I) Mirror-Modifier
 - (A) Boolean Operation
 - (I) Boolean Operation
-## 3D Animation
-- Einführung
-- Animationstechniken
-- Animationstechniken - Interaktion
-- Interpolationsmethoden
-- Interpolationsmethoden - Interaktion
-- Kinematikmethoden
-- Kinematikmethoden - Interaktion
-- Partikelsysteme
-- Partikelsysteme - Interaktion
-## Texturen 
-- Einleitung
-- Einleitung - Interaktion
-- Texturkoordinaten und UV-Mapping
-- Mip-Mapping
-- Bump-Mapping
-- Bump-Mapping - Interaktion
-- Displacement-Mapping
-- Displacement-Mapping - Interaktion
-- Environment-Mapping
-- Sphärisches Environment-Mapping
-- Kubisches Environment-Mapping
-## Rendering
-- Einleitung
-- Geometrie und Primitive
-- Geometrie und Primitive - Interaktion
-- Stufen der Rendering-Pipeline
-- Modell-Transformation
-- Modell-Transformation - Interaktion
-- Viewing-Transformation
-- Per-Vertex-Transformation
-- Projektions-Transformation
-- Culling und Clipping
-- Rasterisierung
-- Texturierung
-- Blending
-- Echtzeit-Rendering
-- Echtzeit-Rendering - Interaktion
-- Realistisches Rendern
-- Raytracing
-- Radiosity
-- Radiosity - Interaktion
-- Volumengrafik
-
-## Digitales Video (entfällt vorerst)
+## 12. Texturen 
+- (A) Einleitung
+- (I) Einleitung
+- (A) Texturkoordinaten
+- (A) UV-Mapping
+- (I) UV-Mapping
+- (A) Mip-Mapping
+- (A) Bump-Mapping
+- (I) Bump-Mapping
+- (A) Normal-Mapping
+- (I) Normal-Mapping
+- (A) Displacement-Mapping
+- (I) Displacement-Mapping
+- (A) Environment-Mapping
+- (A) Kubisches Environment-Mapping
+## 13. Animation
+- (A) Einleitung
+- (A) Animationstechniken
+- (I) Animationstechniken
+- (A) Interpolationsmethoden
+- (I) Interpolationsmethoden
+- (A) Kinematikmethoden
+- (I) Kinematikmethoden
+- (A) Partikelsysteme
+- (I) Partikelsysteme
