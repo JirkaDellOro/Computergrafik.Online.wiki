@@ -100,7 +100,7 @@
 - (A) Phong-Shading
 - (I) Vergleich der Shader
 - (A) Toon-/Cell-Shading
-## 11. Modelling
+## 11. Modellierung
 - (A) Einleitung 
 - (A) Grundformen
 - (A) Polygonnetze
@@ -124,11 +124,9 @@
 - (I) UV-Mapping
 - (A) Mip-Mapping
 - (A) Bump-Mapping
-- (I) Bump-Mapping
 - (A) Normal-Mapping
-- (I) Normal-Mapping
 - (A) Displacement-Mapping
-- (I) Displacement-Mapping
+- (I) Vergleich 
 - (A) Environment-Mapping
 - (A) Kubisches Environment-Mapping
 ## 13. Animation
