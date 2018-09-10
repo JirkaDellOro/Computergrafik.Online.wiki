@@ -137,5 +137,7 @@
 - (I) Interpolationsmethoden
 - (A) Kinematikmethoden
 - (I) Kinematikmethoden
+- (A) Bones
+- (I) Bones
 - (A) Partikelsysteme
 - (I) Partikelsysteme
