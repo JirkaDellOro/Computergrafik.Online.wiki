@@ -1,20 +1,20 @@
 ## Allgemeines
 
-* Ansprache und allgemeine Formulierung: Du
-* Beispielbild: Roboter (Ansprüche: beweglich, farbig)
+* Ansprache und allgemeine Formulierung: Du, man-Formulierungen umschreiben und vermeiden. Auf das Abwechseln von Begriffen verzichten.
+* Beispielbild: Roboter (Ansprüche: bewegliche Arme, farbig, 2D und 3D, nicht zu kompliziert)
 * Begriffe:
-* Kapitel: 
-* Seite:
+* Kapitel: Ein Kapitel hat mehrere Seiten, es gibt keine Unterseiten.
+* Seiten: Seiten bestehen aus interaktive Seiten und Erklärungsseiten.
 * Inhalt Einleitungsseiten:
 * Aufbau Einleitungsseiten:
 
 ## Sitzung 04.10.2018
-* Auf das Abwechseln von Begriffen verzichten. z.B. soll Pixel nicht durch Bildpunkt ersetzt werden.
+* Auf das Abwechseln von Begriffen verzichten. z.B. soll Pixel nicht durch Bildpunkt ersetzt werden. Auch bei mehreren Wiederholungen des Begriffs.
 * Konsistenz der Begriffswahl wichtig: nicht zwischen "Cubus" und "Würfel" wechseln sondern sich auf die Begriffe einigen!
  die Begriffe ggf. erklären! Schließlich die Begriffe in die Dokumentation eintragen.
 * Ein Kapitel hat mehrere Seiten, es gibt keine Unterseiten.
 * Nicht-interaktive Seiten als Videos rendern, somit sie später auch außerhalb der Website verwendet werden können (YouTube). **Trotzdem** sollen die Videos und die Interaktionsseiten einheitlich gestaltet werden!
-* Roboter entwerfen, der die benötigte Voraussetzungen erfüllt. (Bunt, bewegliche Arme, 2D und 3D, nicht zu kompliziert)
+* Roboter entwerfen, der die benötigte Voraussetzungen erfüllt. (Farbig, bewegliche Arme, 2D und 3D, nicht zu kompliziert)
 * Ansprache soll **ausschließlich ** "Du" sein. Sätze mit "man" möglichst umformulieren.
 * Einführungsseite als Gliederung nicht nötig -> Interessanter gestalten.
 * Untereinander die Definitionen der Begriffe diskutieren. Jemand könnte sich unter den selben Begriff etwas anderes vorstellen.
