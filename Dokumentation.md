@@ -1,7 +1,7 @@
 ## Allgemeines
 
 * Ansprache und allgemeine Formulierung: Du, man-Formulierungen umschreiben und vermeiden. Auf das Abwechseln von Begriffen verzichten.
-* Beispielbild: Roboter (Ansprüche: bewegliche Arme, farbig, 2D und 3D, nicht zu kompliziert)
+* Beispielbild: Roboter (Ansprüche: bewegliche Gelenke, farbig, 2D und 3D, nicht zu kompliziert)
 * Begriffe:
 * Kapitel: Ein Kapitel hat mehrere Seiten, es gibt keine Unterseiten.
 * Seiten: Seiten bestehen aus interaktive Seiten und Erklärungsseiten.
