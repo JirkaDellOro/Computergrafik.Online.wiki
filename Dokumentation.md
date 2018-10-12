@@ -8,6 +8,12 @@
 * Inhalt Einleitungsseiten:
 * Aufbau Einleitungsseiten:
 
+## Sitzung 11.10.2018
+* Einleitungsseite statt Einführungsseite
+* An Drehbücher weiterarbeiten.
+* Für die Produktion gibt es viele verschiedene Tools zur Verfügung. Welche können wir benutzen?
+* Einführung in Adobe Animate bekommen.
+
 ## Sitzung 04.10.2018
 * Auf das Abwechseln von Begriffen verzichten. z.B. soll Pixel nicht durch Bildpunkt ersetzt werden. Auch bei mehreren Wiederholungen des Begriffs.
 * Konsistenz der Begriffswahl wichtig: nicht zwischen "Cubus" und "Würfel" wechseln sondern sich auf die Begriffe einigen!
