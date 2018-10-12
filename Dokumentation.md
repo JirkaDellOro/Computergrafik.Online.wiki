@@ -7,6 +7,7 @@
 * Seiten: Seiten bestehen aus interaktive Seiten und Erklärungsseiten.
 * Inhalt Einleitungsseiten:
 * Aufbau Einleitungsseiten:
+* Videoformat Adobe Animate: 960x720 px 30 Fps progressive
 
 ## Sitzung 11.10.2018
 * Einleitungsseite statt Einführungsseite
