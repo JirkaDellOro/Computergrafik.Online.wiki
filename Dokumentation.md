@@ -57,13 +57,13 @@
 * Button
 * Schieberegler
 
+### Einleitungsseite:
+* Begriffserklärungen
+* Anwendungsbeispiele
+
 ### Bis nächste Woche (25.10.2018) zu erledigen:
 * Fade-In-Animation Roboter
 * 3D-Roboter
 * Drehbücher
-
-### Einleitungsseite:
-* Begriffserklärungen
-* Anwendungsbeispiele
 
 
