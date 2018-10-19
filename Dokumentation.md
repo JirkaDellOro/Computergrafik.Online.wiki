@@ -30,6 +30,28 @@
 * Mindestens die interaktive Seiten sollten am Ende des Semesters fertig sein, im schlimmsten Fall kann auch eine andere Gruppe die Videos erstellen. Aber natürlich liegt unser Fokus darauf, Alles zu schaffen.
 * Wie es weiter geht: Drehbücher noch einmal überarbeiten.
 
+## Sitzung 19.10.2018
+### Anforderungen an den Roboter:
+* Schlauch als Arm
+* Augen 
+* Texturen müssen editierbar sein
+* anderer Arm muss Gelenke bzw. Hierarchie besitzen
+* verschiedene Farben (werden im Bildschirm dargestellt)
+* kann variiert werden in Farben und Texturen (z.B. spiegelnde Oberflächen)
+* Low-Poly-Variante (Steven)
 
+### Farbe der Seite und besonderer Objekte:
+#62CCD0
 
+### Begriffe:
+(bei englischen Begriffen evtl. deutsche Bedeutung einmal einleitend nennen)
+* Mesh
+* Objekt
+* Kubus
+* Zylinder (Cylindrus klingt dann doch zu spacig)
+* Sphäre
+* Vertices, Edges, Faces
+* Brightness, Hue, Saturation 
+* Primärfarben
+* keine Anführungszeichen 
 
