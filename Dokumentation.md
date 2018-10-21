@@ -3,8 +3,9 @@
 * Ansprache und allgemeine Formulierung: Du, man-Formulierungen umschreiben und vermeiden. Auf das Abwechseln von Begriffen verzichten.
 * Beispielbild: Roboter (Ansprüche: bewegliche Gelenke, farbig, 2D und 3D, nicht zu kompliziert)
 * Begriffe: 
+   * Anm. del: wo ist nun die Synonymen-Tabelle und die Definition der zu verwendenen Begriffe?
 * Kapitel: Ein Kapitel hat mehrere Seiten, es gibt keine Unterseiten.
-* Seiten: Seiten bestehen aus interaktive Seiten und Erklärungsseiten.
+* Seiten: Seiten sind interaktive Seiten oder Erklärungsseiten.
 * Inhalt Einleitungsseiten:
 * Aufbau Einleitungsseiten:
 * Videoformat Adobe Animate: 960x720 px 30 Fps progressive
@@ -23,11 +24,12 @@
 * Nicht-interaktive Seiten als Videos rendern, somit sie später auch außerhalb der Website verwendet werden können (YouTube). **Trotzdem** sollen die Videos und die Interaktionsseiten einheitlich gestaltet werden!
 * Roboter entwerfen, der die benötigte Voraussetzungen erfüllt. (Farbig, bewegliche Arme, 2D und 3D, nicht zu kompliziert)
 * Ansprache soll **ausschließlich ** "Du" sein. Sätze mit "man" möglichst umformulieren.
-* Einführungsseite als Gliederung nicht nötig -> Interessanter gestalten.
+* Einführungsseite als Gliederung nicht nötig -> interessanter gestalten.
 * Untereinander die Definitionen der Begriffe diskutieren. Jemand könnte sich unter den selben Begriff etwas anderes vorstellen.
-* Neue Kapitelstruktur besser pflegen. Hier wurden von herrn Dell'Oro manche Begriffe verbessert und manche Unterpunkte umstrukturiert.
+* Neue Kapitelstruktur besser pflegen. Hier wurden von Herrn Dell'Oro manche Begriffe verbessert und manche Unterpunkte umstrukturiert.
 * Kommunikation sollte untereinander und mit Herrn Dell'Oro verbessert werden.
-* Mindestens die interaktive Seiten sollten am Ende des Semesters fertig sein, im schlimmsten Fall kann auch eine andere Gruppe die Videos erstellen. Aber natürlich liegt unser Fokus darauf, Alles zu schaffen.
+* Mindestens die interaktiven Seiten sollten am Ende des Semesters fertig sein, im schlimmsten Fall kann auch eine andere Gruppe die Videos erstellen. Aber natürlich liegt unser Fokus darauf, Alles zu schaffen.
+   * Anm. del: ganz so war das nicht gemeint, sonder "es können schlimmstenfalls am Ende ein paar Videos fehlen."
 * Wie es weiter geht: Drehbücher noch einmal überarbeiten.
 
 ## Sitzung 19.10.2018
