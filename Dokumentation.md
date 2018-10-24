@@ -10,6 +10,13 @@
 * Aufbau Einleitungsseiten:
 * Videoformat Adobe Animate: 960x720 px 30 Fps progressive
 
+## Sitzung 17.10.2018
+* Besprechung Roboter: eventuell kürzer, 2 Unterschiedliche Arme für die Bone-Animation (Schlauch)
+* Stand der Drehbücher besprochen, sollten in den nächsten Tagen an die Experten weitergegeben werden.
+* Animationen als ".fla" hochladen.
+* Animationen angeschaut und Verbesserungsvorschläge bekommen
+* Fade-In zum "Roboter-Fernseher". Hier dann die Animationen zeigen.
+
 ## Sitzung 11.10.2018
 * Einleitungsseite statt Einführungsseite
 * An Drehbücher weiterarbeiten.
