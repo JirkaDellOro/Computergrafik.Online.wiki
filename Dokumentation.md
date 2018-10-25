@@ -10,6 +10,19 @@
 * Aufbau Einleitungsseiten:
 * Videoformat Adobe Animate: 960x720 px 30 Fps progressive
 
+## Zeitplan
+01.11.2018 Feiertag
+08.11.2018 Expertenbefragung zu Ende
+15.11.2018
+22.11.2018 evtl. Sprecher
+13.12.2018
+20.12.2018 Vorlesungsende, evlt. Sprecher
+07.01.2018 Vorlesungsbeginn
+10.01.2019
+17.01.2019
+22.01.2019 Tag der Medien
+28.02.2019 FERTIG!
+
 ## Sitzung 17.10.2018
 * Besprechung Roboter: eventuell kürzer, 2 Unterschiedliche Arme für die Bone-Animation (Schlauch)
 * Stand der Drehbücher besprochen, sollten in den nächsten Tagen an die Experten weitergegeben werden.
@@ -75,4 +88,8 @@
 * 3D-Roboter
 * Drehbücher
 
+## Sitzung 25.10.2018
+### Bis nächstes Mal (08.11.2018) zu erledigen:
+* persönlichen Plan anlegen
+*
 
