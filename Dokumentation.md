@@ -12,15 +12,25 @@
 
 ## Zeitplan
 01.11.2018 Feiertag
-08.11.2018 Expertenbefragung zu Ende
+
+08.11.2018 Expertenbefragung zu Ende / Beginn Programmierung interaktiver Seiten
+
 15.11.2018
+
 22.11.2018 evtl. Sprecher
+
 13.12.2018
+
 20.12.2018 Vorlesungsende, evlt. Sprecher
+
 07.01.2018 Vorlesungsbeginn
+
 10.01.2019
+
 17.01.2019
+
 22.01.2019 Tag der Medien
+
 28.02.2019 FERTIG!
 
 ## Sitzung 17.10.2018
