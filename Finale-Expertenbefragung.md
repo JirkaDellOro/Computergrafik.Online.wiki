@@ -9,5 +9,6 @@
 | Müller  | Texturen <br> Szenenaufbau <br> Modellierung <br> Rendering <br> Shader | Lisa <br> Melanie <br> Berdan <br> Berdan <br> Steven  | Melanie | Versandt  |
 | Duda  | Texturen <br> Modellierung <br> Rendering <br> Shader | Lisa  <br> Berdan <br> Berdan <br> Steven  | Steven | Versandt |
 | Comes  | Auflösung und Ausgabe | Melanie  | Melanie  | Versandt  |
-| Lochmann  | Szenenaufbau <br> Modellierung <br> Animation  | Melanie <br> Berdan <br> Davide  |  | in Vorbereitung  |
+| Lochmann  | Szenenaufbau  <br> Animation  | Melanie <br> <br> Davide  |  | Versandt  |
+| Lochmann  | Modellierung   |  Benedikt/Berdan |  | in Vorbereitung  |
 | Waldowksi  | Bilddatenreduktion  | Steven | Steven  | Versandt  |
