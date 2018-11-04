@@ -6,7 +6,7 @@
 | Krach  | Farbmischmodi <br> Farbsysteme <br> Auflösung und Ausgabe <br> Rastergrafik <br> Bilddatenreduktion <br> Vektorgrafik | Benedikt <br> Lisa <br> Melanie <br> Berdan <br> Steven <br> Davide   |   | in Vorbereitung  |
 | Hottong  | Farbmischmodi <br> Auflösung und Ausgabe <br> Rastergrafik <br> Bilddatenreduktion  | Benedikt <br> Melanie <br> Berdan <br> Steven  | | in Vorbereitung  |
 | Fries | Farbsysteme <br> Auflösung und Ausgabe | Lisa <br> Melanie  | Lisa | Versandt  |
-| Müller  | Texturen <br> Szenenaufbau <br> Modellierung <br> Rendering <br> Shader | Lisa <br> Melanie <br> Berdan <br> Berdan <br> Steven  |  | in Vorbereitung  |
+| Müller  | Texturen <br> Szenenaufbau <br> Modellierung <br> Rendering <br> Shader | Lisa <br> Melanie <br> Berdan <br> Berdan <br> Steven  | Melanie | in Vorbereitung  |
 | Duda  | Texturen <br> Modellierung <br> Rendering <br> Shader | Lisa  <br> Berdan <br> Berdan <br> Steven  | Steven | Versandt |
 | Comes  | Auflösung und Ausgabe | Melanie  | Melanie  | Versandt  |
 | Lochmann  | Szenenaufbau <br> Modellierung <br> Animation  | Melanie <br> Berdan <br> Davide  |  | in Vorbereitung  |
