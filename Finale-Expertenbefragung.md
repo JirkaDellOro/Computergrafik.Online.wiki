@@ -8,7 +8,7 @@
 | Fries | Farbsysteme <br> Auflösung und Ausgabe | Lisa <br> Melanie  | Lisa | Versandt  |
 | Müller  | Texturen <br> Szenenaufbau <br> Modellierung <br> Rendering <br> Shader | Lisa <br> Melanie <br> Berdan <br> Berdan <br> Steven  | Melanie | Versandt  |
 | Duda  | Texturen <br> Modellierung <br> Rendering <br> Shader | Lisa  <br> Berdan <br> Berdan <br> Steven  | Steven | Versandt |
-| Comes  | Auflösung und Ausgabe | Melanie  | Melanie  | Versandt  |
+| Comes  | Auflösung und Ausgabe | Melanie  | Melanie  | Comes hat zugestimmt, sich das Drehbuch anzuschauen.  |
 | Lochmann  | Szenenaufbau  <br> Animation  | Melanie <br> <br> Davide  |  | Versandt  |
 | Lochmann  | Modellierung   |  Benedikt/Berdan |  | in Vorbereitung  |
 | Waldowksi  | Bilddatenreduktion  | Steven | Steven  | Versandt  |
