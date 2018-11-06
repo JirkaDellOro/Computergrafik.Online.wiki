@@ -10,5 +10,5 @@
 | Duda  | Texturen <br> Modellierung <br> Rendering <br> Shader | Lisa  <br> Berdan <br> Berdan <br> Steven  | Steven | Versandt |
 | Comes  | Auflösung und Ausgabe | Melanie  | Melanie  | Comes hat zugestimmt, sich das Drehbuch anzuschauen.  |
 | Lochmann  | Szenenaufbau  <br> Animation  | Melanie <br> <br> Davide  |  | Versandt  |
-| Lochmann  | Modellierung   |  Benedikt/Berdan |  | in Vorbereitung  |
+| Lochmann  | Modellierung   |  Benedikt/Berdan | Benedikt | Versandt  |
 | Waldowksi  | Bilddatenreduktion  | Steven | Steven  | Versandt  |
