@@ -1,7 +1,7 @@
 |Professoren  |Drehbücher   |Autoren |Zugewiesen an   |Status   |
 |---|---|---|---|---|
 | Eisenbiegler  | Bits und Bytes  | Benedikt  | Benedikt  | Besprochen - Später wird dazu ein Issue angelegt  |
-| Schneider  | Bits und Bytes <br> Farbmischmodi <br> Vektorgrafik  | Benedikt <br> Benedikt <br> Davide |   |   Versandt |
+| Schneider  | Bits und Bytes <br> Farbmischmodi <br> Vektorgrafik  | Benedikt <br> Benedikt <br> Davide |   |   Versandt - Abgelehnt |
 | Schnell  | Bits und Bytes  | Benedikt  | Benedikt  | Versandt  |
 | Krach  | Farbmischmodi <br> Farbsysteme <br> Auflösung und Ausgabe <br> Rastergrafik <br> Bilddatenreduktion <br> Vektorgrafik | Benedikt <br> Lisa <br> Melanie <br> Berdan <br> Steven <br> Davide   | Berdan  | Versandt  |
 | Hottong  | Farbmischmodi <br> Auflösung und Ausgabe <br> Rastergrafik <br> Bilddatenreduktion  | Benedikt <br> Melanie <br> Berdan <br> Steven  | Berdan | Versandt - Termin am 21.11 |
