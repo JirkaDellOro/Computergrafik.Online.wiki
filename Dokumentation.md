@@ -54,14 +54,5 @@
 * Begriffserklärungen
 * Anwendungsbeispiele
 
-### Bis nächste Woche (25.10.2018) zu erledigen:
-* Fade-In-Animation Roboter
-* 3D-Roboter
-* Drehbücher
 
-## Sitzung 25.10.2018
-### Bis nächstes Mal (08.11.2018) zu erledigen:
-* persönlichen Plan anlegen
-* Experten befragen -> Drehbücher fertig!
-* Animationen
 
