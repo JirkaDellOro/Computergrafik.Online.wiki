@@ -68,6 +68,8 @@
    * In Animation?
    * Welche Version des Logos (mit Schriftzug?)?
 
+* Intro/Outro für YouTube-Videos
+
 ### Bis Donnerstag (15.11.18) zu erledigen:
 * Aktivitätsdiagramm komplexe 2D-Seite
 * Animationen mit Audio
