@@ -56,7 +56,7 @@
 * 3D-Animationen/ Interaktionen
    * Blender?
    * OpenGL?
-   * WebGL?
+   * WebGL? (Lukas Walter)
 
 * Mobile-Ansicht Format interaktive Seiten /Responsive
    * Portrait-Modus Mobile : oben Bild, unten Slider/Buttons/etc.
