@@ -47,3 +47,8 @@
 * persönlichen Plan anlegen
 * Experten befragen -> Drehbücher fertig!
 * Animationen
+
+## Sitzung 12.11.2018
+### Bis Donnerstag (15.11.18) zu erledigen:
+* Aktivitätsdiagramm komplexe 2D-Seite
+* Animationen mit Audio
