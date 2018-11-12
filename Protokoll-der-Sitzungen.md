@@ -49,6 +49,22 @@
 * Animationen
 
 ## Sitzung 12.11.2018
+* Formular für Tag der Medien ausgefüllt
+
+* Format passt derzeit nicht ganz Landscape-Modus Mobile
+
+* 3D-Animationen/ Interaktionen
+   * Blender?
+   * OpenGL?
+
+* Mobile-Ansicht Format interaktive Seiten /Responsive
+   * Portrait-Modus Mobile : oben Bild, unten Slider/Buttons/etc.
+   * Landscape-Modus Mobile: links Bild, rechts Slider/Buttons/etc.
+   * inwiefern kann man html anpassen Höhe/Breite?
+
+* HFU Logo
+   * in Footer?
+
 ### Bis Donnerstag (15.11.18) zu erledigen:
 * Aktivitätsdiagramm komplexe 2D-Seite
 * Animationen mit Audio
