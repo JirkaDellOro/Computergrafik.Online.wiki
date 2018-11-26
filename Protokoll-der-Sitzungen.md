@@ -75,3 +75,13 @@
 ### Bis Donnerstag (15.11.18) zu erledigen:
 * Aktivitätsdiagramm komplexe 2D-Seite
 * Animationen mit Audio
+
+## Sitzung 21.11.2018
+* Recherche zu Komponenten die man in Animate einbinden kann (z.B. Slider)
+* Dictionary / Glossar zur Verfügung stellen in dem die einzelnen Kapitel miteinander verlinkt werden (in der App soll es dann eventuell einen Button geben, über den man das Glossar erreichen kann)
+* der Ton der Animation soll immer mit hochgeladen werden
+* Recherche zu Bildrechten aus Wikipedia
+* Animationen für die 3D Sachen können mit einem Tool erstellt werden, mit dem wir gut arbeiten können
+* für Interaktionen für 3D eignet sich Babylon JS (Ansprechpartner sind Jasha und Robel)
+* Recherche zu responsive Design (wegen der Interaktionen)
+* Vorschläge für den Einsatz des HFU-Logos machen (sollte nicht nerven oder Platz weg nehmen)
