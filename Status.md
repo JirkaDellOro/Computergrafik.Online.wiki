@@ -1,13 +1,8 @@
 
 |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|
-| <input type="checkbox"/> |Einleitung   | Animation erstellt   | nein  |
-|   |Dezimalsystem   | Animation erstellt     | nein  |
-|   |Binärsystem   |  Animation erstellt    | nein  |
-|   |Hexadezimalsystem   |  Animation erstellt    | nein  |
-|   |Interaktion: Dezimalsystem - Binärsystem - Hexadezimalsystem   |      |   |
-|   |Bits und Bytes   |  Animation erstellt    |   |
-|   |Bezeichnung für größere Datenmengen  |      |   |
+|   |   |    | |
+|   |   |    | |
 
 -[]
 - [ ] Test
