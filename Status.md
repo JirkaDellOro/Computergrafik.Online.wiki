@@ -1,5 +1,5 @@
 
-|Bits und Bytes   |Kapitel/Seite   |Status   |synchronisiert mit Ton |
+|Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|
 | <input type="checkbox"/> |Einleitung   | Animation erstellt   | nein  |
 |   |Dezimalsystem   | Animation erstellt     | nein  |
