@@ -98,12 +98,15 @@
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 | |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(A) Polygonnetze/Meshes|   |   |   |   |
+|(I) Polygonnetze/Meshes |   |   |   |   |
+|(A) Transformationen |   |   |   |   |
+|(I) Transformationen|   |   |   |   |
+|(A) Hierarchie |   |   |   |   |
+|(I) Hierarchie |   |   |   |   |
+|(A) Farbe und Licht |   |   |   |   |
+|(A) Lichtquellen-Typen |   |   |   |   |
 | |   |   |   |   |
 | |   |   |   |   |
 | |   |   |   |   |
