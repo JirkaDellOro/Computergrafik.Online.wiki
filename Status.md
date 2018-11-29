@@ -150,13 +150,26 @@
 |(A) Boolean Operation |   |   |   |   |
 |(I) Boolean Operation |   |   |   |   |
 
-# 1. Bits und Bytes
+# 12. Texturen
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 | |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(I) Einleitung |   |   |   |   |
+|(A) Texturkoordinaten |   |   |   |   |
+|(A) UV-Mapping |   |   |   |   |
+|(I) UV-Mapping |   |   |   |   |
+|(A) Mip-Mapping |   |   |   |   |
+|(A) Bump-Mapping |   |   |   |   |
+|(A) Normal-Mapping |   |   |   |   |
+|(A) Displacement-Mapping |   |   |   |   |
+|(I) Vergleich |   |   |   |   |
+|(A) Environment-Mapping |   |   |   |   |
+|(A) Kubisches Environment-Mapping |   |   |   |   |
+
+# 13. Animation
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
 | |   |   |   |   |
 | |   |   |   |   |
 | |   |   |   |   |
