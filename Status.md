@@ -49,7 +49,6 @@
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 | |   |   |   |   |
-|
 (A) Einleitung |   |   |   |   |
 |(A) Pixel per Inch |   |   |   |   |
 |(I) Pixel per Inch|   |   |   |   |
@@ -61,4 +60,9 @@
 |(I) Rasterung im Druck |   |   |   |   |
 |(A) Rasterungwinkelung |   |   |   |   |
 |(I) Rasterungwinkelung |   |   |   |   |
+
+# 5. Auflösung und Ausgabe
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+| |   |   |   |   |
 
