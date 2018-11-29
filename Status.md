@@ -153,7 +153,6 @@
 # 12. Texturen
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
 |(A) Einleitung |   |   |   |   |
 |(I) Einleitung |   |   |   |   |
 |(A) Texturkoordinaten |   |   |   |   |
