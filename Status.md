@@ -107,9 +107,9 @@
 |(I) Hierarchie |   |   |   |   |
 |(A) Farbe und Licht |   |   |   |   |
 |(A) Lichtquellen-Typen |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(I) Lichtquellen-Typen |   |   |   |   |
+|(A) Kamera |   |   |   |   |
+|(I) Kamera |   |   |   |   |
+|(A) Perspektivische Projektion |   |   |   |   |
+|(A) Parallelprojektion |   |   |   |   |
+|(I) Projektion|   |   |   |   |
