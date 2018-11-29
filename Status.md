@@ -79,7 +79,6 @@
 # 7. Vektorgrafik
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
 |(A) Einleitung |   |   |   |   |
 |(A) Eigenschaften |   |   |   |   |
 |(I) Eigenschaften |   |   |   |   |
@@ -97,7 +96,6 @@
 # 8. Szenenaufbau
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
 |(A) Einleitung |   |   |   |   |
 |(A) Polygonnetze/Meshes|   |   |   |   |
 |(I) Polygonnetze/Meshes |   |   |   |   |
@@ -113,3 +111,31 @@
 |(A) Perspektivische Projektion |   |   |   |   |
 |(A) Parallelprojektion |   |   |   |   |
 |(I) Projektion|   |   |   |   |
+
+# 9. Rendering
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+| |   |   |   |   |
+
+# 10. Shader
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+|(A) Einleitung |   |   |   |   |
+|(A) Vertex Shader |   |   |   |   |
+|(I) Vertex Shader |   |   |   |   |
+|(A) Geometry Shader |   |   |   |   |
+|(A) Pixel- / Fragment-Shader |   |   |   |   |
+|(A) Flat-Shading |   |   |   |   |
+|(A) Gouraud-Shading |   |   |   |   |
+|(A) Phong-Shading |   |   |   |   |
+|(I) Vergleich der Shader |   |   |   |   |
+|(A) Toon-/Cell-Shading |   |   |   |   |
+
+# 11. Modellierung
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
