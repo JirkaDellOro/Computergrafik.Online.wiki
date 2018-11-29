@@ -9,3 +9,5 @@
 |   |Bits und Bytes   |  Animation erstellt    |   |
 |   |Bezeichnung für größere Datenmengen  |      |   |
 
+-[]
+- [ ]
