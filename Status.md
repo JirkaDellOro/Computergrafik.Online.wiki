@@ -134,20 +134,19 @@
 # 11. Modellierung
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(A) Grundformen |   |   |   |   |
+|(A) Polygonnetze |   |   |   |   |
+|(A) High- und Low-Poly-Modelle |   |   |   |   |
+|(I) High- und Low-Poly-Modelle |   |   |   |   |
+|(A) Extrudieren |   |   |   |   |
+|(A) Subdivision |   |   |   |   |
+|(I) Subdivision |   |   |   |   |
+|(A) Lathe / Rotationskörper |   |   |   |   |
+|(A) Edge-Flow |   |   |   |   |
+|(A) Sculpting |   |   |   |   |
+|(A) Mirror-Modifier |   |   |   |   |
+|(I) Mirror-Modifier |   |   |   |   |
+|(A) Boolean Operation |   |   |   |   |
+|(I) Boolean Operation |   |   |   |   |
+
