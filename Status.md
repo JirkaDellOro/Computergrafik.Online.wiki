@@ -1,7 +1,7 @@
 
 |Bits und Bytes   |Kapitel/Seite   |Status   |synchronisiert mit Ton |
 |---|---|---|---|
-| <ul><li>- []  Fertig </li></ul> |Einleitung   | Animation erstellt   | nein  |
+| <ul><li>- [ ]  Fertig </li></ul> |Einleitung   | Animation erstellt   | nein  |
 |   |Dezimalsystem   | Animation erstellt     | nein  |
 |   |Binärsystem   |  Animation erstellt    | nein  |
 |   |Hexadezimalsystem   |  Animation erstellt    | nein  |
