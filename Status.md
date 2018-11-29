@@ -28,7 +28,37 @@
 # 3. Rastergrafik und Farbtiefe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
+|(A) Farbtiefe Graustufen |   |   |   |   |
+|(A) Farbtiefe Graustufen - Interaktion |   |   |   |   |
+|(A) Hexadezimaler Farbcode |   |   |   |   |
+|(A) Farbtiefe 16/24 Bit |   |   |   |   |
+|(I) Farbtief|   |   |   |   |
+|(A) Indizierte Farben|   |   |   |   |
+|A) Speicherbedarf |   |   |   |   |
+|(I) Speicherbedarf |   |   |   |   |
+
+# 4. Farbmischmodi
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+|(A) Einleitung |   |   |   |   |
+|(A) Verschiedene Farbmischmodi |   |   |   |   |
+|(I) Verschiedene Farbmischmodi |   |   |   |   |
+|(A) Histogramme |   |   |   |   |
+
+# 5. Auflösung und Ausgabe
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
 | |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|
+(A) Einleitung |   |   |   |   |
+|(A) Pixel per Inch |   |   |   |   |
+|(I) Pixel per Inch|   |   |   |   |
+|(A) Monitorauflösung |   |   |   |   |
+|(I) Monitorauflösung |   |   |   |   |
+|(A) Drucktechnik |   |   |   |   |
+|(I) Drucktechnik |   |   |   |   |
+|(A) Rasterung im Druck |   |   |   |   |
+|(I) Rasterung im Druck |   |   |   |   |
+|(A) Rasterungwinkelung |   |   |   |   |
+|(I) Rasterungwinkelung |   |   |   |   |
+
