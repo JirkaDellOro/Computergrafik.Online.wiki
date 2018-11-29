@@ -170,6 +170,14 @@
 # 13. Animation
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(A) Animationstechniken |   |   |   |   |
+|(I) Animationstechniken |   |   |   |   |
+|(A) Interpolationsmethoden |   |   |   |   |
+|(I) Interpolationsmethoden |   |   |   |   |
+|(A) Kinematikmethoden |   |   |   |   |
+|(I) Kinematikmethoden |   |   |   |   |
+|(A) Bones |   |   |   |   |
+|(I) Bones |   |   |   |   |
+|(A) Partikelsysteme |   |   |   |   |
+|(I) Partikelsysteme |   |   |   |   |
