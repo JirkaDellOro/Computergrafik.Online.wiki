@@ -61,8 +61,18 @@
 |(A) Rasterungwinkelung |   |   |   |   |
 |(I) Rasterungwinkelung |   |   |   |   |
 
-# 5. Auflösung und Ausgabe
+# 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
 | |   |   |   |   |
 
