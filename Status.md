@@ -48,7 +48,6 @@
 # 5. Auflösung und Ausgabe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
 (A) Einleitung |   |   |   |   |
 |(A) Pixel per Inch |   |   |   |   |
 |(I) Pixel per Inch|   |   |   |   |
@@ -64,15 +63,21 @@
 # 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(A) Skalieren und Beschneiden |   |   |   |   |
+|(A) Farbtiefenreduktion |   |   |   |   |
+|(I) Farbtiefenreduktion |   |   |   |   |
+|(A) RLE |   |   |   |   |
+|(A) LZW |   |   |   |   |
+|(A) Huffman-Kodierung |   |   |   |   |
+|(A) JPG |   |   |   |   |
+|(I) JPG |   |   |   |   |
+|(A) GIF |   |   |   |   |
+|(A) PNG |   |   |   |   |
+|(A) Tipps & Tricks |   |   |   |   |
+
+# 7. Vektorgrafik
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
 | |   |   |   |   |
 
