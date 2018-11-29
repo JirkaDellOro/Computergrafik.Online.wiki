@@ -150,3 +150,13 @@
 |(A) Boolean Operation |   |   |   |   |
 |(I) Boolean Operation |   |   |   |   |
 
+# 1. Bits und Bytes
+| Kapitel |Planung | To Do  |Work in Progress   |Done   |
+|---|---|---|---|---|
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
+| |   |   |   |   |
