@@ -67,7 +67,7 @@
 |(A) Skalieren und Beschneiden |   |   | X  |   |
 |(A) Farbtiefenreduktion |   | X  |   |   |
 |(I) Farbtiefenreduktion |   | X  |   |   |
-|(A) RLE |   |   | X  |   |
+|(A) RLE |   |   |   | X  |
 |(A) LZW |   |   | X  |   |
 |(A) Huffman-Kodierung |   | X  |   |   |
 |(A) JPG | X  |   |   |   |
