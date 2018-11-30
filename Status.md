@@ -122,11 +122,11 @@
 |---|---|---|---|---|
 |(A) Einleitung | X  |   |   |   |
 |(A) Vertex Shader | X  |   |   |   |
-|(I) Vertex Shader | X  |   |   |   |
+|(I) Vertex Shader |   | X  |   |   |
 |(A) Geometry Shader | X  |   |   |   |
 |(A) Pixel- / Fragment-Shader | X  |   |   |   |
-|(A) Flat-Shading | X  |   |   |   |
-|(A) Gouraud-Shading | X  |   |   |   |
+|(A) Flat-Shading |   | X  |   |   |
+|(A) Gouraud-Shading |   | X  |   |   |
 |(A) Phong-Shading | X  |   |   |   |
 |(I) Vergleich der Shader | X  |   |   |   |
 |(A) Toon-/Cell-Shading |X   |   |   |   |
