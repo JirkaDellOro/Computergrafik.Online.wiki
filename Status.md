@@ -63,17 +63,17 @@
 # 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Skalieren und Beschneiden |   |   |   |   |
-|(A) Farbtiefenreduktion |   |   |   |   |
-|(I) Farbtiefenreduktion |   |   |   |   |
-|(A) RLE |   |   |   |   |
-|(A) LZW |   |   |   |   |
-|(A) Huffman-Kodierung |   |   |   |   |
-|(A) JPG |   |   |   |   |
-|(I) JPG |   |   |   |   |
-|(A) GIF |   |   |   |   |
-|(A) PNG |   |   |   |   |
+|(A) Einleitung |   |   |   | X  |
+|(A) Skalieren und Beschneiden |   |   | X  |   |
+|(A) Farbtiefenreduktion |   | X  |   |   |
+|(I) Farbtiefenreduktion |   | X  |   |   |
+|(A) RLE |   |   | X  |   |
+|(A) LZW |   |   | X  |   |
+|(A) Huffman-Kodierung |   | X  |   |   |
+|(A) JPG | X  |   |   |   |
+|(I) JPG | X  |   |   |   |
+|(A) GIF |   | X  |   |   |
+|(A) PNG |   | X  |   |   |
 |(A) Tipps & Tricks |   | X |   |   |
 
 # 7. Vektorgrafik
@@ -120,16 +120,16 @@
 # 10. Shader
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Vertex Shader |   |   |   |   |
-|(I) Vertex Shader |   |   |   |   |
-|(A) Geometry Shader |   |   |   |   |
-|(A) Pixel- / Fragment-Shader |   |   |   |   |
-|(A) Flat-Shading |   |   |   |   |
-|(A) Gouraud-Shading |   |   |   |   |
-|(A) Phong-Shading |   |   |   |   |
-|(I) Vergleich der Shader |   |   |   |   |
-|(A) Toon-/Cell-Shading |   |   |   |   |
+|(A) Einleitung | X  |   |   |   |
+|(A) Vertex Shader | X  |   |   |   |
+|(I) Vertex Shader | X  |   |   |   |
+|(A) Geometry Shader | X  |   |   |   |
+|(A) Pixel- / Fragment-Shader | X  |   |   |   |
+|(A) Flat-Shading | X  |   |   |   |
+|(A) Gouraud-Shading | X  |   |   |   |
+|(A) Phong-Shading | X  |   |   |   |
+|(I) Vergleich der Shader | X  |   |   |   |
+|(A) Toon-/Cell-Shading |X   |   |   |   |
 
 # 11. Modellierung
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
