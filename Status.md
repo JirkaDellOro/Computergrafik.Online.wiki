@@ -128,7 +128,7 @@
 |(A) Flat-Shading |   | X  |   |   |
 |(A) Gouraud-Shading |   | X  |   |   |
 |(A) Phong-Shading | X  |   |   |   |
-|(I) Vergleich der Shader | X  |   |   |   |
+|(I) Vergleich der Shader |   | X  |   |   |
 |(A) Toon-/Cell-Shading |X   |   |   |   |
 |(A) Programmierung eines Shaders |X   |   |   |   |
 
