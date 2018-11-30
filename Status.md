@@ -5,7 +5,7 @@
 |(A) Dezimalsystem |   |   | x  |   |
 |(A) Binärsystem |   |   | x  |   |
 |(A) Hexadezimalsystem|   |   |  x |   |
-|(I) Zahlensysteme |  x |   |   |   |
+|(I) Zahlensysteme |   | x  |   |   |
 |(A) Bits und Bytes |   |   | x  |   |
 |(A) Maßeinheiten für Datenmengen | x  |   |   |   |
 
