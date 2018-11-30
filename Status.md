@@ -74,7 +74,7 @@
 |(I) JPG |   |   |   |   |
 |(A) GIF |   |   |   |   |
 |(A) PNG |   |   |   |   |
-|(A) Tipps & Tricks |   |   |   |   |
+|(A) Tipps & Tricks |   | X |   |   |
 
 # 7. Vektorgrafik
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
