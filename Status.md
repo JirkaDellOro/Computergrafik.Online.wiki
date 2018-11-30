@@ -121,9 +121,9 @@
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 |(A) Einleitung | X  |   |   |   |
-|(A) Vertex Shader | X  |   |   |   |
+|(A) Vertex Shader |   | X  |   |   |
 |(I) Vertex Shader |   | X  |   |   |
-|(A) Geometry Shader | X  |   |   |   |
+|(A) Geometry Shader |   | X  |   |   |
 |(A) Pixel- / Fragment-Shader | X  |   |   |   |
 |(A) Flat-Shading |   | X  |   |   |
 |(A) Gouraud-Shading |   | X  |   |   |
