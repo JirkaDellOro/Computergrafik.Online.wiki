@@ -130,6 +130,7 @@
 |(A) Phong-Shading | X  |   |   |   |
 |(I) Vergleich der Shader | X  |   |   |   |
 |(A) Toon-/Cell-Shading |X   |   |   |   |
+|(A) Programmierung eines Shaders |X   |   |   |   |
 
 # 11. Modellierung
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
