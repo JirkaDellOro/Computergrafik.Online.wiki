@@ -1,13 +1,13 @@
 # 1. Bits und Bytes
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung  |   |   |   |   |
-|(A) Dezimalsystem |   |   |   |   |
-|(A) Binärsystem |   |   |   |   |
-|(A) Hexadezimalsystem|   |   |   |   |
-|(I) Zahlensysteme |   |   |   |   |
-|(A) Bits und Bytes |   |   |   |   |
-|(A) Maßeinheiten für Datenmengen |   |   |   |   |
+|(A) Einleitung  |   |   | x  |   |
+|(A) Dezimalsystem |   |   | x  |   |
+|(A) Binärsystem |   |   |   | x  |
+|(A) Hexadezimalsystem|   |   |  x |   |
+|(I) Zahlensysteme |  x |   |   |   |
+|(A) Bits und Bytes |   |   | x  |   |
+|(A) Maßeinheiten für Datenmengen | x  |   |   |   |
 
 # 2. Farbsysteme
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
@@ -40,10 +40,10 @@
 # 4. Farbmischmodi
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Verschiedene Farbmischmodi |   |   |   |   |
-|(I) Verschiedene Farbmischmodi |   |   |   |   |
-|(A) Histogramme |   |   |   |   |
+|(A) Einleitung |  x |   |   |   |
+|(A) Verschiedene Farbmischmodi |  x |   |   |   |
+|(I) Verschiedene Farbmischmodi |   |   | x  |   |
+|(A) Histogramme | x  |   |   |   |
 
 # 5. Auflösung und Ausgabe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
