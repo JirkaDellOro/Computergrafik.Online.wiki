@@ -154,18 +154,18 @@
 # 12. Texturen
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(I) Einleitung |   |   |   |   |
-|(A) Texturkoordinaten |   |   |   |   |
-|(A) UV-Mapping |   |   |   |   |
-|(I) UV-Mapping |   |   |   |   |
-|(A) Mip-Mapping |   |   |   |   |
-|(A) Bump-Mapping |   |   |   |   |
-|(A) Normal-Mapping |   |   |   |   |
-|(A) Displacement-Mapping |   |   |   |   |
-|(I) Vergleich |   |   |   |   |
-|(A) Environment-Mapping |   |   |   |   |
-|(A) Kubisches Environment-Mapping |   |   |   |   |
+|(A) Einleitung |   | x |   |   |
+|(I) Einleitung | x |   |   |   |
+|(A) Texturkoordinaten |   | x |   |   |
+|(A) UV-Mapping | x |   |   |   |
+|(I) UV-Mapping | x |   |   |   |
+|(A) Mip-Mapping |   | x |   |   |
+|(A) Bump-Mapping |   | x |   |   |
+|(A) Normal-Mapping |   | x |   |   |
+|(A) Displacement-Mapping | x |   |   |   |
+|(I) Vergleich | x |   |   |   |
+|(A) Environment-Mapping |   | x |   |   |
+|(A) Kubisches Environment-Mapping |   | x |   |   |
 
 # 13. Animation
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
