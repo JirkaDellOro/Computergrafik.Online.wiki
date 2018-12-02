@@ -162,7 +162,7 @@
 |(A) Mip-Mapping |   | x |   |   |
 |(A) Bump-Mapping |   | x |   |   |
 |(A) Normal-Mapping |   | x |   |   |
-|(A) Displacement-Mapping | x |   |   |   |
+|(A) Displacement-Mapping |   | x |   |   |
 |(I) Vergleich | x |   |   |   |
 |(A) Environment-Mapping |   | x |   |   |
 |(A) Kubisches Environment-Mapping |   | x |   |   |
