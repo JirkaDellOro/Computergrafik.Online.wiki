@@ -12,18 +12,18 @@
 # 2. Farbsysteme
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Farbsehen|   |   |   |   |
-|(I) Farbsehen|   |   |   |   |
-|(A) Additive Farbmischung |   |   |   |   |
-|(A) RGB-Farbsystem |   |   |   |   |
-|(I) RGB-Farbsystem |   |   |   |   |
-|(A) HSB-Farbsystem |   |   |   |   |
-|(I) HSB-Farbsystem |   |   |   |   |
-|(A) YUV- und YCbCr-Farbsystem |   |   |   |   |
-|(A) Subtraktive Farbmischung (CMY) |   |   |   |   |
-|(A) CMYK-Farbsystem |   |   |   |   |
-|(A) LAB-Farbsystem |   |   |   |   |
+|(A) Einleitung |   |   | x |   |
+|(A) Farbsehen|   |   | x |   |
+|(I) Farbsehen|   |   | x |   |
+|(A) Additive Farbmischung |   |   | x |   |
+|(A) RGB-Farbsystem |   | x |   |   |
+|(I) RGB-Farbsystem |   | x |   |   |
+|(A) HSB-Farbsystem |   |   | x |   |
+|(I) HSB-Farbsystem |   | x |   |   |
+|(A) YUV- und YCbCr-Farbsystem |   |   | x |   |
+|(A) Subtraktive Farbmischung (CMY) |   |   | x |   |
+|(A) CMYK-Farbsystem |   |   | x |   |
+|(A) LAB-Farbsystem |   | x |   |   |
 
 # 3. Rastergrafik und Farbtiefe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
