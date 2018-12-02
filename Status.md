@@ -157,7 +157,7 @@
 |(A) Einleitung |   | x |   |   |
 |(I) Einleitung | x |   |   |   |
 |(A) Texturkoordinaten |   | x |   |   |
-|(A) UV-Mapping | x |   |   |   |
+|(A) UV-Mapping |   | x |   |   |
 |(I) UV-Mapping | x |   |   |   |
 |(A) Mip-Mapping |   | x |   |   |
 |(A) Bump-Mapping |   | x |   |   |
