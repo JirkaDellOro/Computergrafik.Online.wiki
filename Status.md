@@ -16,7 +16,7 @@
 |(A) Farbsehen|   |   | x |   |
 |(I) Farbsehen|   |   | x |   |
 |(A) Additive Farbmischung |   |   | x |   |
-|(A) RGB-Farbsystem |   | x |   |   |
+|(A) RGB-Farbsystem |   |   | x |   |
 |(I) RGB-Farbsystem | x |   |   |   |
 |(A) HSB-Farbsystem |   |   |   | x |
 |(I) HSB-Farbsystem | x |   |   |   |
