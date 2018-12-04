@@ -48,17 +48,17 @@
 # 5. Auflösung und Ausgabe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-(A) Einleitung |   |   |   |   |
-|(A) Pixel per Inch |   |   |   |   |
-|(I) Pixel per Inch|   |   |   |   |
-|(A) Monitorauflösung |   |   |   |   |
-|(I) Monitorauflösung |   |   |   |   |
-|(A) Drucktechnik |   |   |   |   |
-|(I) Drucktechnik |   |   |   |   |
-|(A) Rasterung im Druck |   |   |   |   |
-|(I) Rasterung im Druck |   |   |   |   |
-|(A) Rasterungwinkelung |   |   |   |   |
-|(I) Rasterungwinkelung |   |   |   |   |
+(A) Einleitung |   |   |   |  x |
+|(A) Pixel per Inch |   |   |   | x  |
+|(I) Pixel per Inch|   |   | x  |   |
+|(A) Monitorauflösung |   |   |   |  x |
+|(I) Monitorauflösung |  |  x |   |   |
+|(A) Drucktechnik |   | x  |   |   |
+|(I) Drucktechnik |   | x  |   |   |
+|(A) Rasterung im Druck |   |x   |   |   |
+|(I) Rasterung im Druck |   |  x |   |   |
+|(A) Rasterungwinkelung |   |  x |   |   |
+|(I) Rasterungwinkelung |   |  x |   |   |
 
 # 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
