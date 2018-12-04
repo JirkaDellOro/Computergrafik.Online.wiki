@@ -40,10 +40,10 @@
 # 4. Farbmischmodi
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |  x |   |   |   |
-|(A) Verschiedene Farbmischmodi |  x |   |   |   |
+|(A) Einleitung |   | x  |   |   |
+|(A) Verschiedene Farbmischmodi |   | x  |   |   |
 |(I) Verschiedene Farbmischmodi |   |   | x  |   |
-|(A) Histogramme | x  |   |   |   |
+|(A) Histogramme |   | x  |   |   |
 
 # 5. Auflösung und Ausgabe
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
@@ -135,21 +135,20 @@
 # 11. Modellierung
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Grundformen |   |   |   |   |
-|(A) Polygonnetze |   |   |   |   |
-|(A) High- und Low-Poly-Modelle |   |   |   |   |
-|(I) High- und Low-Poly-Modelle |   |   |   |   |
-|(A) Extrudieren |   |   |   |   |
-|(A) Subdivision |   |   |   |   |
-|(I) Subdivision |   |   |   |   |
-|(A) Lathe / Rotationskörper |   |   |   |   |
-|(A) Edge-Flow |   |   |   |   |
-|(A) Sculpting |   |   |   |   |
-|(A) Mirror-Modifier |   |   |   |   |
-|(I) Mirror-Modifier |   |   |   |   |
-|(A) Boolean Operation |   |   |   |   |
-|(I) Boolean Operation |   |   |   |   |
+|(A) Einleitung | x  |   |   |   |
+|(A) Grundformen |  x |   |   |   |
+|(A) Polygonnetze |  x |   |   |   |
+|(A) High- und Low-Poly-Modelle | x  |   |   |   |
+|(I) High- und Low-Poly-Modelle | x |   |   |   |
+|(A) Extrudieren | x  |   |   |   |
+|(A) Subdivision | x |   |   |   |
+|(I) Subdivision | x  |   |   |   |
+|(A) Lathe / Rotationskörper | x  |   |   |   |
+|(A) Sculpting | x  |   |   |   |
+|(A) Mirror-Modifier | x  |   |   |   |
+|(I) Mirror-Modifier |  x |   |   |   |
+|(A) Boolean Operation | x  |   |   |   |
+|(I) Boolean Operation |  x |   |   |   |
 
 # 12. Texturen
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
