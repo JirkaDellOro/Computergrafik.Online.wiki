@@ -51,12 +51,12 @@
 (A) Einleitung |   |   |   |  x |
 |(A) Pixel per Inch |   |   |   | x  |
 |(I) Pixel per Inch|   |   | x  |   |
-|(A) Monitorauflösung |   |   |   |  x |
+|(A) Monitorauflösung |   |   | x  |   |
 |(I) Monitorauflösung |  |  x |   |   |
 |(A) Drucktechnik |   |  |   |  x |
 |(I) Drucktechnik |   | x  |   |   |
-|(A) Rasterung im Druck |   |x   |   |   |
-|(I) Rasterung im Druck |   |  x |   |   |
+|(A) Druckraster |   |   |   |  x |
+|(I) Druck |   |  x |   |   |
 |(A) Rasterungwinkelung |   |  x |   |   |
 |(I) Rasterungwinkelung |   |  x |   |   |
 
