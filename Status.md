@@ -57,8 +57,8 @@
 |(I) Drucktechnik |   | x  |   |   |
 |(A) Druckraster |   |   |   |  x |
 |(I) Druck |   |  x |   |   |
-|(A) Rasterungwinkelung |   |  x |   |   |
-|(I) Rasterungwinkelung |   |  x |   |   |
+|(A) Rasterwinkelung |   |  x |   |   |
+|(I) Rasterwinkelung |   |  x |   |   |
 
 # 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
