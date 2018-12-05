@@ -64,11 +64,11 @@
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 |(A) Einleitung |   |   |   | X  |
-|(A) Skalieren und Beschneiden |   |   | X  |   |
+|(A) Skalieren und Beschneiden |   |   |   | X  |
 |(A) Farbtiefenreduktion |   | X  |   |   |
 |(I) Farbtiefenreduktion |   | X  |   |   |
 |(A) RLE |   |   |   | X  |
-|(A) LZW |   |   | X  |   |
+|(A) LZW |   |   |   | X  |
 |(A) Huffman-Kodierung |   | X  |   |   |
 |(A) JPG | X  |   |   |   |
 |(I) JPG | X  |   |   |   |
