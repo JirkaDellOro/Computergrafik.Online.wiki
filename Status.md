@@ -33,7 +33,7 @@
 |(A) Hexadezimaler Farbcode |   |   |  o |   |
 |(I) Hexadezimaler Farbcode |   |o   |   |   |
 |(A) Farbtiefe 16/24 Bit |   |   | o  |   |
-|(I) Farbtiefe 16/24 Bit|   |   |   |  o |
+|(I) Farbtiefe 16/24 Bit|   |   |   |   |o
 |(A) Indizierte Farben|   |   | o  |  |
 |(A) Speicherbedarf |   |   |  o |   |
 |(I) Speicherbedarf |   |   |  o |   |
