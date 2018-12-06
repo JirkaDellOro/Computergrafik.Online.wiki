@@ -1,7 +1,6 @@
-o = in Arbeit, x = Fertig
 # 1. Bits und Bytes
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung  |   | o  |   |
 (A) Dezimalsystem |   | o  |   |
 (A) Binärsystem |   | o  |   |
@@ -11,7 +10,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 (A) Maßeinheiten für Datenmengen |   | o  |   |
 # 2. Farbsysteme
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   | o |
 (A) Farbsehen|   | o |   |
 (I) Farbsehen| o |   |   |
@@ -27,7 +26,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 
 # 3. Rastergrafik und Farbtiefe
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Farbtiefe Graustufen |   | o |   |
 (A) Farbtiefe Graustufen - Interaktion |   |  o |   |
 (A) Hexadezimaler Farbcode |   |  o |   |
@@ -40,7 +39,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 
 # 4. Farbmischmodi
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung | x |    |   |
 (A) Verschiedene Farbmischmodi | x  |   |   |
 (I) Verschiedene Farbmischmodi |   | o  |   |
@@ -48,7 +47,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 
 # 5. Auflösung und Ausgabe
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   |  o |
 (A) Pixel per Inch |   |   | o  |
 (I) Pixel per Inch|   | o  |   |
@@ -63,7 +62,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   | o  |
 (A) Skalieren und Beschneiden |   |   | o  |
 (A) Farbtiefenreduktion | x |   |   |
@@ -79,7 +78,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 
 # 7. Vektorgrafik
 Kapitel |Drehbuch  |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   | o |
 (A) Aufbau von Vektoren |   |   | o |
 (I) Aufbau von Vektoren| o |   |   |
@@ -98,7 +97,7 @@ Kapitel |Drehbuch  |Produktion  |Sprache
 
 # 8. Szenenaufbau
 Kapitel |Drehbuch |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   |   |
 (A) Polygonnetze/Meshes|   |   |   |
 (I) Polygonnetze/Meshes |   |   |   |
@@ -117,7 +116,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 
 # 9. Rendering
 Kapitel |Drehbuch |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   |   |
 (A) Modell-Transformation |   |   |   |
 (A) Kamera-Transformation |   |   |   |
@@ -132,7 +131,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 
 # 10. Shader
 Kapitel |Drehbuch |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung | o  |   |   |
 (A) Vertex Shader | x  |   |   |
 (I) Vertex Shader | x  |   |   |
@@ -147,7 +146,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 
 # 11. Modellierung
 Kapitel |Drehbuch |Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung | o  |   |   |
 (A) Grundformen |  o |   |   |
 (A) Polygonnetze |  o |   |   |
@@ -165,7 +164,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 
 # 12. Texturen
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung | x |   |   |
 (I) Einleitung | o |   |   |
 (A) Texturkoordinaten | x |   |   |
@@ -181,7 +180,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 
 # 13. Animation
 Kapitel |Drehbuch | Produktion  |Sprache
----|---|---|---
+---|:-:|:-:|:-:
 (A) Einleitung |   |   |   | 
 (A) Animationstechniken |   |   |   |
 (I) Animationstechniken |   |   |   |
