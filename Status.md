@@ -81,10 +81,12 @@
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
 |(A) Einleitung |   |   |   | x |
-|(A) Eigenschaften |   |   |   | x |
-|(I) Eigenschaften | x |   |   |   |
-|(A) Kurven |   |   |   | x |
-|(I) Kurven | x |   |   |   |
+|(A) Aufbau von Vektoren |   |   |   | x |
+|(I) Aufbau von Vektoren| x |   |   |   |
+|(A) Unterschied zu Rastergrafiken |   |   |   | x |
+|(I) Unterschied zu Rastergrafiken | x |   |   |   |
+|(A) Kurven und Splines |   |   |   | x |
+|(I) Kurven und Splines |   | x |   |   |
 |(A) Transformationen |   |   |   | x |
 |(A) Verkettung |   |   |   | x |
 |(I) Verkettung | x |   |   |   |
@@ -92,7 +94,7 @@
 |(I) Rasterung | x |   |   |   |
 |(A) Vektorisieren|   | x |   |   |
 |(I) Vektorisieren | x |   |   |   |
-|(A) Einsatz von Vektorgrafiken |   |   |   | x |
+
 
 # 8. Szenenaufbau
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
