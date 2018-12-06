@@ -1,6 +1,6 @@
 # 1. Bits und Bytes
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung  |   |   | x  |   |
 |(A) Dezimalsystem |   |   | x  |   |
 |(A) Binärsystem |   |   | x  |   |
@@ -11,7 +11,7 @@
 
 # 2. Farbsysteme
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   |   |   | x |
 |(A) Farbsehen|   |   | x |   |
 |(I) Farbsehen| x |   |   |   |
@@ -27,7 +27,7 @@
 
 # 3. Rastergrafik und Farbtiefe
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Farbtiefe Graustufen |   |   |   | x  |
 |(A) Farbtiefe Graustufen - Interaktion |   |   |   | x  |
 |(A) Hexadezimaler Farbcode |   |   |   |  x |
@@ -40,7 +40,7 @@
 
 # 4. Farbmischmodi
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   | x  |   |   |
 |(A) Verschiedene Farbmischmodi |   | x  |   |   |
 |(I) Verschiedene Farbmischmodi |   |   | x  |   |
@@ -48,7 +48,7 @@
 
 # 5. Auflösung und Ausgabe
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 (A) Einleitung |   |   |   |  x |
 |(A) Pixel per Inch |   |   |   | x  |
 |(I) Pixel per Inch|   |   | x  |   |
@@ -63,7 +63,7 @@
 
 # 6. Bilddatenreduktion
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   |   |   | X  |
 |(A) Skalieren und Beschneiden |   |   |   | X  |
 |(A) Farbtiefenreduktion |   | X  |   |   |
@@ -79,7 +79,7 @@
 
 # 7. Vektorgrafik
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   |   |   | x |
 |(A) Aufbau von Vektoren |   |   |   | x |
 |(I) Aufbau von Vektoren| x |   |   |   |
@@ -98,7 +98,7 @@
 
 # 8. Szenenaufbau
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   |   |   |   |
 |(A) Polygonnetze/Meshes|   |   |   |   |
 |(I) Polygonnetze/Meshes |   |   |   |   |
@@ -117,12 +117,12 @@
 
 # 9. Rendering
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 | |   |   |   |   |
 
 # 10. Shader
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung | X  |   |   |   |
 |(A) Vertex Shader |   | X  |   |   |
 |(I) Vertex Shader |   | X  |   |   |
@@ -137,7 +137,7 @@
 
 # 11. Modellierung
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung | x  |   |   |   |
 |(A) Grundformen |  x |   |   |   |
 |(A) Polygonnetze |  x |   |   |   |
@@ -155,7 +155,7 @@
 
 # 12. Texturen
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   | x |   |   |
 |(I) Einleitung | x |   |   |   |
 |(A) Texturkoordinaten |   | x |   |   |
@@ -171,7 +171,7 @@
 
 # 13. Animation
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
-|---|---|---|---|---|
+|---|---|---|---|---|---
 |(A) Einleitung |   |   |   |   |
 |(A) Animationstechniken |   |   |   |   |
 |(I) Animationstechniken |   |   |   |   |
