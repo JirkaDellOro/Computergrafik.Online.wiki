@@ -7,7 +7,7 @@
 |(A) Hexadezimalsystem|   |   |  x |   |
 |(I) Zahlensysteme |   |   |   | x  |
 |(A) Bits und Bytes |   |   | x  |   |
-|(A) Maßeinheiten für Datenmengen | x  |   |   |   |
+|(A) Maßeinheiten für Datenmengen |   |   | x  |   |
 
 # 2. Farbsysteme
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
