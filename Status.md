@@ -8,7 +8,7 @@
 |(I) Zahlensysteme |   |   |   | o  |
 |(A) Bits und Bytes |   |   | o  |   |
 |(A) Maßeinheiten für Datenmengen |   |   | o  |   |
-#| 2. Farbsysteme
+# 2. Farbsysteme
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
 |---|---|---|---|---|---
 |(A) Einleitung |   |   |   | o |
