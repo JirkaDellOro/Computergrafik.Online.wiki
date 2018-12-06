@@ -35,7 +35,7 @@
 |(A) Farbtiefe 16/24 Bit |   |   |   |  x |
 |(I) Farbtief|   |   |   | x  |
 |(A) Indizierte Farben|   |   |   | x  |
-|A) Speicherbedarf |   |   |   | x  |
+|A) Speicherbedarf |   |   |  x |   |
 |(I) Speicherbedarf |   |   |  x |   |
 
 # 4. Farbmischmodi
