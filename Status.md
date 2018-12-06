@@ -1,3 +1,4 @@
+o = in Arbeit, x = Fertig
 # 1. Bits und Bytes
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|---|---|---
