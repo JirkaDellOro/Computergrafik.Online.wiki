@@ -60,18 +60,20 @@
 - (A) Tipps & Tricks
 ## 7. Vektorgrafik
 - (A) Einleitung
-- (A) Eigenschaften
-- (I) Eigenschaften
-- (A) Kurven
-- (I) Kurven
+- (A) Aufbau von Vektoren
+- (I) Aufbau von Vektoren
+- (A) Unterschied zu Rastergrafiken
+- (I) Unterschied zu Rastergrafiken
+- (A) Kurven und Splines
+- (I) Kurven und Splines
 - (A) Transformationen
 - (A) Verkettung
 - (I) Verkettung
-- (A) Rasterung
-- (I) Rasterung
+- (A) Rasterung von Vektorgrafiken
+- (I) Rasterung von Vektorgrafiken
 - (A) Vektorisieren
 - (I) Vektorisieren
-- (A) Einsatz von Vektorgrafiken
+
 ## 8. Szenenaufbau 
 - (A) Einleitung
 - (A) Polygonnetze/Meshes
