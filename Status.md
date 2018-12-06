@@ -80,19 +80,19 @@
 # 7. Vektorgrafik
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   |   |   |
-|(A) Eigenschaften |   |   |   |   |
-|(I) Eigenschaften |   |   |   |   |
-|(A) Kurven |   |   |   |   |
-|(I) Kurven |   |   |   |   |
-|(A) Transformationen |   |   |   |   |
-|(A) Verkettung |   |   |   |   |
-|(I) Verkettung |   |   |   |   |
-|(A) Rasterung |   |   |   |   |
-|(I) Rasterung |   |   |   |   |
-|(A) Vektorisieren|   |   |   |   |
-|(I) Vektorisieren |   |   |   |   |
-|(A) Einsatz von Vektorgrafiken |   |   |   |   |
+|(A) Einleitung |   |   |   | x |
+|(A) Eigenschaften |   |   |   | x |
+|(I) Eigenschaften | x |   |   |   |
+|(A) Kurven |   |   |   | x |
+|(I) Kurven | x |   |   |   |
+|(A) Transformationen |   |   |   | x |
+|(A) Verkettung |   |   |   | x |
+|(I) Verkettung | x |   |   |   |
+|(A) Rasterung |   | x |   |   |
+|(I) Rasterung | x |   |   |   |
+|(A) Vektorisieren|   | x |   |   |
+|(I) Vektorisieren | x |   |   |   |
+|(A) Einsatz von Vektorgrafiken |   |   |   | x |
 
 # 8. Szenenaufbau
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
