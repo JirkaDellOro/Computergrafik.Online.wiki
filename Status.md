@@ -118,7 +118,17 @@
 # 9. Rendering
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
 |---|---|---|---|---|---
-| |   |   |   |   |
+|(A) Einleitung |   |   |   |   |
+|(A) Modell-Transformation |   |   |   |   |
+|(A) Kamera-Transformation |   |   |   |   |
+|(A) Projektions-Tarnsformation |   |   |   |   |
+|(A) Clipping |   |   |   |   |
+|(A) Culling |   |   |   |   |
+|(A) Rasterisierung |   |   |   |   |
+|(A) z-Buffer |   |   |   |   |
+|(A) Raytracing |   |   |   |   |
+|(I) Raytracing |   |   |   |   |
+|(A) Volumengrafik |   |   |   |   |
 
 # 10. Shader
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
