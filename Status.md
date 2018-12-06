@@ -51,13 +51,13 @@
 (A) Einleitung |   |   |   |  x |
 |(A) Pixel per Inch |   |   |   | x  |
 |(I) Pixel per Inch|   |   | x  |   |
-|(A) Monitorauflösung |   |   | x  |   |
+|(A) Monitorauflösung |   |   |   |  x |
 |(I) Monitorauflösung |  |  x |   |   |
 |(A) Drucktechnik |   |  |   |  x |
 |(I) Drucktechnik |   | x  |   |   |
 |(A) Druckraster |   |   |   |  x |
 |(I) Druck |   |  x |   |   |
-|(A) Rasterwinkelung |   |  x |   |   |
+|(A) Rasterwinkelung |   |   |   |  x |
 |(I) Rasterwinkelung |   |  x |   |   |
 
 # 6. Bilddatenreduktion
