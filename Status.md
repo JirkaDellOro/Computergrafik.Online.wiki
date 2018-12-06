@@ -12,7 +12,7 @@
 # 2. Farbsysteme
 | Kapitel |Planung | To Do  |Work in Progress   |Done   |
 |---|---|---|---|---|
-|(A) Einleitung |   |   | x |   |
+|(A) Einleitung |   |   |   | x |
 |(A) Farbsehen|   |   | x |   |
 |(I) Farbsehen| x |   |   |   |
 |(A) Additive Farbmischung |   |   |   | x |
