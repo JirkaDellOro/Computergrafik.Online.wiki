@@ -28,14 +28,14 @@
 # 3. Rastergrafik und Farbtiefe
 | Kapitel |Planung | To Do  |Anim/Inter   |Ton   |Done
 |---|---|---|---|---|---
-|(A) Farbtiefe Graustufen |   |   |   | o  |
-|(A) Farbtiefe Graustufen - Interaktion |   |   |   | o  |
-|(A) Hexadezimaler Farbcode |   |   |   |  o |
-|(I) Hexadezimaler Farbcode |   |   | o  |   |
-|(A) Farbtiefe 16/24 Bit |   |   |   |  o |
-|(I) Farbtief|   |   |   | o  |
-|(A) Indizierte Farben|   |   |   | o  |
-|A) Speicherbedarf |   |   |  o |   |
+|(A) Farbtiefe Graustufen |   |   | o |   |
+|(A) Farbtiefe Graustufen - Interaktion |   |   |  o |   |
+|(A) Hexadezimaler Farbcode |   |   |  o |   |
+|(I) Hexadezimaler Farbcode |   |o   |   |   |
+|(A) Farbtiefe 16/24 Bit |   |   | o  |  o |
+|(I) Farbtiefe 16/24 Bit|   |   |   |  o |
+|(A) Indizierte Farben|   |   | o  |  |
+|(A) Speicherbedarf |   |   |  o |   |
 |(I) Speicherbedarf |   |   |  o |   |
 
 # 4. Farbmischmodi
