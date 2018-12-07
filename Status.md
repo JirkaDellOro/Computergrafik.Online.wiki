@@ -79,20 +79,20 @@ Kapitel |Drehbuch |Produktion  |Sprache
 # 7. Vektorgrafik
 Kapitel |Drehbuch  |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   | o |
-(A) Aufbau von Vektoren |   |   | o |
-(I) Aufbau von Vektoren| o |   |   |
-(A) Unterschied zu Rastergrafiken |   |   | o |
-(I) Unterschied zu Rastergrafiken | o |   |   |   |
-(A) Kurven und Splines |   |   | o |
+(A) Einleitung |   | x |   |
+(A) Aufbau von Vektoren |   | x |  |
+(I) Aufbau von Vektoren| x |   |   |
+(A) Unterschied zu Rastergrafiken |   | x |   |
+(I) Unterschied zu Rastergrafiken | x |   |   |   |
+(A) Kurven und Splines |   | x |   |
 (I) Kurven und Splines | x |   |   |
-(A) Transformationen |  |   | o |
-(A) Verkettung |  |   | o |
-(I) Verkettung | o |  |   |
+(A) Transformationen |  | x |   |
+(A) Verkettung |  | x |  |
+(I) Verkettung | x |  |   |
 (A) Rasterung | x |   |   |
-(I) Rasterung | o |   |   |   |
+(I) Rasterung | x |   |   |   |
 (A) Vektorisieren| x |   |   |
-(I) Vektorisieren | o |   |   |   |
+(I) Vektorisieren | x |   |   |   |
 
 
 # 8. Szenenaufbau
@@ -181,14 +181,14 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 13. Animation
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   |   | 
-(A) Animationstechniken |   |   |   |
-(I) Animationstechniken |   |   |   |
-(A) Interpolationsmethoden |   |   |   |
-(I) Interpolationsmethoden |   |   |   |
-(A) Kinematikmethoden |   |   |   |
-(I) Kinematikmethoden |   |   |   |
-(A) Bones |   |   |   |
-(I) Bones |   |   |   |
-(A) Partikelsysteme |   |   |   |
-(I) Partikelsysteme |   |   |   |
+(A) Einleitung | x |   |   | 
+(A) Animationstechniken | x |   |   |
+(I) Animationstechniken | x |   |   |
+(A) Interpolationsmethoden | x |   |   |
+(I) Interpolationsmethoden | x |   |   |
+(A) Kinematikmethoden | x |   |   |
+(I) Kinematikmethoden | x |   |   |
+(A) Bones | x |   |   |
+(I) Bones | x |   |   |
+(A) Partikelsysteme | x |   |   |
+(I) Partikelsysteme | x |   |   |
