@@ -48,17 +48,17 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 5. Auflösung und Ausgabe
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   |  o |
-(A) Pixel per Inch |   |   | o  |
-(I) Pixel per Inch|   | o  |   |
-(A) Monitorauflösung |   |   |  o |
-(I) Monitorauflösung |  |  o |   |   |
-(A) Drucktechnik |  |   |  o |
-(I) Drucktechnik | x  |   |   |
-(A) Druckraster |   |   |  o |
-(I) Druck | x |   |   |
-(A) Rasterwinkelung |   |   |  o |
-(I) Rasterwinkelung | x |   |   |
+(A) Einleitung |  x | x  |   |
+(A) Pixel per Inch |  x |  x |   |
+(I) Pixel per Inch|  x | o  |   |
+(A) Monitorauflösung | x  |  x |   |
+(I) Monitorauflösung |x  | o  |   |   |
+(A) Drucktechnik | x | x  |   |
+(I) Drucktechnik |  x | o  |   |
+(A) Druckraster | x  |  x |   |
+(I) Druck | x | o  |   |
+(A) Rasterwinkelung | x  | x  |   |
+(I) Rasterwinkelung | x |  o |   |
 
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
