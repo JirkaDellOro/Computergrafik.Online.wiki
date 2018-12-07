@@ -1,12 +1,12 @@
 # 1. Bits und Bytes
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung  |   | o  |   |
-(A) Dezimalsystem |   | o  |   |
-(A) Binärsystem |   | o  |   |
-(A) Hexadezimalsystem|   |  o |   |
+(A) Einleitung  |   | x  |   |
+(A) Dezimalsystem |   | x  |   |
+(A) Binärsystem |   | x  |   |
+(A) Hexadezimalsystem|   |  x |   |
 (I) Zahlensysteme |   |   | o  |
-(A) Bits und Bytes |   | o  |   |
+(A) Bits und Bytes |   | x  |   |
 (A) Maßeinheiten für Datenmengen |   | o  |   |
 # 2. Farbsysteme
 Kapitel |Drehbuch | Produktion  |Sprache
