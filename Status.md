@@ -110,9 +110,9 @@ Kapitel |Drehbuch |Produktion  |Sprache
 (I) Lichtquellen-Typen | x  |   |   |
 (A) Kamera | x  |   |   |
 (I) Kamera | x  |   |   |
-(A) Perspektivische Projektion |   |   |   |
-(A) Parallelprojektion |   |   |   |
-(I) Projektion|   |   |   |
+(A) Perspektivische Projektion |  x |   |   |
+(A) Parallelprojektion | x  |   |   |
+(I) Projektion|  x |   |   |
 
 # 9. Rendering
 Kapitel |Drehbuch |Produktion  |Sprache
