@@ -98,18 +98,18 @@ Kapitel |Drehbuch  |Produktion  |Sprache
 # 8. Szenenaufbau
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   |   |
-(A) Polygonnetze/Meshes|   |   |   |
-(I) Polygonnetze/Meshes |   |   |   |
-(A) Transformationen |   |   |   |
-(I) Transformationen|   |   |   |
-(A) Hierarchie |   |   |   |
-(I) Hierarchie |   |   |   |
-(A) Farbe und Licht |   |   |   |
-(A) Lichtquellen-Typen |   |   |   |
-(I) Lichtquellen-Typen |   |   |   |
-(A) Kamera |   |   |   |
-(I) Kamera |   |   |   |
+(A) Einleitung | x  |   |   |
+(A) Polygonnetze/Meshes| x  |   |   |
+(I) Polygonnetze/Meshes |  x |   |   |
+(A) Transformationen | x  |   |   |
+(I) Transformationen| x  |   |   |
+(A) Hierarchie |  x |   |   |
+(I) Hierarchie | x  |   |   |
+(A) Farbe und Licht | x  |   |   |
+(A) Lichtquellen-Typen | x  |   |   |
+(I) Lichtquellen-Typen | x  |   |   |
+(A) Kamera | x  |   |   |
+(I) Kamera | x  |   |   |
 (A) Perspektivische Projektion |   |   |   |
 (A) Parallelprojektion |   |   |   |
 (I) Projektion|   |   |   |
