@@ -49,10 +49,10 @@ Kapitel |Drehbuch | Produktion  |Sprache
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
 (A) Einleitung |  x | x  |   |
-(A) Pixel per Inch |  x |  x |   |
-(I) Pixel per Inch|  x | o  |   |
+(A) Pixels per Inch |  x |  x |   |
+(I) Pixels per Inch|  x | o  |   |
 (A) Monitorauflösung | x  |  x |   |
-(I) Monitorauflösung |x  | o  |   |   |
+(I) Monitorauflösung |o  | o  |   |   |
 (A) Drucktechnik | x | x  |   |
 (I) Drucktechnik |  x | o  |   |
 (A) Druckraster | x  |  x |   |
