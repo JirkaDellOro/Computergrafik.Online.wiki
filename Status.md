@@ -167,15 +167,15 @@ Kapitel |Drehbuch |Produktion  |Sprache
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
 (A) Einleitung | x |   |   |
-(I) Einleitung | o |   |   |
+(I) Einleitung | x |   |   |
 (A) Texturkoordinaten | x |   |   |
 (A) UV-Mapping | x |   |   |
-(I) UV-Mapping | o |   |   |
+(I) UV-Mapping | x |   |   |
 (A) Mip-Mapping | x |   |   |
 (A) Bump-Mapping | x |   |   |
 (A) Normal-Mapping | x |   |   |
 (A) Displacement-Mapping | x |   |   |
-(I) Vergleich | o |   |   |
+(I) Vergleich | x |   |   |
 (A) Environment-Mapping | x |   |   |
 (A) Kubisches Environment-Mapping | x |   |   |
 
