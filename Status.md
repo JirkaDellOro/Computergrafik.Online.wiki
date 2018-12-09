@@ -12,18 +12,18 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 2. Farbsysteme
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   | o |
+(A) Einleitung |   | x |   |
 (A) Farbsehen|   | o |   |
-(I) Farbsehen| o |   |   |
-(A) Additive Farbmischung |   |   | o |
+(I) Farbsehen|   | o |   |
+(A) Additive Farbmischung |   | x |   |
 (A) RGB-Farbsystem |   | o |   |
-(I) RGB-Farbsystem | o |   |   |
-(A) HSB-Farbsystem |   |   | o |
-(I) HSB-Farbsystem | o |   |   |
+(I) RGB-Farbsystem |   |   |   |
+(A) HSB-Farbsystem |   | x |   |
+(I) HSB-Farbsystem |   |   |   |
 (A) YUV- und YCbCr-Farbsystem |   | o |   |
-(A) Subtraktive Farbmischung (CMY) |   |   | o |
+(A) Subtraktive Farbmischung (CMY) |   |   | x |
 (A) CMYK-Farbsystem |   | o |   |
-(A) LAB-Farbsystem | x |   |   |
+(A) LAB-Farbsystem |   |   |   |
 
 # 3. Rastergrafik und Farbtiefe
 Kapitel |Drehbuch | Produktion  |Sprache
