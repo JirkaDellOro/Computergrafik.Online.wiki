@@ -19,11 +19,11 @@ Kapitel |Drehbuch | Produktion  |Sprache
 (A) RGB-Farbsystem |   | o |   |
 (I) RGB-Farbsystem |   |   |   |
 (A) HSB-Farbsystem |   | x |   |
-(I) HSB-Farbsystem |   |   |   |
+(I) HSB-Farbsystem | x |   |   |
 (A) YUV- und YCbCr-Farbsystem |   | o |   |
 (A) Subtraktive Farbmischung (CMY) |   |   | x |
 (A) CMYK-Farbsystem |   | o |   |
-(A) LAB-Farbsystem |   |   |   |
+(A) LAB-Farbsystem | x |   |   |
 
 # 3. Rastergrafik und Farbtiefe
 Kapitel |Drehbuch | Produktion  |Sprache
