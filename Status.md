@@ -64,15 +64,15 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   | o  |
-(A) Skalieren und Beschneiden |   |   | o  |
+(A) Einleitung | X  | X  |   |
+(A) Skalieren und Beschneiden | X  | o  |   |
 (A) Farbtiefenreduktion | x |   |   |
 (I) Farbtiefenreduktion | x |   |   |
-(A) RLE |   |   | o  |
-(A) LZW |   |   | o  |
+(A) RLE | X  | X  |   |
+(A) LZW | X  | X  |   |
 (A) Huffman-Kodierung | x |   |   |
-(A) JPG | o  |   |   |   |
-(I) JPG | o  |   |   |   |
+(A) JPG | X  |   |   |   |
+(I) JPG | X  |   |   |   |
 (A) GIF | x  |   |   |
 (A) PNG | x  |   |   |
 (A) Tipps & Tricks | x |   |   |
