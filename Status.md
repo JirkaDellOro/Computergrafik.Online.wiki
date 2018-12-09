@@ -64,15 +64,15 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | X  | X  |   |
-(A) Skalieren und Beschneiden | X  | o  |   |
+(A) Einleitung | x  | x  |   |
+(A) Skalieren und Beschneiden | x  | o  |   |
 (A) Farbtiefenreduktion | x |   |   |
 (I) Farbtiefenreduktion | x |   |   |
-(A) RLE | X  | X  |   |
-(A) LZW | X  | X  |   |
+(A) RLE | x  | x  |   |
+(A) LZW | x  | x  |   |
 (A) Huffman-Kodierung | x |   |   |
-(A) JPG | X  |   |   |   |
-(I) JPG | X  |   |   |   |
+(A) JPG | x  |   |   |   |
+(I) JPG | x  |   |   |   |
 (A) GIF | x  |   |   |
 (A) PNG | x  |   |   |
 (A) Tipps & Tricks | x |   |   |
@@ -133,15 +133,15 @@ Kapitel |Drehbuch |Produktion  |Sprache
 # 10. Shader
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | o  |   |   |
+(A) Einleitung | x  | x  |   |
 (A) Vertex Shader | x  |   |   |
 (I) Vertex Shader | x  |   |   |
 (A) Geometry Shader | x  |   |   |
-(A) Pixel- / Fragment-Shader | o  |   |   |   |
+(A) Pixel- / Fragment-Shader | x  |   |   |   |
 (A) Flat-Shading | x  |   |   |
 (A) Gouraud-Shading | x  |   |   |
-(A) Phong-Shading | o  |   |   |
-(I) Vergleich der Shader | x  |   |   |
+(A) Phong-Shading | x  |   |   |
+(I) Vergleich der Shader | x  | o  |   |
 (A) Toon-/Cell-Shading | x |   |   |   |
 (A) Programmierung eines Shaders |x   |   |   |   |
 
