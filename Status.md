@@ -21,7 +21,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 (A) HSB-Farbsystem |   | x |   |
 (I) HSB-Farbsystem | x |   |   |
 (A) YUV- und YCbCr-Farbsystem |   | o |   |
-(A) Subtraktive Farbmischung (CMY) |   |   | x |
+(A) Subtraktive Farbmischung (CMY) |   | x |   |
 (A) CMYK-Farbsystem |   | o |   |
 (A) LAB-Farbsystem | x |   |   |
 
