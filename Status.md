@@ -1,3 +1,4 @@
+**Legende:** o = in Arbeit, x = fertig
 # 1. Bits und Bytes
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
