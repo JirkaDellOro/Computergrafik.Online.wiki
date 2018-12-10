@@ -16,7 +16,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 (A) Farbsehen|   | o |   |
 (I) Farbsehen|   | o |   |
 (A) Additive Farbmischung |   | x |   |
-(A) RGB-Farbsystem |   | o |   |
+(A) RGB-Farbsystem |   | x |   |
 (I) RGB-Farbsystem |   |   |   |
 (A) HSB-Farbsystem |   | x |   |
 (I) HSB-Farbsystem | x |   |   |
