@@ -51,15 +51,15 @@ Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
 (A) Einleitung |  x | x  |   |
 (A) Pixels per Inch |  x |  x |   |
-(I) Pixels per Inch|  x | o  |   |
+(I) Pixels per Inch|  x |   |   |
 (A) Monitorauflösung | x  |  x |   |
 (I) Monitorauflösung |o  | o  |   |   |
 (A) Drucktechnik | x | x  |   |
-(I) Drucktechnik |  x | o  |   |
+(I) Drucktechnik |  x |   |   |
 (A) Druckraster | x  |  x |   |
 (I) Druck | x | o  |   |
 (A) Rasterwinkelung | x  | x  |   |
-(I) Rasterwinkelung | x |  o |   |
+(I) Rasterwinkelung | x |   |   |
 
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
