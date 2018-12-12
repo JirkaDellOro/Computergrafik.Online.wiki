@@ -72,7 +72,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 (A) LZW | x  | x  |   |
 (A) Huffman-Kodierung | x |   |   |
 (A) JPG | x  |   |   |   |
-(I) JPG | x  |   |   |   |
+(I) JPG | x  | o  |   |   |
 (A) GIF | x  |   |   |
 (A) PNG | x  |   |   |
 (A) Tipps & Tricks | x |   |   |
@@ -143,7 +143,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 (A) Phong-Shading | x  |   |   |
 (I) Vergleich der Shader | x  | o  |   |
 (A) Toon-/Cell-Shading | x |   |   |   |
-(A) Programmierung eines Shaders |x   |   |   |   |
+(A) Programmierung eines Shaders |x   | x  |   |   |
 
 # 11. Modellierung
 Kapitel |Drehbuch |Produktion  |Sprache
