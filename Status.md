@@ -41,7 +41,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 4. Farbmischmodi
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x |    |   |
+(A) Einleitung | x | o  |   |
 (A) Verschiedene Farbmischmodi | x  |   |   |
 (I) Verschiedene Farbmischmodi |   | o  |   |
 (A) Histogramme | x  |   |   |
