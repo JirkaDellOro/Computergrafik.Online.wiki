@@ -2,28 +2,28 @@
 # 1. Bits und Bytes
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung  |   | x  |   |
-(A) Dezimalsystem |   | x  |   |
-(A) Binärsystem |   | x  |   |
-(A) Hexadezimalsystem|   |  x |   |
-(I) Zahlensysteme |   |   | o  |
-(A) Bits und Bytes |   | x  |   |
-(A) Maßeinheiten für Datenmengen |   | o  |   |
+(A) Einleitung  | x | x |  |
+(A) Dezimalsystem | x | x |  |
+(A) Binärsystem | x | x |  |
+(A) Hexadezimalsystem| x | x |  |
+(I) Zahlensysteme | x | x |  |
+(A) Bits und Bytes | x | x |  |
+(A) Maßeinheiten für Datenmengen | x | x |  |
 # 2. Farbsysteme
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x | x |   |
-(A) Farbsehen| x | o |   |
-(I) Farbsehen| x | o |   |
-(A) Additive Farbmischung | x | x |   |
-(A) RGB-Farbsystem | x | x |   |
-(I) RGB-Farbsystem | x |   |   |
-(A) HSB-Farbsystem | x | x |   |
-(I) HSB-Farbsystem | x |   |   |
-(A) YUV- und YCbCr-Farbsystem | x | o |   |
-(A) Subtraktive Farbmischung (CMY) | x | x |   |
-(A) CMYK-Farbsystem | x | x |   |
-(A) LAB-Farbsystem | x |   |   |
+(A) Einleitung | x | x |  |
+(A) Farbsehen| x | o |  |
+(I) Farbsehen| x | o |  |
+(A) Additive Farbmischung | x | x |  |
+(A) RGB-Farbsystem | x | x |  |
+(I) RGB-Farbsystem | x |  |  |
+(A) HSB-Farbsystem | x | x |  |
+(I) HSB-Farbsystem | x |  |  |
+(A) YUV- und YCbCr-Farbsystem | x | o |  |
+(A) Subtraktive Farbmischung (CMY) | x | x |  |
+(A) CMYK-Farbsystem | x | x |  |
+(A) LAB-Farbsystem | x |  |  |
 
 # 3. Rastergrafik und Farbtiefe
 Kapitel |Drehbuch | Produktion  |Sprache
