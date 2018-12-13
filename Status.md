@@ -55,7 +55,6 @@ Kapitel |Drehbuch | Produktion  |Sprache
 (A) Monitorauflösung | x  |  x |   |
 (I) Monitorauflösung |o  | o  |   |   |
 (A) Drucktechnik | x | x  |   |
-(I) Drucktechnik |  x |   |   |
 (A) Druckraster | x  |  x |   |
 (I) Druck | x | o  |   |
 (A) Rasterwinkelung | x  | x  |   |
