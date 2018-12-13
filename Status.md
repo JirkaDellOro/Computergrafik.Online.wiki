@@ -1,7 +1,7 @@
 **Legende:** o = in Arbeit, x = fertig
 
   <b>1. Bits und Bytes|<b>Drehbuch|<b>Produktion|<b>Sprache
----|:-:|:-:|:-:
+:--|:-:|:-:|:-:
 (A) Einleitung  | x | x |   |
 (A) Dezimalsystem | x | x |   |
 (A) Binärsystem | x | x |   |
