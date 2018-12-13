@@ -28,50 +28,50 @@ Kapitel |Drehbuch | Produktion  |Sprache
 # 3. Rastergrafik und Farbtiefe
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Farbtiefe Graustufen |   | o |   |
-(A) Farbtiefe Graustufen - Interaktion |   |  o |   |
-(A) Hexadezimaler Farbcode |   |  o |   |
-(I) Hexadezimaler Farbcode | x  |   |   |
-(A) Farbtiefe 16/24 Bit |   | x  |   |
-(I) Farbtiefe 16/24 Bit|   |   |   |o
-(A) Indizierte Farben|   | o  |  |
-(A) Speicherbedarf |   |  o |   |
-(I) Speicherbedarf |   |  o |   |
+(A) Farbtiefe Graustufen | x | x |   |
+(A) Farbtiefe Graustufen - Interaktion | x | o |   |
+(A) Hexadezimaler Farbcode | x | x |   |
+(I) Hexadezimaler Farbcode | x | o |   |
+(A) Farbtiefe 16/24 Bit | x | x |   |
+(I) Farbtiefe 16/24 Bit| x | o |   |
+(A) Indizierte Farben| x | x  |  |
+(A) Speicherbedarf | x | x |   |
+(I) Speicherbedarf | x |  o |   |
 
 # 4. Farbmischmodi
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x | o  |   |
-(A) Verschiedene Farbmischmodi | x  | o  |   |
-(I) Verschiedene Farbmischmodi |   | o  |   |
-(A) Histogramme | x  |   |   |
+(A) Einleitung | x | o |   |
+(A) Verschiedene Farbmischmodi | x | o  |   |
+(I) Verschiedene Farbmischmodi | x | o  |   |
+(A) Histogramme | x |   |   |
 
 # 5. Auflösung und Ausgabe
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |  x | x  |   |
-(A) Pixels per Inch |  x |  x |   |
-(I) Pixels per Inch|  x |   |   |
-(A) Monitorauflösung | x  |  x |   |
-(I) Monitorauflösung |o  | o  |   |   |
-(A) Drucktechnik | x | x  |   |
-(A) Druckraster | x  |  x |   |
-(I) Druck | x | o  |   |
-(A) Rasterwinkelung | x  | x  |   |
+(A) Einleitung | x | x |   |
+(A) Pixels per Inch | x | x |   |
+(I) Pixels per Inch| x |   |   |
+(A) Monitorauflösung | x | x |   |
+(I) Monitorauflösung | o | o |   |   |
+(A) Drucktechnik | x | x |   |
+(A) Druckraster | x | x |   |
+(I) Druck | x | o |   |
+(A) Rasterwinkelung | x  | x |   |
 (I) Rasterwinkelung | x |   |   |
 
 # 6. Bilddatenreduktion
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x  | x  |   |
-(A) Skalieren und Beschneiden | x  | o  |   |
+(A) Einleitung | x | x |   |
+(A) Skalieren und Beschneiden | x | o |   |
 (A) Farbtiefenreduktion | x |   |   |
 (I) Farbtiefenreduktion | x |   |   |
-(A) RLE | x  | x  |   |
-(A) LZW | x  | o  |   |
+(A) RLE | x  | x |   |
+(A) LZW | x  | o |   |
 (A) Huffman-Kodierung | x |   |   |
-(A) JPG | x  |   |   |   |
-(I) JPG | x  | o  |   |   |
+(A) JPG | x  |   |   | 
+(I) JPG | x  | o |   |
 (A) GIF | x  |   |   |
 (A) PNG | x  |   |   |
 (A) Tipps & Tricks | x |   |   |
@@ -79,20 +79,20 @@ Kapitel |Drehbuch |Produktion  |Sprache
 # 7. Vektorgrafik
 Kapitel |Drehbuch  |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   | x |   |
-(A) Aufbau von Vektoren |   | x |  |
+(A) Einleitung | x | x |   |
+(A) Aufbau von Vektoren | x | x |  |
 (I) Aufbau von Vektoren| x |   |   |
-(A) Unterschied zu Rastergrafiken |   | x |   |
-(I) Unterschied zu Rastergrafiken | x |   |   |   |
-(A) Kurven und Splines |   | x |   |
+(A) Unterschied zu Rastergrafiken | x | x |   |
+(I) Unterschied zu Rastergrafiken | x | o |   |   |
+(A) Kurven und Splines | x | x |   |
 (I) Kurven und Splines | x |   |   |
-(A) Transformationen |  | x |   |
-(A) Verkettung |  | x |  |
-(I) Verkettung | x |  |   |
+(A) Transformationen | x | x |   |
+(A) Verkettung | x | x |   |
+(I) Verkettung | x |   |   |
 (A) Rasterung | x |   |   |
-(I) Rasterung | x |   |   |   |
-(A) Vektorisieren| x |   |   |
-(I) Vektorisieren | x |   |   |   |
+(I) Rasterung | x |   |   |
+(A) Vektorisieren| x |   |  |
+(I) Vektorisieren | x |   |   |
 
 
 # 8. Szenenaufbau
