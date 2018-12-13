@@ -3,7 +3,7 @@
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
 (A) Einleitung  | x | x |  |
-(A) Dezimalsystem | x | x |  |
+(A) **Dezimalsystem **| x | x |  |
 (A) Binärsystem | x | x |  |
 (A) Hexadezimalsystem| x | x |  |
 (I) Zahlensysteme | x | x |  |
