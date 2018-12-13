@@ -98,36 +98,37 @@ Kapitel |Drehbuch  |Produktion  |Sprache
 # 8. Szenenaufbau
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x  |   |   |
-(A) Polygonnetze/Meshes| x  |   |   |
-(I) Polygonnetze/Meshes |  x |   |   |
-(A) Transformationen | x  |   |   |
-(I) Transformationen| x  |   |   |
-(A) Hierarchie |  x |   |   |
+(A) Einleitung | x |   |   |
+(A) Polygonnetze/Meshes| x |   |   |
+(I) Polygonnetze/Meshes | x |   |   |
+(A) Transformationen | x |   |   |
+(I) Transformationen| x |   |   |
+(A) Hierarchie | x |   |   |
 (I) Hierarchie | x  |   |   |
-(A) Farbe und Licht | x  |   |   |
-(A) Lichtquellen-Typen | x  |   |   |
-(I) Lichtquellen-Typen | x  |   |   |
-(A) Kamera | x  |   |   |
-(I) Kamera | x  |   |   |
-(A) Perspektivische Projektion |  x |   |   |
-(A) Parallelprojektion | x  |   |   |
-(I) Projektion|  x |   |   |
+(A) Farbe und Licht | x |   |   |
+(A) Lichtquellen-Typen | x |   |   |
+(I) Lichtquellen-Typen | x |   |   |
+(A) Kamera | x |   |   |
+(I) Kamera | x |   |   |
+(A) Perspektivische Projektion | x |   |   |
+(A) Parallelprojektion | x |   |   |
+(I) Projektion| x |   |   |
 
 # 9. Rendering
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung |   |   |   |
-(A) Modell-Transformation |   |   |   |
-(A) Kamera-Transformation |   |   |   |
-(A) Projektions-Tarnsformation |   |   |   |
-(A) Clipping |   |   |   |
-(A) Culling |   |   |   |
-(A) Rasterisierung |   |   |   |
-(A) z-Buffer |   |   |   |
-(A) Raytracing |   |   |   |
-(I) Raytracing |   |   |   |
-(A) Volumengrafik |   |   |   |
+(A) Einleitung | x |   |   |
+(A) Modell-Transformation | x |   |   |
+(A) Kamera-Transformation | x |   |   |
+(A) Projektions-Transformation | x |   |   |
+(I) Projektions-Transformation | x |   |   |
+(A) Clipping | x |   |   |
+(A) Culling | x |   |   |
+(A) Rasterisierung | x |   |   |
+(A) z-Buffer | x |   |   |
+(A) Raytracing | x |   |   |
+(I) Raytracing | x |   |   |
+(A) Volumengrafik | x |   |   |
 
 # 10. Shader
 Kapitel |Drehbuch |Produktion  |Sprache
