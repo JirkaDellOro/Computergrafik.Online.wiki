@@ -68,7 +68,7 @@ Kapitel |Drehbuch |Produktion  |Sprache
 (A) Farbtiefenreduktion | x |   |   |
 (I) Farbtiefenreduktion | x |   |   |
 (A) RLE | x  | x  |   |
-(A) LZW | x  | x  |   |
+(A) LZW | x  | o  |   |
 (A) Huffman-Kodierung | x |   |   |
 (A) JPG | x  |   |   |   |
 (I) JPG | x  | o  |   |   |
