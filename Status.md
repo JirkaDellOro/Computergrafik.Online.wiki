@@ -133,35 +133,35 @@ Kapitel |Drehbuch |Produktion  |Sprache
 # 10. Shader
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | x  | x  |   |
-(A) Vertex Shader | x  |   |   |
-(I) Vertex Shader | x  |   |   |
-(A) Geometry Shader | x  |   |   |
-(A) Pixel- / Fragment-Shader | x  |   |   |   |
-(A) Flat-Shading | x  |   |   |
-(A) Gouraud-Shading | x  |   |   |
-(A) Phong-Shading | x  |   |   |
-(I) Vergleich der Shader | x  | o  |   |
-(A) Toon-/Cell-Shading | x |   |   |   |
-(A) Programmierung eines Shaders |x   | x  |   |   |
+(A) Einleitung | x  | x |   |
+(A) Vertex Shader | x |   |   |
+(I) Vertex Shader | x |   |   |
+(A) Geometry Shader | x |   |   |
+(A) Pixel- / Fragment-Shader | x |   |   |  
+(A) Flat-Shading | x |   |   |
+(A) Gouraud-Shading | x |   |   |
+(A) Phong-Shading | x |   |   |
+(I) Vergleich der Shader | x | o |   |
+(A) Toon-/Cell-Shading | x |   |   |  
+(A) Programmierung eines Shaders | x | o |   |
 
 # 11. Modellierung
 Kapitel |Drehbuch |Produktion  |Sprache
 ---|:-:|:-:|:-:
-(A) Einleitung | o  |   |   |
-(A) Grundformen |  o |   |   |
-(A) Polygonnetze |  o |   |   |
-(A) High- und Low-Poly-Modelle | o |   |   |
-(I) High- und Low-Poly-Modelle | o |   |   |
-(A) Extrudieren | o  |   |   |
-(A) Subdivision | o |   |   |
-(I) Subdivision | o  |   |   |
-(A) Lathe / Rotationskörper | o |   |   |
-(A) Sculpting | o  |   |   |
-(A) Mirror-Modifier | o  |   |   |
-(I) Mirror-Modifier |  o |   |   |
-(A) Boolean Operation | o |   |   |
-(I) Boolean Operation | o |   |   |
+(A) Einleitung | x |   |   |
+(A) Grundformen | x |   |   |
+(A) ?? Polygonnetze | x |   |   |
+(A) High- und Low-Poly-Modelle | x |   |   |
+(I) High- und Low-Poly-Modelle | x |   |   |
+(A) Extrudieren | x |   |   |
+(A) Subdivision | x |   |   |
+(I) Subdivision | x |   |   |
+(A) Lathe / Rotationskörper | x |   |   |
+(A) Sculpting | x |   |   |
+(A) Mirror-Modifier | x |   |   |
+(I) Mirror-Modifier | x |   |   |
+(A) Boolean Operation | x |   |   |
+(I) Boolean Operation | x |   |   |
 
 # 12. Texturen
 Kapitel |Drehbuch | Produktion  |Sprache
