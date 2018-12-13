@@ -42,7 +42,7 @@ Kapitel |Drehbuch | Produktion  |Sprache
 Kapitel |Drehbuch | Produktion  |Sprache
 ---|:-:|:-:|:-:
 (A) Einleitung | x | o  |   |
-(A) Verschiedene Farbmischmodi | x  |   |   |
+(A) Verschiedene Farbmischmodi | x  | o  |   |
 (I) Verschiedene Farbmischmodi |   | o  |   |
 (A) Histogramme | x  |   |   |
 
