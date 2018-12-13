@@ -2,158 +2,158 @@
 
   <b>1. Bits und Bytes|<b>Drehbuch|<b>Produktion|<b>Sprache
 :--|:-:|:-:|:-:
-(A) Einleitung  | x | x |   |
-(A) Dezimalsystem | x | x |   |
-(A) Binärsystem | x | x |   |
-(A) Hexadezimalsystem| x | x |   |
-(I) Zahlensysteme | x | x |   |
-(A) Bits und Bytes | x | x |   |
-(A) Maßeinheiten für Datenmengen | x | x |   |
+Einleitung  | x | x |   |
+Dezimalsystem | x | x |   |
+Binärsystem | x | x |   |
+Hexadezimalsystem| x | x |   |
+( I )  Zahlensysteme | x | x |   |
+Bits und Bytes | x | x |   |
+Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme |<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x | x |   |
-(A) Farbsehen| x | o |   |
-(I) Farbsehen| x | o |   |
-(A) Additive Farbmischung | x | x |   |
-(A) RGB-Farbsystem | x | x |   |
-(I) RGB-Farbsystem | x |   |   |
-(A) HSB-Farbsystem | x | x |   |
-(I) HSB-Farbsystem | x |   |   |
-(A) YUV- und YCbCr-Farbsystem | x | o |   |
-(A) Subtraktive Farbmischung (CMY) | x | x |   |
-(A) CMYK-Farbsystem | x | x |   |
-(A) LAB-Farbsystem | x |   |   |
+Einleitung | x | x |   |
+Farbsehen| x | o |   |
+( I )  Farbsehen| x | o |   |
+Additive Farbmischung | x | x |   |
+RGB-Farbsystem | x | x |   |
+( I )  RGB-Farbsystem | x |   |   |
+HSB-Farbsystem | x | x |   |
+( I )  HSB-Farbsystem | x |   |   |
+YUV- und YCbCr-Farbsystem | x | o |   |
+Subtraktive Farbmischung (CMY) | x | x |   |
+CMYK-Farbsystem | x | x |   |
+LAB-Farbsystem | x |   |   |
   <b>3. Rastergrafik und Farbtiefe|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Farbtiefe Graustufen | x | x |   |
-(A) Farbtiefe Graustufen - Interaktion | x | o |   |
-(A) Hexadezimaler Farbcode | x | x |   |
-(I) Hexadezimaler Farbcode | x | o |   |
-(A) Farbtiefe 16/24 Bit | x | x |   |
-(I) Farbtiefe 16/24 Bit| x | o |   |
-(A) Indizierte Farben| x | x  |  |
-(A) Speicherbedarf | x | x |   |
-(I) Speicherbedarf | x |  o |   |
+Farbtiefe Graustufen | x | x |   |
+( I ) Farbtiefe Graustufen | x | o |   |
+Hexadezimaler Farbcode | x | x |   |
+( I )  Hexadezimaler Farbcode | x | o |   |
+Farbtiefe 16/24 Bit | x | x |   |
+( I )  Farbtiefe 16/24 Bit| x | o |   |
+Indizierte Farben| x | x  |  |
+Speicherbedarf | x | x |   |
+( I )  Speicherbedarf | x |  o |   |
   <b>4. Farbmischmodi|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x | o |   |
-(A) Verschiedene Farbmischmodi | x | o  |   |
-(I) Verschiedene Farbmischmodi | x | o  |   |
-(A) Histogramme | x |   |   |
+Einleitung | x | o |   |
+Verschiedene Farbmischmodi | x | o  |   |
+( I )  Verschiedene Farbmischmodi | x | o  |   |
+Histogramme | x |   |   |
   <b>5. Auflösung und Ausgabe|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x | x |   |
-(A) Pixels per Inch | x | x |   |
-(I) Pixels per Inch| x |   |   |
-(A) Monitorauflösung | x | x |   |
-(I) Monitorauflösung | o | o |   |   |
-(A) Drucktechnik | x | x |   |
-(A) Druckraster | x | x |   |
-(I) Druck | x | o |   |
-(A) Rasterwinkelung | x  | x |   |
-(I) Rasterwinkelung | x |   |   |
+Einleitung | x | x |   |
+Pixels per Inch | x | x |   |
+( I )  Pixels per Inch| x |   |   |
+Monitorauflösung | x | x |   |
+( I )  Monitorauflösung | o | o |   |   |
+Drucktechnik | x | x |   |
+Druckraster | x | x |   |
+( I )  Druck | x | o |   |
+Rasterwinkelung | x  | x |   |
+( I )  Rasterwinkelung | x |   |   |
   <b>6. Bilddatenreduktion|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x | x |   |
-(A) Skalieren und Beschneiden | x | o |   |
-(A) Farbtiefenreduktion | x |   |   |
-(I) Farbtiefenreduktion | x |   |   |
-(A) RLE | x  | x |   |
-(A) LZW | x  | o |   |
-(A) Huffman-Kodierung | x |   |   |
-(A) JPG | x  |   |   | 
-(I) JPG | x  | o |   |
-(A) GIF | x  |   |   |
-(A) PNG | x  |   |   |
-(A) Tipps & Tricks | x |   |   |
+Einleitung | x | x |   |
+Skalieren und Beschneiden | x | o |   |
+Farbtiefenreduktion | x |   |   |
+( I )  Farbtiefenreduktion | x |   |   |
+RLE | x  | x |   |
+LZW | x  | o |   |
+Huffman-Kodierung | x |   |   |
+JPG | x  |   |   | 
+( I )  JPG | x  | o |   |
+GIF | x  |   |   |
+PNG | x  |   |   |
+Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x | x |   |
-(A) Aufbau von Vektoren | x | x |  |
-(I) Aufbau von Vektoren| x |   |   |
-(A) Unterschied zu Rastergrafiken | x | x |   |
-(I) Unterschied zu Rastergrafiken | x | o |   |   |
-(A) Kurven und Splines | x | x |   |
-(I) Kurven und Splines | x |   |   |
-(A) Transformationen | x | x |   |
-(A) Verkettung | x | x |   |
-(I) Verkettung | x |   |   |
-(A) Rasterung | x |   |   |
-(I) Rasterung | x |   |   |
-(A) Vektorisieren| x |   |  |
-(I) Vektorisieren | x |   |   |
+Einleitung | x | x |   |
+Aufbau von Vektoren | x | x |  |
+( I )  Aufbau von Vektoren| x |   |   |
+Unterschied zu Rastergrafiken | x | x |   |
+( I )  Unterschied zu Rastergrafiken | x | o |   |   |
+Kurven und Splines | x | x |   |
+( I )  Kurven und Splines | x |   |   |
+Transformationen | x | x |   |
+Verkettung | x | x |   |
+( I )  Verkettung | x |   |   |
+Rasterung | x |   |   |
+( I )  Rasterung | x |   |   |
+Vektorisieren| x |   |  |
+( I )  Vektorisieren | x |   |   |
   <b>8. Szenenaufbau|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x |   |   |
-(A) Polygonnetze/Meshes| x |   |   |
-(I) Polygonnetze/Meshes | x |   |   |
-(A) Transformationen | x |   |   |
-(I) Transformationen| x |   |   |
-(A) Hierarchie | x |   |   |
-(I) Hierarchie | x  |   |   |
-(A) Farbe und Licht | x |   |   |
-(A) Lichtquellen-Typen | x |   |   |
-(I) Lichtquellen-Typen | x |   |   |
-(A) Kamera | x |   |   |
-(I) Kamera | x |   |   |
-(A) Perspektivische Projektion | x |   |   |
-(A) Parallelprojektion | x |   |   |
-(I) Projektion| x |   |   |
+Einleitung | x |   |   |
+Polygonnetze/Meshes| x |   |   |
+( I )  Polygonnetze/Meshes | x |   |   |
+Transformationen | x |   |   |
+( I )  Transformationen| x |   |   |
+Hierarchie | x |   |   |
+( I )  Hierarchie | x  |   |   |
+Farbe und Licht | x |   |   |
+Lichtquellen-Typen | x |   |   |
+( I )  Lichtquellen-Typen | x |   |   |
+Kamera | x |   |   |
+( I )  Kamera | x |   |   |
+Perspektivische Projektion | x |   |   |
+Parallelprojektion | x |   |   |
+( I )  Projektion| x |   |   |
   <b>9. Rendering|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x |   |   |
-(A) Modell-Transformation | x |   |   |
-(A) Kamera-Transformation | x |   |   |
-(A) Projektions-Transformation | x |   |   |
-(I) Projektions-Transformation | x |   |   |
-(A) Clipping | x |   |   |
-(A) Culling | x |   |   |
-(A) Rasterisierung | x |   |   |
-(A) z-Buffer | x |   |   |
-(A) Raytracing | x |   |   |
-(I) Raytracing | x |   |   |
-(A) Volumengrafik | x |   |   |
+Einleitung | x |   |   |
+Modell-Transformation | x |   |   |
+Kamera-Transformation | x |   |   |
+Projektions-Transformation | x |   |   |
+( I )  Projektions-Transformation | x |   |   |
+Clipping | x |   |   |
+Culling | x |   |   |
+Rasterisierung | x |   |   |
+z-Buffer | x |   |   |
+Raytracing | x |   |   |
+( I )  Raytracing | x |   |   |
+Volumengrafik | x |   |   |
   <b>10. Shader|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x  | x |   |
-(A) Vertex Shader | x |   |   |
-(I) Vertex Shader | x |   |   |
-(A) Geometry Shader | x |   |   |
-(A) Pixel- / Fragment-Shader | x |   |   |  
-(A) Flat-Shading | x |   |   |
-(A) Gouraud-Shading | x |   |   |
-(A) Phong-Shading | x |   |   |
-(I) Vergleich der Shader | x | o |   |
-(A) Toon-/Cell-Shading | x |   |   |  
-(A) Programmierung eines Shaders | x | o |   |
+Einleitung | x  | x |   |
+Vertex Shader | x |   |   |
+( I )  Vertex Shader | x |   |   |
+Geometry Shader | x |   |   |
+Pixel- / Fragment-Shader | x |   |   |  
+Flat-Shading | x |   |   |
+Gouraud-Shading | x |   |   |
+Phong-Shading | x |   |   |
+( I )  Vergleich der Shader | x | o |   |
+Toon-/Cell-Shading | x |   |   |  
+Programmierung eines Shaders | x | o |   |
   <b>11. Modellierung|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x |   |   |
-(A) Grundformen | x |   |   |
-(A) ?? Polygonnetze | x |   |   |
-(A) High- und Low-Poly-Modelle | x |   |   |
-(I) High- und Low-Poly-Modelle | x |   |   |
-(A) Extrudieren | x |   |   |
-(A) Subdivision | x |   |   |
-(I) Subdivision | x |   |   |
-(A) Lathe / Rotationskörper | x |   |   |
-(A) Sculpting | x |   |   |
-(A) Mirror-Modifier | x |   |   |
-(I) Mirror-Modifier | x |   |   |
-(A) Boolean Operation | x |   |   |
-(I) Boolean Operation | x |   |   |
+Einleitung | x |   |   |
+Grundformen | x |   |   |
+?? Polygonnetze | x |   |   |
+High- und Low-Poly-Modelle | x |   |   |
+( I )  High- und Low-Poly-Modelle | x |   |   |
+Extrudieren | x |   |   |
+Subdivision | x |   |   |
+( I )  Subdivision | x |   |   |
+Lathe / Rotationskörper | x |   |   |
+Sculpting | x |   |   |
+Mirror-Modifier | x |   |   |
+( I )  Mirror-Modifier | x |   |   |
+Boolean Operation | x |   |   |
+( I )  Boolean Operation | x |   |   |
   <b>12. Texturen|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x |   |   |
-(I) Einleitung | x |   |   |
-(A) Texturkoordinaten | x |   |   |
-(A) UV-Mapping | x |   |   |
-(I) UV-Mapping | x |   |   |
-(A) Mip-Mapping | x |   |   |
-(A) Bump-Mapping | x |   |   |
-(A) Normal-Mapping | x |   |   |
-(A) Displacement-Mapping | x |   |   |
-(I) Vergleich | x |   |   |
-(A) Environment-Mapping | x |   |   |
-(A) Kubisches Environment-Mapping | x |   |   |
+Einleitung | x |   |   |
+( I )  Einleitung | x |   |   |
+Texturkoordinaten | x |   |   |
+UV-Mapping | x |   |   |
+( I )  UV-Mapping | x |   |   |
+Mip-Mapping | x |   |   |
+Bump-Mapping | x |   |   |
+Normal-Mapping | x |   |   |
+Displacement-Mapping | x |   |   |
+( I )  Vergleich | x |   |   |
+Environment-Mapping | x |   |   |
+Kubisches Environment-Mapping | x |   |   |
   <b>13. Animation|<b>Drehbuch|<b>Produktion|<b>Sprache
-(A) Einleitung | x |   |   | 
-(A) Animationstechniken | x |   |   |
-(I) Animationstechniken | x |   |   |
-(A) Interpolationsmethoden | x |   |   |
-(I) Interpolationsmethoden | x |   |   |
-(A) Kinematikmethoden | x |   |   |
-(I) Kinematikmethoden | x |   |   |
-(A) Bones | x |   |   |
-(I) Bones | x |   |   |
-(A) Partikelsysteme | x |   |   |
-(I) Partikelsysteme | x |   |   |
+Einleitung | x |   |   | 
+Animationstechniken | x |   |   |
+( I )  Animationstechniken | x |   |   |
+Interpolationsmethoden | x |   |   |
+( I )  Interpolationsmethoden | x |   |   |
+Kinematikmethoden | x |   |   |
+( I )  Kinematikmethoden | x |   |   |
+Bones | x |   |   |
+( I )  Bones | x |   |   |
+Partikelsysteme | x |   |   |
+( I )  Partikelsysteme | x |   |   |
