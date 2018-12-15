@@ -66,7 +66,7 @@ Einleitung | x | x |   |
 Aufbau von Vektoren | x | x |  |
 ( I )  Aufbau von Vektoren| x |   |   |
 Unterschied zu Rastergrafiken | x | x |   |
-( I )  Unterschied zu Rastergrafiken | x | o |   |   |
+( I )  Unterschied zu Rastergrafiken | x | x |   |   
 Kurven und Splines | x | x |   |
 ( I )  Kurven und Splines | x |   |   |
 Transformationen | x | x |   |
