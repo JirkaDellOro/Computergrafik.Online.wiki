@@ -11,7 +11,7 @@ Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme |<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
-Farbsehen| x | o |   |
+Farbsehen| x | x |   |
 ( I )  Farbsehen| x | o |   |
 Additive Farbmischung | x | x |   |
 RGB-Farbsystem | x | x |   |
