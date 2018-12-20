@@ -24,14 +24,14 @@ CMYK-Farbsystem | x | x |   |
 LAB-Farbsystem | x |   |   |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Farbtiefe Graustufen | x | x |   |
-( I ) Farbtiefe Graustufen | x | o |   |
+( I ) Farbtiefe Graustufen | x | x |   |
 Hexadezimaler Farbcode | x | x |   |
 ( I )  Hexadezimaler Farbcode | x | o |   |
 Farbtiefe 16/24 Bit | x | x |   |
-( I )  Farbtiefe 16/24 Bit| x | o |   |
-Indizierte Farben| x | x  |  |
+( I )  Farbtiefe 16/24 Bit| x | x |   |
+Indizierte Farben| x | x |  |
 Speicherbedarf | x | x |   |
-( I )  Speicherbedarf | x |  o |   |
+( I )  Speicherbedarf | x | x |   |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | o |   |
 Verschiedene Farbmischmodi | x | o  |   |
