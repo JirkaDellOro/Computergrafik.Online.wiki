@@ -1,6 +1,6 @@
 **Legende:** o = in Arbeit, x = fertig
 
-  <b>1. Bits und Bytes|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 :--|:-:|:-:|:-:
 Einleitung  | x | x |   |
 Dezimalsystem | x | x |   |
@@ -9,7 +9,7 @@ Hexadezimalsystem| x | x |   |
 ( I )  Zahlensysteme | x | x |   |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
-  <b>2. Farbsysteme |<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
 Farbsehen| x | x |   |
 ( I )  Farbsehen| x | o |   |
@@ -22,7 +22,7 @@ YUV- und YCbCr-Farbsystem | x | o |   |
 Subtraktive Farbmischung (CMY) | x | x |   |
 CMYK-Farbsystem | x | x |   |
 LAB-Farbsystem | x |   |   |
-  <b>3. Rastergrafik und Farbtiefe|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Farbtiefe Graustufen | x | x |   |
 ( I ) Farbtiefe Graustufen | x | o |   |
 Hexadezimaler Farbcode | x | x |   |
@@ -32,12 +32,12 @@ Farbtiefe 16/24 Bit | x | x |   |
 Indizierte Farben| x | x  |  |
 Speicherbedarf | x | x |   |
 ( I )  Speicherbedarf | x |  o |   |
-  <b>4. Farbmischmodi|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | o |   |
 Verschiedene Farbmischmodi | x | o  |   |
 ( I )  Verschiedene Farbmischmodi | x | o  |   |
 Histogramme | x |   |   |
-  <b>5. Auflösung und Ausgabe|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
 Pixels per Inch | x | x |   |
 ( I )  Pixels per Inch| x |   |   |
@@ -48,7 +48,7 @@ Druckraster | x | x |   |
 ( I )  Druck | x | o |   |
 Rasterwinkelung | x  | x |   |
 ( I )  Rasterwinkelung | x |   |   |
-  <b>6. Bilddatenreduktion|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
 Skalieren und Beschneiden | x | o |   |
 Farbtiefenreduktion | x |   |   |
@@ -61,7 +61,7 @@ JPG | x  |   |   |
 GIF | x  |   |   |
 PNG | x  |   |   |
 Tipps & Tricks | x |   |   |
-  <b>7. Vektorgrafik|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
 Aufbau von Vektoren | x | x |  |
 ( I )  Aufbau von Vektoren| x |   |   |
@@ -76,7 +76,7 @@ Rasterung | x |   |   |
 ( I )  Rasterung | x |   |   |
 Vektorisieren| x |   |  |
 ( I )  Vektorisieren | x |   |   |
-  <b>8. Szenenaufbau|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 Polygonnetze/Meshes| x |   |   |
 ( I )  Polygonnetze/Meshes | x |   |   |
@@ -92,7 +92,7 @@ Kamera | x |   |   |
 Perspektivische Projektion | x |   |   |
 Parallelprojektion | x |   |   |
 ( I )  Projektion| x |   |   |
-  <b>9. Rendering|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>9. Rendering (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 Modell-Transformation | x |   |   |
 Kamera-Transformation | x |   |   |
@@ -105,7 +105,7 @@ z-Buffer | x |   |   |
 Raytracing | x |   |   |
 ( I )  Raytracing | x |   |   |
 Volumengrafik | x |   |   |
-  <b>10. Shader|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x  | x |   |
 Vertex Shader | x |   |   |
 ( I )  Vertex Shader | x |   |   |
@@ -117,7 +117,7 @@ Phong-Shading | x |   |   |
 ( I )  Vergleich der Shader | x | o |   |
 Toon-/Cell-Shading | x |   |   |  
 Programmierung eines Shaders | x | o |   |
-  <b>11. Modellierung|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>11. Modellierung (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 Grundformen | x |   |   |
 ?? Polygonnetze | x |   |   |
@@ -132,7 +132,7 @@ Mirror-Modifier | x |   |   |
 ( I )  Mirror-Modifier | x |   |   |
 Boolean Operation | x |   |   |
 ( I )  Boolean Operation | x |   |   |
-  <b>12. Texturen|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>12. Texturen (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 ( I )  Einleitung | x |   |   |
 Texturkoordinaten | x |   |   |
@@ -145,7 +145,7 @@ Displacement-Mapping | x |   |   |
 ( I )  Vergleich | x |   |   |
 Environment-Mapping | x |   |   |
 Kubisches Environment-Mapping | x |   |   |
-  <b>13. Animation|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   | 
 Animationstechniken | x |   |   |
 ( I )  Animationstechniken | x |   |   |
