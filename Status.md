@@ -9,7 +9,6 @@ Hexadezimalsystem| x | x |   |
 ( I )  Zahlensysteme | x | x |   |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
-
   <b>2. Farbsysteme |<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x |   |
 Farbsehen| x | x |   |
