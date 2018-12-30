@@ -52,12 +52,12 @@ Rasterwinkelung | x  | x |   |
 Einleitung | x | x |   |
 Skalieren und Beschneiden | x | o |   |
 Farbtiefenreduktion | x |   |   |
-( I )  Farbtiefenreduktion | x |   |   |
+( I )  Farbtiefenreduktion | x | o  |   |
 RLE | x  | x |   |
 LZW | x  | o |   |
 Huffman-Kodierung | x |   |   |
 JPG | x  |   |   | 
-( I )  JPG | x  | o |   |
+( I )  JPG | x  | x |   |
 GIF | x  |   |   |
 PNG | x  |   |   |
 Tipps & Tricks | x |   |   |
@@ -106,7 +106,7 @@ Raytracing | x |   |   |
 ( I )  Raytracing | x |   |   |
 Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x  | x |   |
+Einleitung | x  | x | x  |
 Vertex Shader | x |   |   |
 ( I )  Vertex Shader | x |   |   |
 Geometry Shader | x |   |   |
