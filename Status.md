@@ -49,7 +49,7 @@ Druckraster | x | x |   |
 Rasterwinkelung | x  | x |   |
 ( I )  Rasterwinkelung | x |   |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x |   |
+Einleitung | x | x | x  |
 Skalieren und Beschneiden | x | o |   |
 Farbtiefenreduktion | x |   |   |
 ( I )  Farbtiefenreduktion | x | o  |   |
