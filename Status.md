@@ -53,7 +53,7 @@ Einleitung | x | x | x  |
 Skalieren und Beschneiden | x | o |   |
 Farbtiefenreduktion | x |   |   |
 ( I )  Farbtiefenreduktion | x | o  |   |
-RLE | x  | x |   |
+RLE | x  | x | x  |
 LZW | x  | o |   |
 Huffman-Kodierung | x |   |   |
 JPG | x  |   |   | 
