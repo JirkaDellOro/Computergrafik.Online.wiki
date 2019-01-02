@@ -116,7 +116,7 @@ Gouraud-Shading | x |   |   |
 Phong-Shading | x |   |   |
 ( I )  Vergleich der Shader | x | o |   |
 Toon-/Cell-Shading | x |   |   |  
-Programmierung eines Shaders | x | o |   |
+Programmierung eines Shaders | x | x | x  |
   <b>11. Modellierung (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 Grundformen | x |   |   |
