@@ -72,7 +72,7 @@ Kurven und Splines | x | x | x |
 Transformationen | x | x | x |
 Verkettung | x | x | x |
 ( I )  Verkettung | x |   |   |
-Rasterung | x |   |   |
+Rasterung | x | x | x |
 ( I )  Rasterung | x |   |   |
 Vektorisieren| x |   |  |
 ( I )  Vektorisieren | x |   |   |
