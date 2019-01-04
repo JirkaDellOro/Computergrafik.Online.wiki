@@ -51,8 +51,8 @@ Rasterwinkelung | x  | x |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
 Skalieren und Beschneiden | x | o |   |
-Farbtiefenreduktion | x |   |   |
-( I )  Farbtiefenreduktion | x | o  |   |
+Farbtiefenreduktion | x | o  |   |
+( I )  Farbtiefenreduktion | x | x  |   |
 RLE | x  | x | x  |
 LZW | x  | o |   |
 Huffman-Kodierung | x |   |   |
