@@ -50,7 +50,7 @@ Rasterwinkelung | x  | x |   |
 ( I )  Rasterwinkelung | x |   |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
-Skalieren und Beschneiden | x | o |   |
+Skalieren und Beschneiden | x | x | x |
 Farbtiefenreduktion | x | o  |   |
 ( I )  Farbtiefenreduktion | x | x  |   |
 RLE | x  | x | x  |
