@@ -10,18 +10,18 @@ Hexadezimalsystem| x | x |   |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x |   |
-Farbsehen| x | x |   |
+Einleitung | x | x | x |
+Farbsehen| x | x | x |
 ( I )  Farbsehen| x | o |   |
-Additive Farbmischung | x | x |   |
-RGB-Farbsystem | x | x |   |
+Additive Farbmischung | x | x | x |
+RGB-Farbsystem | x | x | x |
 ( I )  RGB-Farbsystem | x |   |   |
-HSB-Farbsystem | x | x |   |
+HSB-Farbsystem | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
 YUV- und YCbCr-Farbsystem | x | o |   |
-Subtraktive Farbmischung (CMY) | x | x |   |
-CMYK-Farbsystem | x | x |   |
-LAB-Farbsystem | x |   |   |
+Subtraktive Farbmischung (CMY) | x | x | x |
+CMYK-Farbsystem | x | x | x |
+LAB-Farbsystem | x | o |   |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Farbtiefe Graustufen | x | x |   |
 ( I ) Farbtiefe Graustufen | x | x |   |
