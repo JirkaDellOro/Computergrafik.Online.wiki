@@ -38,16 +38,16 @@ Verschiedene Farbmischmodi | x | o  |   |
 ( I )  Verschiedene Farbmischmodi | x | o  |   |
 Histogramme | x |   |   |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x |   |
-Pixels per Inch | x | x |   |
-( I )  Pixels per Inch| x |   |   |
-Monitorauflösung | x | x |   |
-( I )  Monitorauflösung | o | o |   |   |
-Drucktechnik | x | x |   |
-Druckraster | x | x |   |
+Einleitung | x | x | o  |
+Pixels per Inch | x | x |  o |
+( I )  Pixels per Inch| x |  o |   |
+Monitorauflösung | x | x |  o |
+( I )  Monitorauflösung | x | o |   |   |
+Drucktechnik | x | x | o  |
+Druckraster | x | x |  o |
 ( I )  Druck | x | o |   |
-Rasterwinkelung | x  | x |   |
-( I )  Rasterwinkelung | x |   |   |
+Rasterwinkelung | x  | x | o  |
+( I )  Rasterwinkelung | x | o  |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
 Skalieren und Beschneiden | x | x | x |
