@@ -39,6 +39,7 @@ Verschiedene Farbmischmodi | x | o  |   |
 Histogramme | x |   |   |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
+Auflösung | x | x | x  |
 Pixels per Inch | x | x |  x |
 ( I )  Pixels per Inch| x |  o |   |
 Monitorauflösung | x | x |  o |
