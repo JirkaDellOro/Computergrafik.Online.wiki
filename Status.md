@@ -2,7 +2,7 @@
 
   <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 :--|:-:|:-:|:-:
-Einleitung  | x | x |   |
+Einleitung  | x | x |  o |
 Dezimalsystem | x | x |   |
 Binärsystem | x | x |   |
 Hexadezimalsystem| x | x |   |
