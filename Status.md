@@ -18,7 +18,7 @@ RGB-Farbsystem | x | x | x |
 ( I )  RGB-Farbsystem | x |   |   |
 HSB-Farbsystem | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
-YUV- und YCbCr-Farbsystem | x | o | o |
+YUV- und YCbCr-Farbsystem | x | x | o |
 Subtraktive Farbmischung (CMY) | x | x | x |
 CMYK-Farbsystem | x | x | x |
 LAB-Farbsystem | x | x | x |
