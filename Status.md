@@ -21,7 +21,7 @@ HSB-Farbsystem | x | x | x |
 YUV- und YCbCr-Farbsystem | x | o | o |
 Subtraktive Farbmischung (CMY) | x | x | x |
 CMYK-Farbsystem | x | x | x |
-LAB-Farbsystem | x | o | o |
+LAB-Farbsystem | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Farbtiefe Graustufen | x | x |   |
 ( I ) Farbtiefe Graustufen | x | x |   |
