@@ -64,15 +64,15 @@ PNG | x  |   |   |
 Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
-Aufbau von Vektoren | x | x | x |
+Aufbau von Vektoren | x | x | o |
 ( I )  Aufbau von Vektoren| x |   |   |
-Unterschied zu Rastergrafiken | x | x | x |
+Unterschied zu Rastergrafiken | x | x | o |
 ( I )  Unterschied zu Rastergrafiken | x | o |   |   
-Kurven und Splines | x | x | x |
+Kurven und Splines | x | x | o |
 ( I )  Kurven und Splines | x |   |   |
-Transformationen | x | x | x |
-Verkettung | x | x | x |
-( I )  Verkettung | x |   |   |
+Transformationen | x | x | o |
+Verkettung | x | x | o |
+( I )  Verkettung | x | o |   |
 Rasterung | x | x | x |
 ( I )  Rasterung | x |   |   |
 Vektorisieren| x |   |  |
@@ -148,7 +148,7 @@ Environment-Mapping | x |   |   |
 Kubisches Environment-Mapping | x |   |   |
   <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   | 
-Animationstechniken | x |   |   |
+Animationstechniken | x | o |   |
 ( I )  Animationstechniken | x |   |   |
 Interpolationsmethoden | x |   |   |
 ( I )  Interpolationsmethoden | x |   |   |
