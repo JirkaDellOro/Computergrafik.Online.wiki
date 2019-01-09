@@ -63,7 +63,7 @@ GIF | x  |   |   |
 PNG | x  |   |   |
 Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x | x |
+Einleitung | x | x | o |
 Aufbau von Vektoren | x | x | o |
 ( I )  Aufbau von Vektoren| x |   |   |
 Unterschied zu Rastergrafiken | x | x | o |
@@ -73,7 +73,7 @@ Kurven und Splines | x | x | o |
 Transformationen | x | x | o |
 Verkettung | x | x | o |
 ( I )  Verkettung | x | o |   |
-Rasterung | x | x | x |
+Rasterung | x | x | o |
 ( I )  Rasterung | x |   |   |
 Vektorisieren| x |   |  |
 ( I )  Vektorisieren | x |   |   |
