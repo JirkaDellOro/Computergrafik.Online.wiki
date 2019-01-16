@@ -42,12 +42,12 @@ Einleitung | x | x | x  |
 Auflösung | x | x | x  |
 Pixels per Inch | x | x |  x |
 ( I )  Pixels per Inch| x |  o |   |
-Monitorauflösung | x | x |  o |
+Monitorauflösung | x | x |  x |
 ( I )  Monitorauflösung | x | o |   |   |
-Drucktechnik | x | x | o  |
-Druckraster | x | x |  o |
+Drucktechnik | x | x | x  |
+Druckraster | x | x |  x |
 ( I )  Druck | x | o |   |
-Rasterwinkelung | x  | x | o  |
+Rasterwinkelung | x  | x | x  |
 ( I )  Rasterwinkelung | x | o  |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
@@ -79,7 +79,7 @@ Vektorisieren| x |   |  |
 ( I )  Vektorisieren | x |   |   |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
-Polygonnetze/Meshes| x |   |   |
+Polygonnetze/Meshes| x |  x |   |
 ( I )  Polygonnetze/Meshes | x |   |   |
 Transformationen | x |   |   |
 ( I )  Transformationen| x |   |   |
