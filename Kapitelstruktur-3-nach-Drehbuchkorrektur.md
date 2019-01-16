@@ -94,15 +94,16 @@
 - muss komplett überarbeitet werden
 ## 10. Shader 
 - (A) Einleitung
+- (A) Flat-Shading
+- (A) Gouraud-Shading
+- (A) Phong-Shading
+- (I) Vergleich zwischen Flat-, Gouraud - und Phong-Shading
 - (A) Vertex Shader
 - (I) Vertex Shader
 - (A) Geometry Shader
 - (A) Pixel- / Fragment-Shader
-- (A) Flat-Shading
-- (A) Gouraud-Shading
-- (A) Phong-Shading
-- (I) Vergleich der Shader
 - (A) Toon-/Cell-Shading
+- (A) Programmierung eines Shaders
 ## 11. Modellierung
 - (A) Einleitung 
 - (A) Grundformen
