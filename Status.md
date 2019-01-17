@@ -26,7 +26,7 @@ LAB-Farbsystem | x | x | x |
 Farbtiefe Graustufen | x | x |   |
 ( I ) Farbtiefe Graustufen | x | x |   |
 Hexadezimaler Farbcode | x | x |   |
-( I )  Hexadezimaler Farbcode | x | o |   |
+( I )  Hexadezimaler Farbcode | x | x |   |
 Farbtiefe 16/24 Bit | x | x |   |
 ( I )  Farbtiefe 16/24 Bit| x | x |   |
 Indizierte Farben| x | x |  |
