@@ -65,7 +65,7 @@ Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | o |
 Aufbau von Vektoren | x | x | o |
-( I )  Aufbau von Vektoren| x |   |   |
+( I )  Aufbau von Vektoren| x | o |   |
 Unterschied zu Rastergrafiken | x | x | o |
 ( I )  Unterschied zu Rastergrafiken | x | o |   |   
 Kurven und Splines | x | x | o |
