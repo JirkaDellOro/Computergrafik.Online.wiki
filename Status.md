@@ -79,9 +79,9 @@ Vektorisieren| x |   |  |
 ( I )  Vektorisieren | x |   |   |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
-Polygonnetze/Meshes| x |  x |   |
+Polygonnetze/Meshes| x |  o |   |
 ( I )  Polygonnetze/Meshes | x |   |   |
-Transformationen | x |   |   |
+Transformationen | x | o  |   |
 ( I )  Transformationen| x |   |   |
 Hierarchie | x |   |   |
 ( I )  Hierarchie | x  |   |   |
