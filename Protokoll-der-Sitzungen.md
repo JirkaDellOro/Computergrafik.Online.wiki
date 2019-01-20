@@ -87,4 +87,9 @@
 * Vorschläge für den Einsatz des HFU-Logos machen (sollte nicht nerven oder Platz weg nehmen)
 
 ## Sitzung 20.01.2019 - Endspurt Tag der Medien
-*
+* Was soll bis Dienstag fertig sein?
+** 2D Animationen die bis jetzt fertig sind auf YouTube - nicht normalisierter Ton
+** Startseite mit Projektbeschreibung von Tag der Medien
+** Drehbücher drucken und binden
+** Plakat
+ 
