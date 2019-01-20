@@ -54,5 +54,12 @@
 * Begriffserklärungen
 * Anwendungsbeispiele
 
+### Exporteinstellung Videos Animate
+* Rechtsklick auf Sound Datei in Animate Bibliothek
+* Einstellungen> Komprimierung: mp3
+* Häkchen bei in mono umwandeln raus
+* Bitrate: 160kbit/s
+* Qualität: optimal
+
 
 
