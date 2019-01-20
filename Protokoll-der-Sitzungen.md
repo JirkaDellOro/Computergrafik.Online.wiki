@@ -92,7 +92,7 @@
    * Startseite mit Projektbeschreibung von Tag der Medien
    * Drehbücher drucken und binden
    * Plakat
-   * Interaktionen zeigen (nicht in Seite eingebunden) 
+   * Interaktionen zeigen (nicht in Seite eingebunden) - mobil und desktop
    * Präsentation (siehe PPT)
 
  
