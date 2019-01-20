@@ -85,3 +85,6 @@
 * für Interaktionen für 3D eignet sich Babylon JS (Ansprechpartner sind Jasha und Robel)
 * Recherche zu responsive Design (wegen der Interaktionen)
 * Vorschläge für den Einsatz des HFU-Logos machen (sollte nicht nerven oder Platz weg nehmen)
+
+## Sitzung 20.01.2019 - Endspurt Tag der Medien
+*
