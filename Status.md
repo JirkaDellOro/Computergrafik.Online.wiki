@@ -10,15 +10,15 @@ Hexadezimalsystem| x | x |   |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x | x |
-Farbsehen| x | x | x |
+Einleitung | x | x | o |
+Farbsehen| x | x | o |
 ( I )  Farbsehen| x | o |   |
-Additive Farbmischung | x | x | x |
-RGB-Farbsystem | x | x | x |
+Additive Farbmischung | x | x | o |
+RGB-Farbsystem | x | x | o |
 ( I )  RGB-Farbsystem | x |   |   |
 HSB-Farbsystem | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
-YUV- und YCbCr-Farbsystem | x | x | o |
+YUV- und YCbCr-Farbsystem | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x |
 CMYK-Farbsystem | x | x | x |
 LAB-Farbsystem | x | x | x |
@@ -135,7 +135,7 @@ Boolean Operation | x |   |   |
 ( I )  Boolean Operation | x |   |   |
   <b>12. Texturen (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
-( I )  Einleitung | x |   |   |
+( I )  Einleitung | x | o |   |
 Texturkoordinaten | x |   |   |
 UV-Mapping | x |   |   |
 ( I )  UV-Mapping | x |   |   |
