@@ -134,8 +134,8 @@ Mirror-Modifier | x |   |   |
 Boolean Operation | x |   |   |
 ( I )  Boolean Operation | x |   |   |
   <b>12. Texturen (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |   |   |
-( I )  Einleitung | x | o |   |
+Einleitung | x | o |   |
+( I )  Einleitung | x |   |   |
 Texturkoordinaten | x |   |   |
 UV-Mapping | x |   |   |
 ( I )  UV-Mapping | x |   |   |
