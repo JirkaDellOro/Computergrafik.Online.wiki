@@ -23,14 +23,14 @@ Subtraktive Farbmischung (CMY) | x | x | x |
 CMYK-Farbsystem | x | x | x |
 LAB-Farbsystem | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Farbtiefe Graustufen | x | x | o |
+Farbtiefe Graustufen | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | o |
-Hexadezimaler Farbcode | x | x | o |
+Hexadezimaler Farbcode | x | x | x |
 ( I )  Hexadezimaler Farbcode | x | x | o |
-Farbtiefe 16/24 Bit | x | x | o |
+Farbtiefe 16/24 Bit | x | x | x |
 ( I )  Farbtiefe 16/24 Bit| x | x | o |
-Indizierte Farben| x | x | o |
-Speicherbedarf | x | x | o |
+Indizierte Farben| x | x | x |
+Speicherbedarf | x | x | x |
 ( I )  Speicherbedarf | x | x | o |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | o |   |
@@ -94,7 +94,7 @@ Perspektivische Projektion | x |   |   |
 Parallelprojektion | x |   |   |
 ( I )  Projektion| x |   |   |
   <b>9. Rendering (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |   |   |
+Einleitung | x | x  | x  |
 Modell-Transformation | x |   |   |
 Kamera-Transformation | x |   |   |
 Projektions-Transformation | x |   |   |
@@ -104,7 +104,7 @@ Culling | x |   |   |
 Rasterisierung | x |   |   |
 z-Buffer | x |   |   |
 Raytracing | x |   |   |
-( I )  Raytracing | x |   |   |
+( I )  Raytracing | x | o  |   |
 Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x  | x | x  |
