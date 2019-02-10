@@ -10,11 +10,11 @@ Hexadezimalsystem| x | x |   |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | x | o |
-Farbsehen| x | x | o |
-( I )  Farbsehen| x | o |   |
-Additive Farbmischung | x | x | o |
-RGB-Farbsystem | x | x | o |
+Einleitung | x | x | x |
+Farbsehen| x | x | x |
+( I )  Farbsehen| x | o | o |
+Additive Farbmischung | x | x | x |
+RGB-Farbsystem | x | x | x |
 ( I )  RGB-Farbsystem | x |   |   |
 HSB-Farbsystem | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
