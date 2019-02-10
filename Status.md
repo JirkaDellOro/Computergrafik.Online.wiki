@@ -95,7 +95,7 @@ Parallelprojektion | x |   |   |
 ( I )  Projektion| x |   |   |
   <b>9. Rendering (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x  | x  |
-Modell-Transformation | x |   |   |
+Modell-Transformation | x | o  | o  |
 Kamera-Transformation | x |   |   |
 Projektions-Transformation | x |   |   |
 ( I )  Projektions-Transformation | x |   |   |
@@ -104,7 +104,7 @@ Culling | x |   |   |
 Rasterisierung | x |   |   |
 z-Buffer | x |   |   |
 Raytracing | x |   |   |
-( I )  Raytracing | x | o  |   |
+( I )  Raytracing | x | x  | o  |
 Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x  | x | x  |
