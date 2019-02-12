@@ -96,7 +96,7 @@ Parallelprojektion | x |   |   |
   <b>9. Rendering (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x  | x  |
 Modell-Transformation | x | x  | x  |
-Kamera-Transformation | x |   |   |
+Kamera-Transformation | x |  x | x  |
 Projektions-Transformation | x |   |   |
 ( I )  Projektions-Transformation | x |   |   |
 Clipping | x |   |   |
