@@ -100,7 +100,7 @@ Kamera-Transformation | x |  x | x  |
 Projektions-Transformation | x | x  | x  |
 ( I )  Projektions-Transformation | x |  x |  o |
 Clipping | x | x  |  x |
-Culling | x |   |   |
+Culling | x | x  |  x |
 Rasterisierung | x |   |   |
 z-Buffer | x |   |   |
 Raytracing | x |   |   |
