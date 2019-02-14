@@ -99,7 +99,7 @@ Modell-Transformation | x | x  | x  |
 Kamera-Transformation | x |  x | x  |
 Projektions-Transformation | x | x  | x  |
 ( I )  Projektions-Transformation | x |  x |  o |
-Clipping | x |   |   |
+Clipping | x | x  |  x |
 Culling | x |   |   |
 Rasterisierung | x |   |   |
 z-Buffer | x |   |   |
