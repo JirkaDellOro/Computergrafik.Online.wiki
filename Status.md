@@ -97,7 +97,7 @@ Parallelprojektion | x |   |   |
 Einleitung | x | x  | x  |
 Modell-Transformation | x | x  | x  |
 Kamera-Transformation | x |  x | x  |
-Projektions-Transformation | x |   |   |
+Projektions-Transformation | x | x  | x  |
 ( I )  Projektions-Transformation | x |   |   |
 Clipping | x |   |   |
 Culling | x |   |   |
