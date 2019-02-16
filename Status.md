@@ -101,7 +101,7 @@ Projektions-Transformation | x | x  | x  |
 ( I )  Projektions-Transformation | x |  x |  o |
 Clipping | x | x  |  x |
 Culling | x | x  |  x |
-Rasterisierung | x |   |   |
+Rasterisierung | x |  x | x  |
 z-Buffer | x |   |   |
 Raytracing | x |   |   |
 ( I )  Raytracing | x | x  | o  |
