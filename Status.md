@@ -6,7 +6,7 @@ Einleitung  | x | x |  o |
 Dezimalsystem | x | x |   |
 Binärsystem | x | x |   |
 Hexadezimalsystem| x | x |   |
-( I )  Zahlensysteme | x | x |   |
+( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
   <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
@@ -35,7 +35,7 @@ Speicherbedarf | x | x | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | o |   |
 Verschiedene Farbmischmodi | x | o  |   |
-( I )  Verschiedene Farbmischmodi | x | o  |   |
+( I )  Verschiedene Farbmischmodi | x | x  | x |
 Histogramme | x |   |   |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
