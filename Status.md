@@ -102,8 +102,8 @@ Projektions-Transformation | x | x  | x  |
 Clipping | x | x  |  x |
 Culling | x | x  |  x |
 Rasterisierung | x |  x | x  |
-z-Buffer | x |   |   |
-Raytracing | x |   |   |
+z-Buffer | x |  x | x  |
+Raytracing | x |  x | x  |
 ( I )  Raytracing | x | x  | o  |
 Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache
