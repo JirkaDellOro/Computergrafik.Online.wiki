@@ -3,8 +3,8 @@
   <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
 :--|:-:|:-:|:-:
 Einleitung  | x | x |  o |
-Dezimalsystem | x | x |   |
-Binärsystem | x | x |   |
+Dezimalsystem | x | x | x  |
+Binärsystem | x | x | o  |
 Hexadezimalsystem| x | x |   |
 ( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |   |
