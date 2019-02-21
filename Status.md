@@ -140,7 +140,7 @@ Texturkoordinaten | x |   |   |
 UV-Mapping | x |   |   |
 ( I )  UV-Mapping | x |   |   |
 Mip-Mapping | x |   |   |
-Bump-Mapping | x |   |   |
+Bump-Mapping | x | o | o |
 Normal-Mapping | x |   |   |
 Displacement-Mapping | x |   |   |
 ( I )  Vergleich | x |   |   |
