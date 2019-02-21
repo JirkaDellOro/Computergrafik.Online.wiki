@@ -5,7 +5,7 @@
 Einleitung  | x | x |  o |
 Dezimalsystem | x | x | x  |
 Binärsystem | x | x | x  |
-Hexadezimalsystem| x | x |  o |
+Hexadezimalsystem| x | x |  x |
 ( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |   |
 Maßeinheiten für Datenmengen | x | x |   |
