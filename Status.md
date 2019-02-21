@@ -4,7 +4,7 @@
 :--|:-:|:-:|:-:
 Einleitung  | x | x |  o |
 Dezimalsystem | x | x | x  |
-Binärsystem | x | x | o  |
+Binärsystem | x | x | x  |
 Hexadezimalsystem| x | x |   |
 ( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |   |
