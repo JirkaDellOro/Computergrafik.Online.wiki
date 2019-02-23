@@ -7,8 +7,8 @@ Dezimalsystem | x | x | x  |
 Binärsystem | x | x | x  |
 Hexadezimalsystem| x | x |  x |
 ( I )  Zahlensysteme | x | x | x |
-Bits und Bytes | x | x |  o |
-Maßeinheiten für Datenmengen | x | x |   |
+Bits und Bytes | x | x |  x |
+Maßeinheiten für Datenmengen | x | x | o  |
   <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 Farbsehen| x | x | x |
