@@ -55,8 +55,8 @@ Skalieren und Beschneiden | x | x | x |
 Farbtiefenreduktion | x | x  | x  |
 ( I )  Farbtiefenreduktion | x | x  |   |
 RLE | x  | x | x  |
-LZW | x  | o |   |
-Huffman-Kodierung | x |   |   |
+LZW | x  | x | x  |
+Huffman-Kodierung | x | o  |   |
 JPG | x  |   |   | 
 ( I )  JPG | x  | x |   |
 GIF | x  |   |   |
