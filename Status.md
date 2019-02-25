@@ -142,7 +142,7 @@ UV-Mapping | x |   |   |
 Mip-Mapping | x |   |   |
 Bump-Mapping | x | x | x |
 Normal-Mapping | x |   |   |
-Displacement-Mapping | x | o |   |
+Displacement-Mapping | x | o | o |
 ( I )  Vergleich | x |   |   |
 Environment-Mapping | x |   |   |
 Kubisches Environment-Mapping | x |   |   |
