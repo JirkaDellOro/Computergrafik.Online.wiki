@@ -56,8 +56,8 @@ Farbtiefenreduktion | x | x  | x  |
 ( I )  Farbtiefenreduktion | x | x  |   |
 RLE | x  | x | x  |
 LZW | x  | x | x  |
-Huffman-Kodierung | x | o  |   |
-JPG | x  |   |   | 
+Huffman-Kodierung | x | x  | x  |
+JPG | x  | o  |   | 
 ( I )  JPG | x  | x |   |
 GIF | x  |   |   |
 PNG | x  |   |   |
