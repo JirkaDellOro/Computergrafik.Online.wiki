@@ -57,9 +57,9 @@ Farbtiefenreduktion | x | x  | x  |
 RLE | x  | x | x  |
 LZW | x  | x | x  |
 Huffman-Kodierung | x | x  | x  |
-JPG | x  | o  |   | 
+JPG | x  | x  | x  | 
 ( I )  JPG | x  | x |   |
-GIF | x  |   |   |
+GIF | x  | o  |   |
 PNG | x  |   |   |
 Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
