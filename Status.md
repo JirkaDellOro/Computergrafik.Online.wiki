@@ -59,8 +59,8 @@ LZW | x  | x | x  |
 Huffman-Kodierung | x | x  | x  |
 JPG | x  | x  | x  | 
 ( I )  JPG | x  | x |   |
-GIF | x  | o  |   |
-PNG | x  |   |   |
+GIF | x  | x  | x  |
+PNG | x  | o  |   |
 Tipps & Tricks | x |   |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | o |
