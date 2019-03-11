@@ -60,8 +60,8 @@ Huffman-Kodierung | x | x  | x  |
 JPG | x  | x  | x  | 
 ( I )  JPG | x  | x |   |
 GIF | x  | x  | x  |
-PNG | x  | o  |   |
-Tipps & Tricks | x |   |   |
+PNG | x  | x  | x  |
+Tipps & Tricks | x | o  |   |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | o |
 Aufbau von Vektoren | x | x | o |
