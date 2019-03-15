@@ -61,7 +61,7 @@ JPG | x  | x  | x  |
 ( I )  JPG | x  | x |   |
 GIF | x  | x  | x  |
 PNG | x  | x  | x  |
-Tipps & Tricks | x | o  |   |
+Tipps & Tricks | x | x | x |
   <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 Aufbau von Vektoren | x | x | x |
