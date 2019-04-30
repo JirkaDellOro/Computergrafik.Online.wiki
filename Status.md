@@ -75,7 +75,7 @@ Verkettung | x | x | x |
 ( I )  Verkettung | x | o |   |
 Rasterung | x | x | x |
 ( I )  Rasterung | x |   |   |
-Vektorisieren| x |   |  |
+Vektorisieren| x | x |x |
 ( I )  Vektorisieren | x |   |   |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
@@ -147,14 +147,14 @@ Displacement-Mapping | x | x | x |
 Environment-Mapping | x |   |   |
 Kubisches Environment-Mapping | x |   |   |
   <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |   |   | 
-Animationstechniken | x | o |   |
+Einleitung | x | x | x | 
+Animationstechniken | x | x | x |
 ( I )  Animationstechniken | x |   |   |
-Interpolationsmethoden | x |   |   |
+Interpolationsmethoden | x | x | x |
 ( I )  Interpolationsmethoden | x |   |   |
-Kinematikmethoden | x |   |   |
+Kinematikmethoden | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
-Bones | x |   |   |
+Bones | x | x | x |
 ( I )  Bones | x |   |   |
-Partikelsysteme | x |   |   |
+Partikelsysteme | x | x | x |
 ( I )  Partikelsysteme | x |   |   |
