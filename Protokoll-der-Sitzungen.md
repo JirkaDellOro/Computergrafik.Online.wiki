@@ -96,3 +96,11 @@
    * Präsentation (siehe PPT)
 [Power Point Tag der Medien](https://drive.google.com/drive/folders/1Puak4HFT-np_YGiA0-R5kV_bszFPhmI2)
  
+## Sitzung 15.10.2019 - Project Kick Off
+* Einführung in das Projekt
+* Verschaffung eines Überblicks bestehender Ressourcen
+* Einführung Statusseite
+* Diskussion über Projektstruktur
+* Was soll bis Dienstag fertig sein?
+  * Alle Projektbeteiligten sollen sich einen Überblick über den aktuellen Stand verschaffen 
+ 
