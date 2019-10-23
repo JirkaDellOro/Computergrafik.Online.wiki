@@ -109,14 +109,17 @@
 * Projektbesprechung
 * Aufgabenverteilung
 * Vorgehensweise
-* Interaktionsverteilung
-Sarah: Sämtliche Vektorgrafik Interaktionen
-Daniel: Sämtliche Farbsysteme Interaktionen
-Claudia: Sämtliche Modeling Interaktionen
+###  Interaktionsverteilung
+* Sarah: Sämtliche Vektorgrafik Interaktionen
+* Daniel: Sämtliche Farbsysteme Interaktionen
+* Claudia: Sämtliche Modeling Interaktionen
 
-* Produktionsverteilung
-Stefan: Farbmischmodi 
-Kevin:  Vektorgrafik
-Hendrik: Modeling
+###  Produktionsverteilung
+* Stefan: Farbmischmodi 
+* Kevin:  Vektorgrafik
+* Hendrik: Modeling
+
+* Sofern Probleme/Auffälligkeiten hervortreten -> ISSUES POSTEN!
+* Aufgaben einteilen in ToDo, InProgress, Done auf GitHub
 
  
