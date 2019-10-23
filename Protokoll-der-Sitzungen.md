@@ -103,4 +103,20 @@
 * Diskussion über Projektstruktur
 * Was soll bis Dienstag fertig sein?
   * Alle Projektbeteiligten sollen sich einen Überblick über den aktuellen Stand verschaffen 
+
+## Sitzung 23.10.2019 - Zweite Sitzung
+
+* Projektbesprechung
+* Aufgabenverteilung
+* Vorgehensweise
+* Interaktionsverteilung
+Sarah: Sämtliche Vektorgrafik Interaktionen
+Daniel: Sämtliche Farbsysteme Interaktionen
+Claudia: Sämtliche Modeling Interaktionen
+
+* Produktionsverteilung
+Stefan: Farbmischmodi 
+Kevin:  Vektorgrafik
+Hendrik: Modeling
+
  
