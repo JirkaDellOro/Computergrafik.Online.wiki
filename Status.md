@@ -9,7 +9,7 @@ Hexadezimalsystem| x | x |  x |
 ( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |  x |
 Maßeinheiten für Datenmengen | x | x | x  |
-  <b>2. Farbsysteme (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 Farbsehen| x | x | x |
 ( I )  Farbsehen| x | o | o |
@@ -62,7 +62,7 @@ JPG | x  | x  | x  |
 GIF | x  | x  | x  |
 PNG | x  | x  | x  |
 Tipps & Tricks | x | x | x |
-  <b>7. Vektorgrafik (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 Aufbau von Vektoren | x | x | x |
 ( I )  Aufbau von Vektoren| x | o |   |
@@ -93,7 +93,7 @@ Kamera | x |   |   |
 Perspektivische Projektion | x |   |   |
 Parallelprojektion | x |   |   |
 ( I )  Projektion| x |   |   |
-  <b>9. Rendering (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x  | x  |
 Modell-Transformation | x | x  | x  |
 Kamera-Transformation | x |  x | x  |
@@ -115,10 +115,10 @@ Pixel- / Fragment-Shader | x |   |   |
 Flat-Shading | x |   |   |
 Gouraud-Shading | x |   |   |
 Phong-Shading | x |   |   |
-( I )  Vergleich der Shader | x | o |   |
+( I )  Vergleich der Shader (Claudia)| x | o |   |
 Toon-/Cell-Shading | x |   |   |  
 Programmierung eines Shaders | x | x | x  |
-  <b>11. Modellierung (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x |   |   |
 Grundformen | x |   |   |
 ?? Polygonnetze | x |   |   |
