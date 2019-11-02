@@ -119,12 +119,12 @@ Phong-Shading | x |   |   |
 Toon-/Cell-Shading | x |   |   |  
 Programmierung eines Shaders | x | x | x  |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |   |   |
-Grundformen | x |   |   |
+Einleitung | x |  o |  o |
+Grundformen | x | o  | o  |
 ?? Polygonnetze | x |   |   |
-High- und Low-Poly-Modelle | x |   |   |
+High- und Low-Poly-Modelle | x |  o | o  |
 ( I )  High- und Low-Poly-Modelle | x |   |   |
-Extrudieren | x |   |   |
+Extrudieren | x | o  |  o |
 Subdivision | x |   |   |
 ( I )  Subdivision | x |   |   |
 Lathe / Rotationskörper | x |   |   |
