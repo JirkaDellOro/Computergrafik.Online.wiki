@@ -122,4 +122,13 @@
 * Sofern Probleme/Auffälligkeiten hervortreten -> ISSUES POSTEN!
 * Aufgaben einteilen in ToDo, InProgress, Done auf GitHub
 
+## Sitzung 30.10.2019 - Dritte Sitzung
+
+* Wiki editieren: zusätzliche Spalte für in die Website eingebundene Inhalte
+* Projects eintragen!
+* Nummern der Kapitel eintragen bei Projects
+* Adobe Animate Einführung von Jirka: Mittwoch, 13.11.2019, 14 Uhr – 17 Uhr
+* Bis dahin: Aufgaben aussuchen, bei denen Animate nicht benötigt wird
+* Interaktive Seite in Animate anschauen
+
  
