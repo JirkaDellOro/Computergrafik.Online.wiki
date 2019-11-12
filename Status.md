@@ -125,13 +125,13 @@ Grundformen | x | o  | o  |
 High- und Low-Poly-Modelle | x |  o | o  |
 ( I )  High- und Low-Poly-Modelle | x |   |   |
 Extrudieren | x | o  |  o |
-Subdivision | x |   |   |
+Subdivision | x | o |  o |
 ( I )  Subdivision | x |   |   |
-Lathe / Rotationskörper | x |   |   |
+Lathe / Rotationskörper | x |  o |  o |
 Sculpting | x |   |   |
-Mirror-Modifier | x |   |   |
+Mirror-Modifier | x |  o |  o |
 ( I )  Mirror-Modifier | x |   |   |
-Boolean Operation | x |   |   |
+Boolean Operation | x | o  |  o |
 ( I )  Boolean Operation | x |   |   |
   <b>12. Texturen (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
