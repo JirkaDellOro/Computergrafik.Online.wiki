@@ -133,7 +133,7 @@ Mirror-Modifier | x |  o |  o |
 ( I )  Mirror-Modifier | x |   |   |
 Boolean Operation | x | o  |  o |
 ( I )  Boolean Operation | x |   |   |
-  <b>12. Texturen (Lisa)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 ( I )  Einleitung | x |   |   |
 Texturkoordinaten | x |   |   |
