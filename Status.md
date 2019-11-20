@@ -137,7 +137,7 @@ Boolean Operation | x | o  |  o |
 Einleitung | x | x | x |
 ( I )  Einleitung | x |   |   |
 Texturkoordinaten | x |   |   |
-UV-Mapping | x |   |   |
+UV-Mapping | x | o  | o  |
 ( I )  UV-Mapping | x |   |   |
 Mip-Mapping | x | x | x |
 Bump-Mapping | x | x | x |
