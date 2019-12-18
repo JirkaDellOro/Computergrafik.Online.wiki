@@ -119,25 +119,25 @@ Phong-Shading | x |   |   |
 Toon-/Cell-Shading | x |   |   |  
 Programmierung eines Shaders | x | x | x  |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |  o |  o |
-Grundformen | x | o  | o  |
+Einleitung | x |  o |  x |
+Grundformen | x | o  | x  |
 ?? Polygonnetze | x |   |   |
-High- und Low-Poly-Modelle | x |  o | o  |
+High- und Low-Poly-Modelle | x |  o | x |
 ( I )  High- und Low-Poly-Modelle | x |   |   |
-Extrudieren | x | o  |  o |
-Subdivision | x | o |  o |
+Extrudieren | x | o  |  x |
+Subdivision | x | o |  x |
 ( I )  Subdivision | x |   |   |
-Lathe / Rotationskörper | x |  o |  o |
-Sculpting | x |   |   |
-Mirror-Modifier | x |  o |  o |
+Lathe / Rotationskörper | x |  o |  x |
+Sculpting | x |  o |  x |
+Mirror-Modifier | x |  o |  x |
 ( I )  Mirror-Modifier | x |   |   |
-Boolean Operation | x | o  |  o |
+Boolean Operation | x | o  |  x |
 ( I )  Boolean Operation | x |   |   |
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x |
 ( I )  Einleitung | x |   |   |
 Texturkoordinaten | x |   |   |
-UV-Mapping | x | o  | o  |
+UV-Mapping | x | o  | x  |
 ( I )  UV-Mapping | x |   |   |
 Mip-Mapping | x | x | x |
 Bump-Mapping | x | x | x |
