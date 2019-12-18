@@ -33,10 +33,10 @@ Indizierte Farben| x | x | x |
 Speicherbedarf | x | x | x |
 ( I )  Speicherbedarf | x | x | o |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x | o |   |
-Verschiedene Farbmischmodi | x | o  |   |
+Einleitung | x | x | x |
+Verschiedene Farbmischmodi | x | x | x |
 ( I )  Verschiedene Farbmischmodi | x | x  | x |
-Histogramme | x |   |   |
+Histogramme | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x  |
 Auflösung | x | x | x  |
@@ -78,10 +78,10 @@ Rasterung | x | x | x |
 Vektorisieren| x | x |x |
 ( I )  Vektorisieren | x |   |   |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache
-Einleitung | x |   |   |
-Polygonnetze/Meshes| x |  o |   |
+Einleitung | x | x | x |
+Polygonnetze/Meshes| x | x | x |
 ( I )  Polygonnetze/Meshes | x |   |   |
-Transformationen | x | o  |   |
+Transformationen | x | x | x |
 ( I )  Transformationen| x |   |   |
 Hierarchie | x |   |   |
 ( I )  Hierarchie | x  |   |   |
