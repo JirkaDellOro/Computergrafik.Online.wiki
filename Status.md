@@ -81,11 +81,11 @@ Vektorisieren| x | x |x |
 Einleitung | x | x | x |
 Polygonnetze/Meshes| x | x | x |
 ( I )  Polygonnetze/Meshes | x |   |   |
-Transformationen | x | x | x |
+Transformationen | x | o | x |
 ( I )  Transformationen| x |   |   |
-Hierarchie | x |   |   |
+Hierarchie | x | o  |   |
 ( I )  Hierarchie | x  |   |   |
-Farbe und Licht | x |   |   |
+Farbe und Licht | x | o  |   |
 Lichtquellen-Typen | x |   |   |
 ( I )  Lichtquellen-Typen | x |   |   |
 Kamera | x |   |   |
