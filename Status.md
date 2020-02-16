@@ -81,17 +81,17 @@ Vektorisieren| x | x |x |
 Einleitung | x | x | x |
 Polygonnetze/Meshes| x | x | x |
 ( I )  Polygonnetze/Meshes | x |   |   |
-Transformationen | x | o | x |
+Transformationen | x | x | x |
 ( I )  Transformationen| x |   |   |
-Hierarchie | x | o  |   |
+Hierarchie | x | x  |   |
 ( I )  Hierarchie | x  |   |   |
-Farbe und Licht | x | o  |   |
-Lichtquellen-Typen | x |   |   |
+Farbe und Licht | x | x  |   |
+Lichtquellen-Typen | x | o  |   |
 ( I )  Lichtquellen-Typen | x |   |   |
-Kamera | x |   |   |
+Kamera | x |  o |   |
 ( I )  Kamera | x |   |   |
-Perspektivische Projektion | x |   |   |
-Parallelprojektion | x |   |   |
+Perspektivische Projektion | x | o  |   |
+Parallelprojektion | x | o  |   |
 ( I )  Projektion| x |   |   |
   <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x  | x  |
