@@ -83,14 +83,14 @@ Polygonnetze/Meshes| x | x | x |
 ( I )  Polygonnetze/Meshes | x |   |   |
 Transformationen | x | x | x |
 ( I )  Transformationen| x |   |   |
-Hierarchie | x | x  |   |
+Hierarchie | x | x  | x |
 ( I )  Hierarchie | x  |   |   |
-Farbe und Licht | x | x  |   |
-Lichtquellen-Typen | x | o  |   |
+Farbe und Licht | x | x  | x|
+Lichtquellen-Typen | x | o  | x |
 ( I )  Lichtquellen-Typen | x |   |   |
-Kamera | x |  o |   |
+Kamera | x |  o | x |
 ( I )  Kamera | x |   |   |
-Perspektivische Projektion | x | o  |   |
+Perspektivische Projektion | x | o  | x |
 Parallelprojektion | x | o  |   |
 ( I )  Projektion| x |   |   |
   <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache
