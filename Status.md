@@ -145,7 +145,7 @@ Normal-Mapping | x | x | x |
 Displacement-Mapping | x | x | x |
 ( I )  Vergleich | x |   |   |
 Environment-Mapping | x | o | x |
-Kubisches Environment-Mapping | x |   |   |
+Kubisches Environment-Mapping | x | o | x |
   <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | 
 Animationstechniken | x | x | x |
