@@ -6,22 +6,22 @@ Einleitung  | x | x | o |
 Dezimalsystem | x | x | x |
 Binärsystem | x | x | x  |
 Hexadezimalsystem| x | x |  x |
-( I )  Zahlensysteme | x | x | x |
+( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x |
 Maßeinheiten für Datenmengen | x | x | x  |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x |
-Farbsehen| x | x | x |
-( I )  Farbsehen| x | o | o |
-Additive Farbmischung | x | x | x |
-RGB-Farbsystem | x | x | x |
+Einleitung | x | x | x | x |
+Farbsehen| x | x | x | x |
+( I )  Farbsehen| x | o | o | 
+Additive Farbmischung | x | x | x | x |
+RGB-Farbsystem | x | x | x | x |
 ( I )  RGB-Farbsystem | x |   |   |
-HSB-Farbsystem | x | x | x |
+HSB-Farbsystem | x | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
-YUV- und YCbCr-Farbsystem | x | x | x |
-Subtraktive Farbmischung (CMY) | x | x | x |
-CMYK-Farbsystem | x | x | x |
-LAB-Farbsystem | x | x | x |
+YUV- und YCbCr-Farbsystem | x | x | x | x |
+Subtraktive Farbmischung (CMY) | x | x | x | x |
+CMYK-Farbsystem | x | x | x | x |
+LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Farbtiefe Graustufen | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | o |
