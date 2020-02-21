@@ -144,7 +144,7 @@ Bump-Mapping | x | x | x |
 Normal-Mapping | x | x | x |
 Displacement-Mapping | x | x | x |
 ( I )  Vergleich | x |   |   |
-Environment-Mapping | x |   |   |
+Environment-Mapping | x | o | x |
 Kubisches Environment-Mapping | x |   |   |
   <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache
 Einleitung | x | x | x | 
