@@ -109,13 +109,13 @@ Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  |
 Vertex Shader | x |   |   |
-( I )  Vertex Shader | x |   |   |
+( I )  Vertex Shader | x |  |   |
 Geometry Shader | x |   |   |
 Pixel- / Fragment-Shader | x |   |   |  
 Flat-Shading | x |   |   |
 Gouraud-Shading | x |   |   |
 Phong-Shading | x |   |   |
-( I )  Vergleich der Shader (Claudia)| x | o |   |
+( I )  Vergleich der Shader (Claudia)| x | x |   |
 Toon-/Cell-Shading | x |   |   |  
 Programmierung eines Shaders | x | x | x  |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
@@ -123,16 +123,16 @@ Einleitung | x |  o |  x |
 Grundformen | x | o  | x  |
 ?? Polygonnetze | x |   |   |
 High- und Low-Poly-Modelle | x |  o | x |
-( I )  High- und Low-Poly-Modelle | x |   |   |
+( I )  High- und Low-Poly-Modelle | x | x |   |
 Extrudieren | x | o  |  x |
 Subdivision | x | o |  x |
-( I )  Subdivision | x |   |   |
+( I )  Subdivision | x | x |   |
 Lathe / Rotationskörper | x |  o |  x |
 Sculpting | x |  o |  x |
 Mirror-Modifier | x |  o |  x |
-( I )  Mirror-Modifier | x |   |   |
+( I )  Mirror-Modifier | x | x |   |
 Boolean Operation | x | o  |  x |
-( I )  Boolean Operation | x |   |   |
+( I )  Boolean Operation | x |  |   |
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |
 ( I )  Einleitung | x |   |   |
