@@ -23,38 +23,38 @@ Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Farbtiefe Graustufen | x | x | x |
-( I ) Farbtiefe Graustufen | x | x | o |
-Hexadezimaler Farbcode | x | x | x |
+Farbtiefe Graustufen | x | x | x | x |
+( I ) Farbtiefe Graustufen | x | x | o | 
+Hexadezimaler Farbcode | x | x | x | x |
 ( I )  Hexadezimaler Farbcode | x | x | o |
-Farbtiefe 16/24 Bit | x | x | x |
+Farbtiefe 16/24 Bit | x | x | x | x |
 ( I )  Farbtiefe 16/24 Bit| x | x | o |
-Indizierte Farben| x | x | x |
-Speicherbedarf | x | x | x |
-( I )  Speicherbedarf | x | x | o |
+Indizierte Farben| x | x | x | x |
+Speicherbedarf | x | x | x | x |
+( I )  Speicherbedarf | x | x | o | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |
 Verschiedene Farbmischmodi | x | x | x |
 ( I )  Verschiedene Farbmischmodi | x | x  | x |
 Histogramme | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x  |
-Auflösung | x | x | x  |
-Pixels per Inch | x | x |  x |
+Einleitung | x | x | x  | x |
+Auflösung | x | x | x  | x |
+Pixels per Inch | x | x |  x | x |
 ( I )  Pixels per Inch| x |  o |   |
-Monitorauflösung | x | x |  x |
+Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | o |   |   |
-Drucktechnik | x | x | x  |
-Druckraster | x | x |  x |
+Drucktechnik | x | x | x  | x |
+Druckraster | x | x |  x | x |
 ( I )  Druck | x | o |   |
-Rasterwinkelung | x  | x | x  |
+Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung | x | o  |   |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x  |
-Skalieren und Beschneiden | x | x | x |
-Farbtiefenreduktion | x | x  | x  |
+Einleitung | x | x | x | x |
+Skalieren und Beschneiden | x | x | x | x |
+Farbtiefenreduktion | x | x  | x  | x |
 ( I )  Farbtiefenreduktion | x | x  |   |
-RLE | x  | x | x  |
+RLE | x  | x | x  | x |
 LZW | x  | x | x  |
 Huffman-Kodierung | x | x  | x  |
 JPG | x  | x  | x  | 
@@ -63,17 +63,17 @@ GIF | x  | x  | x  |
 PNG | x  | x  | x  |
 Tipps & Tricks | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x |
-Aufbau von Vektoren | x | x | x |
+Einleitung | x | x | x | x |
+Aufbau von Vektoren | x | x | x | x |
 ( I )  Aufbau von Vektoren| x | o |   |
-Unterschied zu Rastergrafiken | x | x | x |
+Unterschied zu Rastergrafiken | x | x | x | x |
 ( I )  Unterschied zu Rastergrafiken | x | o |   |   
-Kurven und Splines | x | x | x |
-( I )  Kurven und Splines | x |   |   |
-Transformationen | x | x | x |
-Verkettung | x | x | x |
+Kurven und Splines | x | x | x | x |
+( I )  Kurven und Splines | x |  |  |
+Transformationen | x | x | x | x |
+Verkettung | x | x | x | x |
 ( I )  Verkettung | x | o |   |
-Rasterung | x | x | x |
+Rasterung | x | x | x | x |
 ( I )  Rasterung | x |   |   |
 Vektorisieren| x | x |x |
 ( I )  Vektorisieren | x |   |   |
