@@ -1,10 +1,10 @@
 **Legende:** o = in Arbeit, x = fertig
 
-  <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache
+  <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung|
 :--|:-:|:-:|:-:
-Einleitung  | x | x |  o |
-Dezimalsystem | x | x | x  |
-Binärsystem | x | x | x  |
+Einleitung  | x | x |  o |  o |
+Dezimalsystem | x | x | x  |  o |
+Binärsystem | x | x | x  |  o |
 Hexadezimalsystem| x | x |  x |
 ( I )  Zahlensysteme | x | x | x |
 Bits und Bytes | x | x |  x |
