@@ -2,21 +2,21 @@
 
   <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 :--|:-:|:-:|:-:|:-:
-Einleitung  | x | x | o | o |
-Dezimalsystem | x | x | x |
-Binärsystem | x | x | x  |
-Hexadezimalsystem| x | x |  x |
+Einleitung  | x | x | o | x |
+Dezimalsystem | x | x | x | x |
+Binärsystem | x | x | x  | x |
+Hexadezimalsystem| x | x |  x | x |
 ( I )  Zahlensysteme | x | x | x | x |
-Bits und Bytes | x | x |  x |
-Maßeinheiten für Datenmengen | x | x | x  |
+Bits und Bytes | x | x |  x | x |
+Maßeinheiten für Datenmengen | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
-( I )  Farbsehen| x | o | o | 
+( I )  Farbsehen| x | o | o |  x |
 Additive Farbmischung | x | x | x | x |
-RGB-Farbsystem | x | x | x | x |
+RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x |   |   |
-HSB-Farbsystem | x | x | x | x |
+HSB-Farbsystem | x | x | x | x | x |
 ( I )  HSB-Farbsystem | x |   |   |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
@@ -24,19 +24,19 @@ CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Farbtiefe Graustufen | x | x | x | x |
-( I ) Farbtiefe Graustufen | x | x | o | 
+( I ) Farbtiefe Graustufen | x | x | o | x | 
 Hexadezimaler Farbcode | x | x | x | x |
-( I )  Hexadezimaler Farbcode | x | x | o |
-Farbtiefe 16/24 Bit | x | x | x | x |
-( I )  Farbtiefe 16/24 Bit| x | x | o |
-Indizierte Farben| x | x | x | x |
+( I )  Hexadezimaler Farbcode | x | x | o | x |
+Farbtiefe 16/24 Bit | x | x | x | x | x |
+( I )  Farbtiefe 16/24 Bit| x | x | o | x |
+Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | o | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x |
-Verschiedene Farbmischmodi | x | x | x |
-( I )  Verschiedene Farbmischmodi | x | x  | x |
-Histogramme | x | x | x |
+Einleitung | x | x | x | x |
+Verschiedene Farbmischmodi | x | x | x | x |
+( I )  Verschiedene Farbmischmodi | x | x  | x | x |
+Histogramme | x | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
@@ -48,12 +48,12 @@ Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
 ( I )  Druck | x | o |   |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | o  |   |
+( I )  Rasterwinkelung | x | o  |   | x |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
-( I )  Farbtiefenreduktion | x | x  |   |
+( I )  Farbtiefenreduktion | x | x  |   | x |
 RLE | x  | x | x  | x |
 LZW | x  | x | x  |
 Huffman-Kodierung | x | x  | x  |
