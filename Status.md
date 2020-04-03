@@ -77,7 +77,7 @@ Rasterung | x | x | x | x |
 ( I )  Rasterung | x | o | x |  |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | o | x | x |
-  <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>8. Szenenaufbau (Melanie, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x |   |   |
