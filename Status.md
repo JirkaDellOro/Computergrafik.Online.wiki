@@ -119,18 +119,18 @@ Phong-Shading | x |   |   | x |
 Toon-/Cell-Shading | x |   |   | x |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x |  o |  x | x |
-Grundformen | x | o  | x  | x |
-High- und Low-Poly-Modelle | x |  o | x | x |
+Einleitung | x |  x |  x | x |
+Grundformen | x | x  | x  | x |
+High- und Low-Poly-Modelle | x |  x | x | x |
 ( I )  High- und Low-Poly-Modelle | x | x |   | x |
-Extrudieren | x | o  |  x | x |
-Subdivision | x | o |  x | x |
+Extrudieren | x | x  |  x | x |
+Subdivision | x | x |  x | x |
 ( I )  Subdivision | x | x |   | x |
-Lathe / Rotationskörper | x |  o |  x | x |
-Sculpting | x |  o |  x | x |
-Mirror-Modifier | x |  o |  x | x |
+Lathe / Rotationskörper | x |  x |  x | o |
+Sculpting | x |  x |  x | x |
+Mirror-Modifier | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x |   | x |
-Boolean Operation | x | o  |  x | x |
+Boolean Operation | x | x  |  x | x |
 ( I )  Boolean Operation | x |  |   |
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
