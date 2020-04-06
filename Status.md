@@ -108,15 +108,15 @@ Raytracing | x |  x | x  | x |
 Volumengrafik | x |   |   |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
-Vertex Shader | x |   |   | x |
+Vertex Shader | x | x  |  x | x |
 ( I )  Vertex Shader | x |  |   |
-Geometry Shader | x |   |   | x |
+Geometry Shader | x |  x | x  | x |
 Pixel- / Fragment-Shader | x |   |   |   x |
-Flat-Shading | x |   |   | x |
-Gouraud-Shading | x |   |   | x |
-Phong-Shading | x |   |   | x |
+Flat-Shading | x | x  | x  | x |
+Gouraud-Shading | x | x | x | x |
+Phong-Shading | x | x | x | x |
 ( I )  Vergleich der Shader (Claudia)| x | x |   |
-Toon-/Cell-Shading | x |   |   | x |
+Toon-/Cell-Shading | x |  x | x | x |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x |  x |  x | x |
