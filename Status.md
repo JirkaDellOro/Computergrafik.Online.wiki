@@ -121,7 +121,6 @@ Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x |  o |  x | x |
 Grundformen | x | o  | x  | x |
-?? Polygonnetze | x |   |   | x |
 High- und Low-Poly-Modelle | x |  o | x | x |
 ( I )  High- und Low-Poly-Modelle | x | x |   | x |
 Extrudieren | x | o  |  x | x |
