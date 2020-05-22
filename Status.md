@@ -2,7 +2,7 @@
 
   <b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 :--|:-:|:-:|:-:|:-:
-Einleitung  | x | x | o | x |
+Einleitung  | x | x | x | x |
 Dezimalsystem | x | x | x | x |
 Binärsystem | x | x | x  | x |
 Hexadezimalsystem| x | x |  x | x |
@@ -12,26 +12,26 @@ Maßeinheiten für Datenmengen | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
-( I )  Farbsehen| x | o | o |  x |
+( I )  Farbsehen| x | x | x |  x |
 Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
-( I )  RGB-Farbsystem | x |   |   |
+( I )  RGB-Farbsystem | x | x | x | o |
 HSB-Farbsystem | x | x | x | x | x |
-( I )  HSB-Farbsystem | x |   |   |
+( I )  HSB-Farbsystem | x | o | o | o |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Farbtiefe Graustufen | x | x | x | x |
-( I ) Farbtiefe Graustufen | x | x | o | x | 
+( I ) Farbtiefe Graustufen | x | x | x | x | 
 Hexadezimaler Farbcode | x | x | x | x |
-( I )  Hexadezimaler Farbcode | x | x | o | x |
+( I )  Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
-( I )  Farbtiefe 16/24 Bit| x | x | o | x |
+( I )  Farbtiefe 16/24 Bit| x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
-( I )  Speicherbedarf | x | x | o | x |
+( I )  Speicherbedarf | x | x | x | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Verschiedene Farbmischmodi | x | x | x | x |
@@ -41,81 +41,80 @@ Histogramme | x | x | x | x |
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
-( I )  Pixels per Inch| x |  o |   |
+( I )  Pixels per Inch| x | o |   |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | o |   |   |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
-( I )  Druck | x | o |   |
+( I )  Druck | x | o | o | x |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | o  |   | x |
+( I )  Rasterwinkelung | x | o  | o | x |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
-( I )  Farbtiefenreduktion | x | x  |   | x |
+( I )  Farbtiefenreduktion | x | x  | x | x |
 RLE | x  | x | x  | x |
 LZW | x  | x | x  | x |
 Huffman-Kodierung | x | x  | x  | x |
 JPG | x  | x  | x  |  x |
-( I )  JPG | x  | x |   | x |
+( I )  JPG | x  | x | x | x |
 GIF | x  | x  | x  | x |
 PNG | x  | x  | x  | x |
 Tipps & Tricks | x | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
-( I )  Aufbau von Vektoren| x | o | x | x |
+( I )  Aufbau von Vektoren| x | x | x | x |
 Unterschied zu Rastergrafiken | x | x | x | x |
 ( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
-( I )  Kurven und Splines | x |  |  |  |
+( I )  Kurven und Splines | x | o |  |  |
 Transformationen | x | x | x | x |
 Verkettung | x | x | x | x |
-( I )  Verkettung | x | o | x | x |
+( I )  Verkettung | x | x | x | x |
 Rasterung | x | x | x | x |
-( I )  Rasterung | x | o | x |  |
+( I )  Rasterung | x | o | o | x |
 Vektorisieren| x | x |x | x |
-( I )  Vektorisieren | x | o | x | x |
+( I )  Vektorisieren | x | x | x | x |
   <b>8. Szenenaufbau (Melanie, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
-( I )  Polygonnetze/Meshes | x |   |   |
+( I )  Polygonnetze/Meshes | x | o |  | o |
 Transformationen | x | x | x | x |
-( I )  Transformationen| x |   |   |
+( I )  Transformationen| x | o |  | o |
 Hierarchie | x | x  | x | x |
-( I )  Hierarchie | x  |   |   |
+( I )  Hierarchie | x  | o |  | o |
 Farbe und Licht | x | x  | x| x |
-Lichtquellen-Typen | x | o  | x | x |
-( I )  Lichtquellen-Typen | x |   |   |
-Kamera | x |  o | x |
-( I )  Kamera | x |   |   |
-Perspektivische Projektion | x | o  | x |
-Parallelprojektion | x | o  |   |
-( I )  Projektion| x |   |   |
+Lichtquellen-Typen | x | x  | x | x |
+( I )  Lichtquellen-Typen | x |  o |   | |
+Kamera | x |  o | x | o |
+( I )  Kamera | x | o  |   | |
+Perspektivische Projektion | x | o  | x | o |
+Parallelprojektion | x | o  |   | |
+( I )  Projektion| x | o | x |
   <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x  | x  | x |
 Modell-Transformation | x | x  | x  | x |
 Kamera-Transformation | x |  x | x  | x |
 Projektions-Transformation | x | x  | x  | x |
-( I )  Projektions-Transformation | x |  x |  o |
+( I )  Projektions-Transformation | x |  x |  x | x |
 Clipping | x | x  |  x | x |
 Culling | x | x  |  x | x |
 Rasterisierung | x |  x | x  | x |
 z-Buffer | x |  x | x  | x |
 Raytracing | x |  x | x  | x |
-( I )  Raytracing | x | x  | o  |
-Volumengrafik | x |   |   |
+( I )  Raytracing | x | x  | x | x |
   <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | x  |  x | x |
-( I )  Vertex Shader | x |  |   |
+( I )  Vertex Shader | x | o |  |
 Geometry Shader | x |  x | x  | x |
-Pixel- / Fragment-Shader | x |   |   |   x |
+Pixel- / Fragment-Shader | x | x | x |   x |
 Flat-Shading | x | x  | x  | x |
 Gouraud-Shading | x | x | x | x |
 Phong-Shading | x | x | x | x |
-( I )  Vergleich der Shader (Claudia)| x | x |   |
+( I )  Vergleich der Shader (Claudia)| x | x | x | x |
 Toon-/Cell-Shading | x |  x | x | x |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
@@ -131,20 +130,20 @@ Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x |   | x |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x |  |   |
+( I )  Boolean Operation | x | x |   | x|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
-( I )  Einleitung | x |   |   |
-Texturkoordinaten | x |  x | x  | o |
-UV-Mapping | x | x  | x  | x | o |
-( I )  UV-Mapping | x |   |   |
+( I )  Einleitung | x | o  |   |
+Texturkoordinaten | x |  x | x  | x |
+UV-Mapping | x | x  | x  | x | x |
+( I )  UV-Mapping | x | x |   | o |
 Mip-Mapping | x | x | x | x |
 Bump-Mapping | x | x | x | x |
 Normal-Mapping | x | x | x | x |
-Displacement-Mapping | x | x | x | o |
-( I )  Vergleich | x |   |   |
+Displacement-Mapping | x | x | x | x |
+( I )  Vergleich | x | o |   |
 Environment-Mapping | x | x | x | o |
-Kubisches Environment-Mapping | x | x | x | o |
+Kubisches Environment-Mapping | x | x | x | x |
   <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
