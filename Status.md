@@ -74,7 +74,7 @@ Transformationen | x | x | x | x |
 Verkettung | x | x | x | x |
 ( I )  Verkettung | x | x | x | x |
 Rasterung | x | x | x | x |
-( I )  Rasterung | x | o | o | x |
+( I )  Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | x | x | x |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
