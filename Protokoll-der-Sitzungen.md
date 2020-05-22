@@ -131,4 +131,10 @@
 * Bis dahin: Aufgaben aussuchen, bei denen Animate nicht benötigt wird
 * Interaktive Seite in Animate anschauen
 
+## Sitzung 15.05.2020
+* Wiki Statusseite updaten
+* Interaktionen responsive machen
+* YouTube I Frame an Seitenbreite anpassen
+* Neue Issues anschauen
+
  
