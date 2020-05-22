@@ -77,7 +77,7 @@ Rasterung | x | x | x | x |
 ( I )  Rasterung | x | o | o | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | x | x | x |
-  <b>8. Szenenaufbau (Melanie, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x | o |  | o |
@@ -144,7 +144,7 @@ Displacement-Mapping | x | x | x | x |
 ( I )  Vergleich | x | o |   |
 Environment-Mapping | x | x | x | o |
 Kubisches Environment-Mapping | x | x | x | x |
-  <b>13. Animation (Davide)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |   |   |
