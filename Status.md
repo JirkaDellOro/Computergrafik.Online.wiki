@@ -105,7 +105,7 @@ Rasterisierung | x |  x | x  | x |
 z-Buffer | x |  x | x  | x |
 Raytracing | x |  x | x  | x |
 ( I )  Raytracing | x | x  | x | x |
-  <b>10. Shader (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>10. Shader (Steven, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | o  |  x | o |
 ( I )  Vertex Shader | x | o |  |
