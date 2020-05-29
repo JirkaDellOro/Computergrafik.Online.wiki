@@ -43,10 +43,10 @@ Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
 ( I )  Pixels per Inch| x | o |   |
 Monitorauflösung | x | x | x | x |
-( I )  Monitorauflösung | x | o |   |   |
+( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
-( I )  Druck | x | o | o | x |
+( I )  Druck | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung | x | o  | o | x |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
