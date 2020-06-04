@@ -41,7 +41,7 @@ Histogramme | x | x | x | x |
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
-( I )  Pixels per Inch| x | o |   |
+( I )  Pixels per Inch| x | x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
@@ -108,7 +108,7 @@ Raytracing | x |  x | x  | x |
   <b>10. Shader (Steven, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | o  |  x | o |
-( I )  Vertex Shader | x | o |  |
+( I )  Vertex Shader | x | x | x |
 Geometry Shader | x |  x | x  | x |
 Pixel- / Fragment-Shader | x | o | x |   o |
 Flat-Shading | x | x  | x  | x |
@@ -121,16 +121,16 @@ Programmierung eines Shaders | x | x | x  | x |
 Einleitung | x |  x |  x | x |
 Grundformen | x | x  | x  | x |
 High- und Low-Poly-Modelle | x |  x | x | x |
-( I )  High- und Low-Poly-Modelle | x | x |   | x |
+( I )  High- und Low-Poly-Modelle | x | x | x | x |
 Extrudieren | x | x  |  x | x |
 Subdivision | x | x |  x | x |
-( I )  Subdivision | x | x |   | x |
+( I )  Subdivision | x | x | x | x |
 Lathe / Rotationskörper | x |  x |  x | o |
 Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
-( I )  Mirror-Modifier | x | x |   | x |
+( I )  Mirror-Modifier | x | x | x | x |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x | x |   | x|
+( I )  Boolean Operation | x | x | x | x|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | o  |   |
