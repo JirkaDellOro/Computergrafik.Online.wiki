@@ -130,7 +130,7 @@ Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x | x | x |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x | x | x | x|
+( I )  Boolean Operation | x | x | x | x(neu)|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | o  |   |
