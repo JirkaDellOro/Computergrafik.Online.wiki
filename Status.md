@@ -107,13 +107,13 @@ Raytracing | x |  x | x  | x |
 ( I )  Raytracing | x | x  | x | x |
   <b>10. Shader (Steven, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
-Vertex Shader | x | o  |  x | o |
+Vertex Shader | x | x(neu)  |  x | o |
 ( I )  Vertex Shader | x | x | x |
 Geometry Shader | x |  x | x  | x |
 Pixel- / Fragment-Shader | x | o | x |   o |
 Flat-Shading | x | x  | x  | x |
-Gouraud-Shading | x | o | x | o |
-Phong-Shading | x | o | x | o |
+Gouraud-Shading | x | x(neu) | x | o |
+Phong-Shading | x | x(neu) | x | o |
 ( I )  Vergleich der Shader (Claudia)| x | x | x | x |
 Toon-/Cell-Shading | x |  o | x | o |
 Programmierung eines Shaders | x | x | x  | x |
