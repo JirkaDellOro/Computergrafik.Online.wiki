@@ -65,18 +65,18 @@ Tipps & Tricks | x | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
-( I )  Aufbau von Vektoren| x | x | x | x |
+( I )  Aufbau von Vektoren| x | x | x | x(neu) |
 Unterschied zu Rastergrafiken | x | x | x | x |
-( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
+( I )  Unterschied zu Rastergrafiken | x | x | x | x(neu) |   
 Kurven und Splines | x | x | x | x |
 ( I )  Kurven und Splines | x | o |  |  |
 Transformationen | x | x | x | x |
 Verkettung | x | x | x | x |
-( I )  Verkettung | x | x | x | x |
+( I )  Verkettung | x | x | x | x(neu) |
 Rasterung | x | x | x | x |
-( I )  Rasterung | x | x | x | x |
+( I )  Rasterung | x | x | x | x(neu) |
 Vektorisieren| x | x |x | x |
-( I )  Vektorisieren | x | x | x | x |
+( I )  Vektorisieren | x | x | x | x(neu) |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
@@ -149,10 +149,10 @@ Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |   |   |
 Interpolationsmethoden | x | x | x | x |
-( I )  Interpolationsmethoden | x |   |   |
+( I )  Interpolationsmethoden | x | o | x |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | x |
-( I )  Bones | x | x | x |
+( I )  Bones | x | x | x |  |
 Partikelsysteme | x | x | x | x |
 ( I )  Partikelsysteme | x |   |   |
