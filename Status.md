@@ -133,15 +133,15 @@ Boolean Operation | x | x  |  x | x |
 ( I )  Boolean Operation | x | x | x | x(neu)|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
-( I )  Einleitung | x | x |  x |
+( I )  Einleitung | x | x |  x | x
 Texturkoordinaten | x |  x | x  | x(neu) |
 UV-Mapping | x | x  | x  | x | x |
-( I )  UV-Mapping | x | x | x  | o |
+( I )  UV-Mapping | x | x | x  | x|
 Mip-Mapping | x | x | x | x(neu) |
 Bump-Mapping | x | x | x | x(neu) |
 Normal-Mapping | x | x | x | x(neu) |
 Displacement-Mapping | x | x | x | x |
-( I )  Vergleich | x | x |  x |
+( I )  Vergleich | x | x |  x | x
 Environment-Mapping | x | x | x | x(neu) |
 Kubisches Environment-Mapping | x | x | x | x(neu) |
   <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
