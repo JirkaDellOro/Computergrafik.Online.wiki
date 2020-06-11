@@ -155,4 +155,4 @@ Kinematikmethoden | x | x | x | x |
 Bones | x | x | x | x |
 ( I )  Bones | x | x | x |  |
 Partikelsysteme | x | x | x | x |
-( I )  Partikelsysteme | x |   |   |
+( I )  Partikelsysteme | x | o | x |
