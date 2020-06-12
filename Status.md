@@ -48,7 +48,7 @@ Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
 ( I )  Druck | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | x(verbesserungswürdig) | x | x |
+( I )  Rasterwinkelung | x | x(!) | x | x |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
