@@ -105,7 +105,7 @@ Rasterisierung | x |  x | x  | x |
 z-Buffer | x |  x | x  | x |
 Raytracing | x |  x | x  | x |
 ( I )  Raytracing | x | x  | x | x |
-  <b>10. Shader (Steven, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>10. Shader (Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | x(neu)  |  x | o |
 ( I )  Vertex Shader | x | x | x |
@@ -134,16 +134,16 @@ Boolean Operation | x | x  |  x | x |
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
-Texturkoordinaten | x |  x | x  | x(neu) |
+Texturkoordinaten | x |  x | x  | x |
 UV-Mapping | x | x  | x  | x | x |
 ( I )  UV-Mapping | x | x | x  | x|
-Mip-Mapping | x | x | x | x(neu) |
-Bump-Mapping | x | x | x | x(neu) |
-Normal-Mapping | x | x | x | x(neu) |
+Mip-Mapping | x | x | x | x |
+Bump-Mapping | x | x | x | x |
+Normal-Mapping | x | x | x | x |
 Displacement-Mapping | x | x | x | x |
 ( I )  Vergleich | x | x |  x | x
-Environment-Mapping | x | x | x | x(neu) |
-Kubisches Environment-Mapping | x | x | x | x(neu) |
+Environment-Mapping | x | x | x | x |
+Kubisches Environment-Mapping | x | x | x | x |
   <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
