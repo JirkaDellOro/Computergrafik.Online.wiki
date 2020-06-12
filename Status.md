@@ -15,7 +15,7 @@ Farbsehen| x | x | x | x |
 ( I )  Farbsehen| x | x | x |  x |
 Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
-( I )  RGB-Farbsystem | x | x | x | o |
+( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
 ( I )  HSB-Farbsystem | x | o | o | o |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
@@ -41,14 +41,14 @@ Histogramme | x | x | x | x |
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
-( I )  Pixels per Inch| x | x | x |
+( I )  Pixels per Inch| x | x | x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
 ( I )  Druck | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | o  | o | x |
+( I )  Rasterwinkelung | x | x(verbesserungswürdig) | x | x |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
