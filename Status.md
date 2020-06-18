@@ -146,13 +146,13 @@ Environment-Mapping | x | x | x | x |
 Kubisches Environment-Mapping | x | x | x | x |
   <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
-Animationstechniken | x | x | x | x |
+Animationstechniken | x | x | x | o(neu) |
 ( I )  Animationstechniken | x |   |   |
-Interpolationsmethoden | x | x | x | x |
+Interpolationsmethoden | x | x | x | o(neu) |
 ( I )  Interpolationsmethoden | x | o | x |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
-Bones | x | x | x | x |
+Bones | x | x | x | o(neu) |
 ( I )  Bones | x | x | x |  |
 Partikelsysteme | x | x | x | x |
 ( I )  Partikelsysteme | x | o | x |
