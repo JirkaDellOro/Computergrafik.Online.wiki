@@ -134,11 +134,11 @@ Boolean Operation | x | x  |  x | x |
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
-Texturkoordinaten | x |  x | x  | x |
+Texturkoordinaten | x |  x | x  | (o)neu |
 UV-Mapping | x | x  | x  | x | x |
 ( I )  UV-Mapping | x | x | x  | x|
-Mip-Mapping | x | x | x | x |
-Bump-Mapping | x | x | x | x |
+Mip-Mapping | x | x | x | o(neu) |
+Bump-Mapping | x | x | x | o(neu) |
 Normal-Mapping | x | x | x | x |
 Displacement-Mapping | x | x | x | x |
 ( I )  Vergleich | x | x |  x | x
