@@ -4,8 +4,8 @@
 :--|:-:|:-:|:-:|:-:
 Einleitung  | x | x | x | x |
 Dezimalsystem | x | x | x | x |
-Binärsystem | x | x | x  | x |
-Hexadezimalsystem| x | x |  x | x |
+Binärsystem | x | x | x  | (o)Neu |
+Hexadezimalsystem| x | x |  x | (o)Neu |
 ( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x | x |
 Maßeinheiten für Datenmengen | x | x | x  | x |
@@ -39,8 +39,8 @@ Verschiedene Farbmischmodi | x | x | x | x |
 Histogramme | x | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
-Auflösung | x | x | x  | x |
-Pixels per Inch | x | x |  x | x |
+Auflösung | x | x | x  | (o)Neu |
+Pixels per Inch | x | x |  x | (o)Neu |
 ( I )  Pixels per Inch| x | x | x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
