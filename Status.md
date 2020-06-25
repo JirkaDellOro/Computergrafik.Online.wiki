@@ -150,9 +150,9 @@ Animationstechniken | x | x | x | o(neu) |
 ( I )  Animationstechniken | x |   |   |
 Interpolationsmethoden | x | x | x | o(neu) |
 ( I )  Interpolationsmethoden | x | o | x |
-Kinematikmethoden | x | x | x | x |
+Kinematikmethoden | x | x | x | o(neu) |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | o(neu) |
 ( I )  Bones | x | x | x |  |
-Partikelsysteme | x | x | x | x |
+Partikelsysteme | x | x | x | o(neu) |
 ( I )  Partikelsysteme | x | o | x |
