@@ -4,8 +4,8 @@
 :--|:-:|:-:|:-:|:-:
 Einleitung  | x | x | x | x |
 Dezimalsystem | x | x | x | x |
-Binärsystem | x | x | x  | (o)Neu |
-Hexadezimalsystem| x | x |  x | (o)Neu |
+Binärsystem | x | x | x  | x |
+Hexadezimalsystem| x | x |  x | x |
 ( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x | x |
 Maßeinheiten für Datenmengen | x | x | x  | x |
@@ -39,8 +39,8 @@ Verschiedene Farbmischmodi | x | x | x | x |
 Histogramme | x | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
-Auflösung | x | x | x  | (o)Neu |
-Pixels per Inch | x | x |  x | (o)Neu |
+Auflösung | x | x | x  | (o)Neu? |
+Pixels per Inch | x | x |  x | x |
 ( I )  Pixels per Inch| x | x | x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
@@ -65,18 +65,18 @@ Tipps & Tricks | x | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
-( I )  Aufbau von Vektoren| x | x | x | x(neu) |
+( I )  Aufbau von Vektoren| x | x | x | x |
 Unterschied zu Rastergrafiken | x | x | x | x |
-( I )  Unterschied zu Rastergrafiken | x | x | x | x(neu) |   
+( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
 ( I )  Kurven und Splines | x | o | x |  |
 Transformationen | x | x | x | x |
 Verkettung | x | x | x | x |
-( I )  Verkettung | x | x | x | x(neu) |
+( I )  Verkettung | x | x | x | x |
 Rasterung | x | x | x | x |
-( I )  Rasterung | x | x | x | x(neu) |
+( I )  Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
-( I )  Vektorisieren | x | x | x | x(neu) |
+( I )  Vektorisieren | x | x | x | x |
   <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
@@ -87,7 +87,7 @@ Hierarchie | x | x  | x | x |
 ( I )  Hierarchie | x  | x | x | o |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
-( I )  Lichtquellen-Typen | x |  o |   | |
+( I )  Lichtquellen-Typen | x |  o |   |  |
 Kamera | x |  o | x | o |
 ( I )  Kamera | x | o  |   | |
 Perspektivische Projektion | x | o  | x | o |
@@ -110,7 +110,7 @@ Einleitung | x  | x | x  | x |
 Vertex Shader | x | x |  x | x |
 ( I )  Vertex Shader | x | x | x | x |
 Geometry Shader | x |  x | x  | x |
-Pixel- / Fragment-Shader | x | o | x |   o |
+Pixel- / Fragment-Shader | x | o | x | o |
 Flat-Shading | x | x  | x  | x |
 Gouraud-Shading | x | x | x | x |
 Phong-Shading | x | x | x | x |
@@ -130,15 +130,15 @@ Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x | x | x |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x | x | x | x(neu)|
+( I )  Boolean Operation | x | x | x | x(neu)?|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
-Texturkoordinaten | x |  x | x  | (o)neu |
+Texturkoordinaten | x |  x | x  | (o)neu! |
 UV-Mapping | x | x  | x  | x | x |
-( I )  UV-Mapping | x | x | x  | x|
-Mip-Mapping | x | x | x | o(neu) |
-Bump-Mapping | x | x | x | o(neu) |
+( I )  UV-Mapping | x | x | x  | x |
+Mip-Mapping | x | x | x | x |
+Bump-Mapping | x | x | x | x |
 Normal-Mapping | x | x | x | x |
 Displacement-Mapping | x | x | x | x |
 ( I )  Vergleich | x | x |  x | x
@@ -146,13 +146,13 @@ Environment-Mapping | x | x | x | x |
 Kubisches Environment-Mapping | x | x | x | x |
   <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
-Animationstechniken | x | x | x | o(neu) |
+Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |   |   |
-Interpolationsmethoden | x | x | x | o(neu) |
-( I )  Interpolationsmethoden | x | o | x |
-Kinematikmethoden | x | x | x | o(neu) |
+Interpolationsmethoden | x | x | x | x |
+( I )  Interpolationsmethoden | x | x | x | o |
+Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | o(neu) |
-( I )  Bones | x | x | x |  |
+( I )  Bones | x | x | x | o |
 Partikelsysteme | x | x | x | o(neu) |
-( I )  Partikelsysteme | x | o | x |
+( I )  Partikelsysteme | x | o | x |  |
