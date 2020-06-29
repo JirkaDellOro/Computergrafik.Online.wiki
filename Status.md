@@ -152,7 +152,7 @@ Interpolationsmethoden | x | x | x | x |
 ( I )  Interpolationsmethoden | x | x | x | o |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
-Bones | x | x | x | o(neu) |
+Bones | x | x | x | x |
 ( I )  Bones | x | x | x | o |
-Partikelsysteme | x | x | x | o(neu) |
+Partikelsysteme | x | x | x | x |
 ( I )  Partikelsysteme | x | o | x |  |
