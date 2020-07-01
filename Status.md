@@ -66,12 +66,12 @@ Tipps & Tricks | x | x | x | x |
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
 ( I )  Aufbau von Vektoren| x | x | x | x |
-Unterschied zu Rastergrafiken | x | x | x | x |
+Unterschied zu Rastergrafiken | x | x | x | (o)neu |
 ( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
 ( I )  Kurven und Splines | x | o | x |  |
 Transformationen | x | x | x | x |
-Verkettung | x | x | x | x |
+Verkettung | x | x | x | (o)neu |
 ( I )  Verkettung | x | x | x | x |
 Rasterung | x | x | x | x |
 ( I )  Rasterung | x | x | x | x |
