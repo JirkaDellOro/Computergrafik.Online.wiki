@@ -88,7 +88,7 @@ Hierarchie | x | x  | x | x |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  o |   |  |
-Kamera | x |  o | x | o |
+Kamera | x |  x(neu) | x | o |
 ( I )  Kamera | x | o  |   | |
 Perspektivische Projektion | x | x  | x | o(neu) |
 Parallelprojektion | x | x  | x  | o(neu) |
@@ -104,18 +104,19 @@ Culling | x | x  |  x | x |
 Rasterisierung | x |  x | x  | x |
 z-Buffer | x |  x | x  | x |
 Raytracing | x |  x | x  | x |
+Volumengrafik | x | x(neu) | x | o |
 ( I )  Raytracing | x | x  | x | x |
   <b>10. Shader (Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
-Vertex Shader | x | x |  x | x |
+Vertex Shader | x | x(neu) |  x | o |
 ( I )  Vertex Shader | x | x | x | x |
-Geometry Shader | x |  x | x  | x |
-Pixel- / Fragment-Shader | x | o | x | o |
-Flat-Shading | x | x  | x  | x |
-Gouraud-Shading | x | x | x | x |
-Phong-Shading | x | x | x | x |
+Geometry Shader | x |  x(neu) | x  | o |
+Pixel- / Fragment-Shader | x | x(neu) | x | o |
+Flat-Shading | x | x(neu) | x  | o |
+Gouraud-Shading | x | x(neu) | x | o |
+Phong-Shading | x | x(neu) | x | o |
 ( I )  Vergleich der Shader (Claudia)| x | x | x | x |
-Toon-/Cell-Shading | x |  o | x | o |
+Toon-/Cell-Shading | x | o(neu) | x | o |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x |  x |  x | x |
