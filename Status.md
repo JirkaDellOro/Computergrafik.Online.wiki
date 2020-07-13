@@ -77,17 +77,17 @@ Rasterung | x | x | x | x |
 ( I )  Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | x | x | x |
-  <b>8. Szenenaufbau (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x | o |  | o |
 Transformationen | x | x | x | x |
-( I )  Transformationen| x | o |  | o |
+( I )  Transformationen| x | x | x | x |
 Hierarchie | x | x  | x | x |
 ( I )  Hierarchie | x  | x | x | x |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
-( I )  Lichtquellen-Typen | x |  o |   |  |
+( I )  Lichtquellen-Typen | x |  x |  x |  x |
 Kamera | x |  x(neu) | x | o |
 ( I )  Kamera | x | o  |   | |
 Perspektivische Projektion | x | x  | x | o(neu) |
@@ -145,10 +145,10 @@ Displacement-Mapping | x | x | x | x |
 ( I )  Vergleich | x | x |  x | x
 Environment-Mapping | x | x | x | x |
 Kubisches Environment-Mapping | x | x | x | x |
-  <b>13. Animation (Davide, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>13. Animation (Sarah, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
-( I )  Animationstechniken | x |   |   |
+( I )  Animationstechniken | x |  o |   |
 Interpolationsmethoden | x | x | x | x |
 ( I )  Interpolationsmethoden | x | x | x | x |
 Kinematikmethoden | x | x | x | x |
@@ -156,4 +156,4 @@ Kinematikmethoden | x | x | x | x |
 Bones | x | x | x | x |
 ( I )  Bones | x | x | x | x |
 Partikelsysteme | x | x | x | x |
-( I )  Partikelsysteme | x | o | x |  |
+( I )  Partikelsysteme | x | x | x | x |
