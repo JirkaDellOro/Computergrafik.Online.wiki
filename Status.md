@@ -84,7 +84,7 @@ Polygonnetze/Meshes| x | x | x | x |
 Transformationen | x | x | x | x |
 ( I )  Transformationen| x | o |  | o |
 Hierarchie | x | x  | x | x |
-( I )  Hierarchie | x  | x | x | o |
+( I )  Hierarchie | x  | x | x | x |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  o |   |  |
