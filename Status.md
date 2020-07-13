@@ -69,7 +69,7 @@ Aufbau von Vektoren | x | x | x | x |
 Unterschied zu Rastergrafiken | x | x | x | (o)neu |
 ( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
-( I )  Kurven und Splines | x | o | x |  |
+( I )  Kurven und Splines | x | x | x | o(neu) |
 Transformationen | x | x | x | x |
 Verkettung | x | x | x | (o)neu |
 ( I )  Verkettung | x | x | x | x |
@@ -150,10 +150,10 @@ Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |   |   |
 Interpolationsmethoden | x | x | x | x |
-( I )  Interpolationsmethoden | x | x | x | o |
+( I )  Interpolationsmethoden | x | x | x | x |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | x |
-( I )  Bones | x | x | x | o |
+( I )  Bones | x | x | x | x |
 Partikelsysteme | x | x | x | x |
 ( I )  Partikelsysteme | x | o | x |  |
