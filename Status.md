@@ -23,6 +23,7 @@ Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+Einleitung | x | x | x | (o)neu |
 Farbtiefe Graustufen | x | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | x | x | 
 Hexadezimaler Farbcode | x | x | x | x |
@@ -30,7 +31,7 @@ Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
 ( I )  Farbtiefe 16/24 Bit| x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
-Speicherbedarf | x | x | x | x |
+Speicherbedarf | x | x | x | o(neu) |
 ( I )  Speicherbedarf | x | x | x | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
