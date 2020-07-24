@@ -13,12 +13,12 @@ Maßeinheiten für Datenmengen | x | x | x  | (o)neu |
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
 ( I )  Farbsehen| x | x | x |  x |
-Additive Farbmischung | x | x | x | x |
+Additive Farbmischung | x | x | x | (o)neu |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
 ( I )  HSB-Farbsystem | x | o | o | o |
-YUV- und YCbCr-Farbsystem | x | x | x | x |
+YUV- und YCbCr-Farbsystem | x | x | x | (o)neu |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
@@ -45,7 +45,7 @@ Pixels per Inch | x | x |  x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
-Druckraster | x | x |  x | x |
+Druckraster | x | x |  x | (o) neu |
 ( I )  Druck | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung | x | x(!) | x | x |
@@ -55,7 +55,7 @@ Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
 ( I )  Farbtiefenreduktion | x | x  | x | x |
 RLE | x  | x | x  | x |
-LZW | x  | x | x  | x |
+LZW | x  | x | x  | (o)neu |
 Huffman-Kodierung | x | x  | x  | x |
 JPG | x  | x  | x  |  x |
 ( I )  JPG | x  | x | x | x |
