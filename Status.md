@@ -100,11 +100,11 @@ Modell-Transformation | x | x  | x  | x |
 Kamera-Transformation | x |  x | x  | x |
 Projektions-Transformation | x | x  | x  | x |
 ( I )  Projektions-Transformation | x |  x |  x | x |
-Clipping | x | x  |  x | x |
-Culling | x | x  |  x | x |
+Clipping | x | x  |  x | o(neu) |
+Culling | x | x  |  x | o(neu) |
 Rasterisierung | x |  x | x  | x |
 z-Buffer | x |  x | x  | x |
-Raytracing | x |  x | x  | x |
+Raytracing | x |  x | x  |  o(neu) |
 Volumengrafik | x | x(neu) | x | o |
 ( I )  Raytracing | x | x  | x | x |
   <b>10. Shader (Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
