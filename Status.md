@@ -12,7 +12,7 @@ Maßeinheiten für Datenmengen | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
-( I )  Farbsehen| x | x | x |  x |
+( I )  Farbsehen| x | x | x |  (o)neu |
 Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
@@ -21,7 +21,7 @@ HSB-Farbsystem | x | x | x | x | x |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
-LAB-Farbsystem | x | x | x | x |
+LAB-Farbsystem | x | x | x | (o)neu |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
