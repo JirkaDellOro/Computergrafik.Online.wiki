@@ -8,22 +8,22 @@ Binärsystem | x | x | x  | x |
 Hexadezimalsystem| x | x |  x | x |
 ( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x | x |
-Maßeinheiten für Datenmengen | x | x | x  | (o)neu |
+Maßeinheiten für Datenmengen | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
 ( I )  Farbsehen| x | x | x |  x |
-Additive Farbmischung | x | x | x | (o)neu |
+Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
 ( I )  HSB-Farbsystem | x | o | o | o |
-YUV- und YCbCr-Farbsystem | x | x | x | (o)neu |
+YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x | (o)neu |
+Einleitung | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | x | x | 
 Hexadezimaler Farbcode | x | x | x | x |
@@ -31,7 +31,7 @@ Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
 ( I )  Farbtiefe 16/24 Bit| x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
-Speicherbedarf | x | x | x | o(neu) |
+Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | x | x |
   <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
@@ -46,7 +46,7 @@ Pixels per Inch | x | x |  x | x |
 Monitorauflösung | x | x | x | x |
 ( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
-Druckraster | x | x |  x | (o) neu |
+Druckraster | x | x |  x | x |
 ( I )  Druck | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung | x | x(!) | x | x |
@@ -56,7 +56,7 @@ Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
 ( I )  Farbtiefenreduktion | x | x  | x | x |
 RLE | x  | x | x  | x |
-LZW | x  | x | x  | (o)neu |
+LZW | x  | x | x  | x |
 Huffman-Kodierung | x | x  | x  | x |
 JPG | x  | x  | x  |  x |
 ( I )  JPG | x  | x | x | x |
@@ -67,12 +67,12 @@ Tipps & Tricks | x | x | x | x |
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
 ( I )  Aufbau von Vektoren| x | x | x | x |
-Unterschied zu Rastergrafiken | x | x | x | (o)neu |
+Unterschied zu Rastergrafiken | x | x | x | x |
 ( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
 ( I )  Kurven und Splines | x | x | x | o(neu) |
 Transformationen | x | x | x | x |
-Verkettung | x | x | x | (o)neu |
+Verkettung | x | x | x | x |
 ( I )  Verkettung | x | x | x | x |
 Rasterung | x | x | x | x |
 ( I )  Rasterung | x | x | x | x |
@@ -91,8 +91,8 @@ Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  x |  x |  x |
 Kamera | x |  x(neu) | x | o |
 ( I )  Kamera | x | o  |   | |
-Perspektivische Projektion | x | x  | x | o(neu) |
-Parallelprojektion | x | x  | x  | o(neu) |
+Perspektivische Projektion | x | x  | x | x |
+Parallelprojektion | x | x  | x  | x |
 ( I )  Projektion| x | o | x |
   <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x  | x  | x |
