@@ -43,7 +43,7 @@ Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | (o)Neu? |
 Pixels per Inch | x | x |  x | x |
 ( I )  Pixels per Inch| x | x | x | x |
-Monitorauflösung | x | x | x | x |
+Monitorauflösung | x | x | x | (o)neu |
 ( I )  Monitorauflösung | x | x | x | x |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
