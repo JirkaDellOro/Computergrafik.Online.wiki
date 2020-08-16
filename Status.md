@@ -66,14 +66,14 @@ Tipps & Tricks | x | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
-( I )  Aufbau von Vektoren| x | x | x | x |
+( I )  Aufbau von Vektoren| x | x | x | (o)neu |
 Unterschied zu Rastergrafiken | x | x | x | x |
 ( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
 Kurven und Splines | x | x | x | x |
 ( I )  Kurven und Splines | x | x | x | o(neu) |
 Transformationen | x | x | x | x |
 Verkettung | x | x | x | x |
-( I )  Verkettung | x | x | x | x |
+( I )  Verkettung | x | x | x | (o)neu |
 Rasterung | x | x | x | x |
 ( I )  Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
@@ -151,7 +151,7 @@ Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |  o |   |
 Interpolationsmethoden | x | x | x | x |
-( I )  Interpolationsmethoden | x | x | x | x |
+( I )  Interpolationsmethoden | x | x | x | (o)neu |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | x |
