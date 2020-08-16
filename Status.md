@@ -79,7 +79,7 @@ Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | x | x | x |
   <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x | x |
+Einleitung | x | x | x | (o)neu |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x | o |  | o |
 Transformationen | x | x | x | x |
@@ -120,7 +120,7 @@ Phong-Shading | x | x(neu) | x | o |
 Toon-/Cell-Shading | x | o(neu) | x | o |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x |  x |  x | x |
+Einleitung | x |  x |  x | (o)neu |
 Grundformen | x | x  | x  | x |
 High- und Low-Poly-Modelle | x |  x | x | x |
 ( I )  High- und Low-Poly-Modelle | x | x | x | x |
