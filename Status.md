@@ -44,12 +44,12 @@ Auflösung | x | x | x  | (o)Neu? |
 Pixels per Inch | x | x |  x | x |
 ( I )  Pixels per Inch| x | x | x | x |
 Monitorauflösung | x | x | x | (o)neu |
-( I )  Monitorauflösung | x | x | x | x |
+( I )  Monitorauflösung | x | x | x | o(neu) |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
-( I )  Druck | x | x | x | x |
+( I )  Druck | x | x | x | o(neu) |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | x(!) | x | x |
+( I )  Rasterwinkelung | x | x | x | o(neu) |
   <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
@@ -110,29 +110,29 @@ Volumengrafik | x | x(neu) | x | o |
   <b>10. Shader (Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | x(neu) |  x | o |
-( I )  Vertex Shader | x | x | x | x |
+( I )  Vertex Shader | x | x | x | o(neu) |
 Geometry Shader | x |  x(neu) | x  | o |
 Pixel- / Fragment-Shader | x | x(neu) | x | o |
 Flat-Shading | x | x(neu) | x  | o |
 Gouraud-Shading | x | x(neu) | x | o |
 Phong-Shading | x | x(neu) | x | o |
-( I )  Vergleich der Shader (Claudia)| x | x | x | x |
+( I )  Vergleich der Shader (Claudia)| x | x | x | o(neu) |
 Toon-/Cell-Shading | x | o(neu) | x | o |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x |  x |  x | (o)neu |
 Grundformen | x | x  | x  | x |
 High- und Low-Poly-Modelle | x |  x | x | x |
-( I )  High- und Low-Poly-Modelle | x | x | x | x |
+( I )  High- und Low-Poly-Modelle | x | x | x | o(neu) |
 Extrudieren | x | x  |  x | x |
 Subdivision | x | x |  x | x |
-( I )  Subdivision | x | x | x | x |
+( I )  Subdivision | x | x | x | o(neu) |
 Lathe / Rotationskörper | x |  x |  x | o |
 Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
-( I )  Mirror-Modifier | x | x | x | x |
+( I )  Mirror-Modifier | x | x | x | o(neu) |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x | x | x | x(neu)?|
+( I )  Boolean Operation | x | x | x | o(neu)|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
