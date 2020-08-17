@@ -17,7 +17,7 @@ Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
-( I )  HSB-Farbsystem | x | o | o | o |
+( I )  HSB-Farbsystem | x | x | x | o |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
