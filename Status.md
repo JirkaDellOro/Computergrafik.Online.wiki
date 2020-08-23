@@ -29,7 +29,7 @@ Farbtiefe Graustufen | x | x | x | x |
 Hexadezimaler Farbcode | x | x | x | x |
 ( I )  Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
-( I )  Farbtiefe 16/24 Bit| x | x | x | x |
+( I )  Farbtiefe 16/24 Bit| x | x | x | neu(o) |
 Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | x | x |
