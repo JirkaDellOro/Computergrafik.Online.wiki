@@ -99,7 +99,7 @@ Einleitung | x | x  | x  | x |
 Modell-Transformation | x | x  | x  | x |
 Kamera-Transformation | x |  x | x  | x |
 Projektions-Transformation | x | x  | x  | x |
-( I )  Projektions-Transformation | x |  x |  x | neu(o) |
+( I )  Projektions-Transformation | x |  x |  x | x |
 Clipping | x | x  |  x | o(neu) |
 Culling | x | x  |  x | o(neu) |
 Rasterisierung | x |  x | x  | (o)neu |
