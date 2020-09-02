@@ -81,7 +81,7 @@ Vektorisieren| x | x |x | x |
   <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | (o)neu |
 Polygonnetze/Meshes| x | x | x | x |
-( I )  Polygonnetze/Meshes | x | o |  | o |
+( I )  Polygonnetze/Meshes | x | x | x | x |
 Transformationen | x | x | x | x |
 ( I )  Transformationen| x | x | x | x |
 Hierarchie | x | x  | x | x |
