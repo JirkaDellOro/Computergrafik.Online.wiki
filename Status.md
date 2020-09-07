@@ -91,8 +91,8 @@ Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  x |  x |  x |
 Kamera | x | x | x | x |
 ( I )  Kamera | x | x  | x | x |
-Perspektivische Projektion | x | x  | x | x |
-Parallelprojektion | x | x  | x  | x |
+Perspektivische Projektion (Hendrik) | x | x  | x | x |
+Parallelprojektion (Hendrik) | x | x  | x  | x |
 ( I )  Projektion| x | x | x |
   <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x  | x  | x |
