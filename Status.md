@@ -22,14 +22,14 @@ YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
-  <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>3. Rastergrafik und Farbtiefe (Berdan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | x | x | 
 Hexadezimaler Farbcode | x | x | x | x |
 ( I )  Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
-( I )  Farbtiefe 16/24 Bit| x | x | x | x |
+( I )  Farbtiefe 16/24 Bit (Sarah)| x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | x | x |
@@ -66,18 +66,18 @@ Tipps & Tricks | x | x | x | x |
   <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
-( I )  Aufbau von Vektoren| x | x | x | x |
+( I )  Aufbau von Vektoren (Sarah)| x | x | x | x |
 Unterschied zu Rastergrafiken (Hendrik) | x | x | x | x |
-( I )  Unterschied zu Rastergrafiken | x | x | x | x |   
+( I )  Unterschied zu Rastergrafiken (Sarah)| x | x | x | x |   
 Kurven und Splines | x | x | x | x |
-( I )  Kurven und Splines | x | x | x | x |
+( I )  Kurven und Splines (Sarah)| x | x | x | x |
 Transformationen | x | x | x | x |
 Verkettung (Hendrik) | x | x | x | x |
-( I )  Verkettung | x | x | x | x |
+( I )  Verkettung (Sarah)| x | x | x | x |
 Rasterung | x | x | x | x |
-( I )  Rasterung | x | x | x | x |
+( I )  Rasterung (Sarah)| x | x | x | x |
 Vektorisieren| x | x |x | x |
-( I )  Vektorisieren | x | x | x | x |
+( I )  Vektorisieren (Sarah)| x | x | x | x |
   <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung (Hendrik) | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
@@ -85,7 +85,7 @@ Polygonnetze/Meshes| x | x | x | x |
 Transformationen | x | x | x | x |
 ( I )  Transformationen| x | x | x | x |
 Hierarchie | x | x  | x | x |
-( I )  Hierarchie | x  | x | x | x |
+( I )  Hierarchie (Sarah)| x  | x | x | x |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  x |  x |  x |
@@ -151,10 +151,10 @@ Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x | x | x | x |
 Interpolationsmethoden | x | x | x | x |
-( I )  Interpolationsmethoden | x | x | x | x | 
+( I )  Interpolationsmethoden (Sarah)| x | x | x | x | 
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | x |
-( I )  Bones | x | x | x | x |
+( I )  Bones (Sarah)| x | x | x | x |
 Partikelsysteme | x | x | x | x |
 ( I )  Partikelsysteme | x | x | x | x |
