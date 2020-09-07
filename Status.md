@@ -120,32 +120,32 @@ Phong-Shading | x | x(neu) | x | o |
 Toon-/Cell-Shading | x | o(neu) | x | o |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x |  x |  x | (o)neu |
-Grundformen | x | x  | x  | x |
-High- und Low-Poly-Modelle | x |  x | x | x |
+Einleitung (Hendrik) | x |  x |  x | x |
+Grundformen (Hendrik) | x | x  | x  | x |
+High- und Low-Poly-Modelle (Hendrik) | x |  x | x | x |
 ( I )  High- und Low-Poly-Modelle | x | x | x | o(neu) |
-Extrudieren | x | x  |  x | x |
-Subdivision | x | x |  x | x |
+Extrudieren (Hendrik) | x | x  |  x | x |
+Subdivision (Hendrik) | x | x |  x | x |
 ( I )  Subdivision | x | x | x | o(neu) |
-Lathe / Rotationskörper | x |  x |  x | o |
-Sculpting | x |  x |  x | x |
-Mirror-Modifier | x |  x |  x | x |
+Lathe / Rotationskörper (Hendrik) | x |  x |  x | o |
+Sculpting (Hendrik) | x |  x |  x | x |
+Mirror-Modifier (Hendrik) | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x | x | o(neu) |
-Boolean Operation | x | x  |  x | x |
+Boolean Operation (Hendrik) | x | x  |  x | x |
 ( I )  Boolean Operation | x | x | x | o(neu)|
   <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
-Texturkoordinaten | x |  x | x  | x |
-UV-Mapping | x | x  | x  | x | x |
+Texturkoordinaten (Hendrik) | x |  x | x  | x |
+UV-Mapping (Hendrik) | x | x  | x  | x | x |
 ( I )  UV-Mapping | x | x | x  | x |
-Mip-Mapping | x | x | x | x |
-Bump-Mapping | x | x | x | x |
-Normal-Mapping | x | x | x | x |
-Displacement-Mapping | x | x | x | x |
+Mip-Mapping (Hendrik) | x | x | x | x |
+Bump-Mapping (Hendrik) | x | x | x | x |
+Normal-Mapping (Hendrik)| x | x | x | x |
+Displacement-Mapping (Hendrik) | x | x | x | x |
 ( I )  Vergleich | x | x |  x | x
-Environment-Mapping | x | x | x | x |
-Kubisches Environment-Mapping | x | x | x | x |
+Environment-Mapping (Hendrik) | x | x | x | x |
+Kubisches Environment-Mapping (Hendrik) | x | x | x | x |
   <b>13. Animation (Sarah, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
 Animationstechniken (Hendrik) | x | x | x | x |
