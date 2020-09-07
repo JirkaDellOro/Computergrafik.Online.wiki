@@ -11,17 +11,17 @@ Bits und Bytes | x | x |  x | x |
 Maßeinheiten für Datenmengen (Hendrik) | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
-Farbsehen| x | x | x | x |
+Farbsehen (Hendrik)| x | x | x | x |
 ( I )  Farbsehen| x | x | x |  (o)neu |
-Additive Farbmischung | x | x | x | x |
+Additive Farbmischung (Hendrik) | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
 ( I )  HSB-Farbsystem | x | x | x | o |
-YUV- und YCbCr-Farbsystem | x | x | x | x |
+YUV- und YCbCr-Farbsystem (Hendrik)| x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
-LAB-Farbsystem | x | x | x | (o)neu |
+LAB-Farbsystem (Hendrik)| x | x | x | x |
   <b>3. Rastergrafik und Farbtiefe (Berdan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung (Hendrik) | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
