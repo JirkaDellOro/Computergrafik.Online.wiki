@@ -148,13 +148,13 @@ Environment-Mapping | x | x | x | x |
 Kubisches Environment-Mapping | x | x | x | x |
   <b>13. Animation (Sarah, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x |  x |
-Animationstechniken | x | x | x | x |
+Animationstechniken (Hendrik) | x | x | x | x |
 ( I )  Animationstechniken | x |  o |   |
-Interpolationsmethoden | x | x | x | x |
+Interpolationsmethoden (Hendrik) | x | x | x | x |
 ( I )  Interpolationsmethoden (Sarah)| x | x | x | x |
-Kinematikmethoden | x | x | x | x |
+Kinematikmethoden (Hendrik)| x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
-Bones | x | x | x | x |
+Bones (Hendrik)| x | x | x | x |
 ( I )  Bones (Sarah)| x | x | x | x |
-Partikelsysteme | x | x | x | x |
+Partikelsysteme (Hendrik) | x | x | x | x |
 ( I )  Partikelsysteme (Daniel, Sarah nur Prototyp)| x | x | x | x |
