@@ -40,13 +40,13 @@ Verschiedene Farbmischmodi | x | x | x | x |
 Histogramme | x | x | x | x |
   <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
-Auflösung | x | x | x  | (o)Neu? |
-Pixels per Inch | x | x |  x | x |
+Auflösung (Hendrik) | x | x | x  | x |
+Pixels per Inch (Hendrik) | x | x |  x | x |
 ( I )  Pixels per Inch| x | x | x | x |
-Monitorauflösung | x | x | x | (o)neu |
+Monitorauflösung (Hendrik) | x | x | x | x|
 ( I )  Monitorauflösung | x | x | x | o(neu) |
 Drucktechnik | x | x | x  | x |
-Druckraster | x | x |  x | x |
+Druckraster (Hendrik) | x | x |  x | x |
 ( I )  Druck | x | x | x | o(neu) |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung | x | x | x | o(neu) |
@@ -56,7 +56,7 @@ Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
 ( I )  Farbtiefenreduktion | x | x  | x | x |
 RLE | x  | x | x  | x |
-LZW | x  | x | x  | x |
+LZW (Hendrik)| x  | x | x  | x |
 Huffman-Kodierung | x | x  | x  | x |
 JPG | x  | x  | x  |  x |
 ( I )  JPG | x  | x | x | x |
