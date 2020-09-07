@@ -17,7 +17,7 @@ Additive Farbmischung | x | x | x | x |
 RGB-Farbsystem | x | x | x | x | x |
 ( I )  RGB-Farbsystem | x | x | x | x |
 HSB-Farbsystem | x | x | x | x | x |
-( I )  HSB-Farbsystem | x | x | x | x |
+( I )  HSB-Farbsystem (Claudia) | x | x | x | x |
 YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
@@ -38,28 +38,28 @@ Einleitung | x | x | x | x |
 Verschiedene Farbmischmodi | x | x | x | x |
 ( I )  Verschiedene Farbmischmodi | x | x  | x | x |
 Histogramme | x | x | x | x |
-  <b>5. Auflösung und Ausgabe (Melanie)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>5. Auflösung und Ausgabe (Melanie, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
-( I )  Pixels per Inch| x | x | x | x |
+( I )  Pixels per Inch (Claudia) | x | x | x | x |
 Monitorauflösung | x | x | x | x |
-( I )  Monitorauflösung | x | x | x | x |
+( I )  Monitorauflösung (Claudia) | x | x | x | x |
 Drucktechnik | x | x | x  | x |
 Druckraster | x | x |  x | x |
-( I )  Druck | x | x | x | x |
+( I )  Druck (Claudia) | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
-( I )  Rasterwinkelung | x | x | x | x |
-  <b>6. Bilddatenreduktion (Steven)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+( I )  Rasterwinkelung (Claudia) | x | x | x | x |
+  <b>6. Bilddatenreduktion (Steven, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
-( I )  Farbtiefenreduktion | x | x  | x | x |
+( I )  Farbtiefenreduktion (Claudia) | x | x  | x | x |
 RLE | x  | x | x  | x |
 LZW | x  | x | x  | x |
 Huffman-Kodierung | x | x  | x  | x |
 JPG | x  | x  | x  |  x |
-( I )  JPG | x  | x | x | x |
+( I )  JPG (Claudia) | x  | x | x | x |
 GIF | x  | x  | x  | x |
 PNG | x  | x  | x  | x |
 Tipps & Tricks | x | x | x | x |
@@ -107,32 +107,32 @@ z-Buffer | x |  x | x  | x |
 Raytracing (Hendrik) | x |  x | x  |  x |
 Volumengrafik | x | x | x | x |
 ( I )  Raytracing | x | x  | x | x |
-  <b>10. Shader (Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>10. Shader (Kevin, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x  | x | x  | x |
 Vertex Shader | x | x |  x | x |
-( I )  Vertex Shader | x | x | x | x |
+( I )  Vertex Shader (Claudia) | x | x | x | x |
 Geometry Shader | x |  x | x  | x |
 Pixel- / Fragment-Shader | x | x | x | x |
 Flat-Shading | x | x | x  | x |
 Gouraud-Shading | x | x | x | x |
 Phong-Shading | x | x | x | x |
-( I )  Vergleich der Shader (Claudia)| x | x | x | x |
+( I )  Vergleich der Shader (Claudia) | x | x | x | x |
 Toon-/Cell-Shading | x | x | x | x |
 Programmierung eines Shaders | x | x | x  | x |
   <b>11. Modellierung (Benedikt, Claudia, Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x |  x |  x | x |
 Grundformen | x | x  | x  | x |
 High- und Low-Poly-Modelle | x |  x | x | x |
-( I )  High- und Low-Poly-Modelle | x | x | x | x |
+( I )  High- und Low-Poly-Modelle (Claudia) | x | x | x | x |
 Extrudieren | x | x  |  x | x |
 Subdivision | x | x |  x | x |
-( I )  Subdivision | x | x | x | x |
+( I )  Subdivision (Claudia) | x | x | x | x |
 Lathe / Rotationskörper | x |  x |  x | x |
 Sculpting | x |  x |  x | x |
 Mirror-Modifier | x |  x |  x | x |
-( I )  Mirror-Modifier | x | x | x | x |
+( I )  Mirror-Modifier (Claudia) | x | x | x | x |
 Boolean Operation | x | x  |  x | x |
-( I )  Boolean Operation | x | x | x | x |
+( I )  Boolean Operation (Claudia) | x | x | x | x |
   <b>12. Texturen (Lisa , Hendrik, Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
