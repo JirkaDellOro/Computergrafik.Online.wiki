@@ -94,7 +94,7 @@ Kamera | x | x | x | x |
 Perspektivische Projektion (Hendrik) | x | x  | x | x |
 Parallelprojektion (Hendrik) | x | x  | x  | x |
 ( I )  Projektion| x | x | x |
-  <b>9. Rendering (Berdan, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>9. Rendering (Berdan, Kevin, Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x  | x  | x |
 Modell-Transformation | x | x  | x  | x |
 Kamera-Transformation | x |  x | x  | x |
@@ -133,7 +133,7 @@ Mirror-Modifier | x |  x |  x | x |
 ( I )  Mirror-Modifier | x | x | x | x |
 Boolean Operation | x | x  |  x | x |
 ( I )  Boolean Operation | x | x | x | x |
-  <b>12. Texturen (Lisa , Hendrik)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>12. Texturen (Lisa , Hendrik, Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 ( I )  Einleitung | x | x |  x | x
 Texturkoordinaten | x |  x | x  | x |
