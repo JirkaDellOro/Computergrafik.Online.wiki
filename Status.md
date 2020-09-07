@@ -33,7 +33,7 @@ Farbtiefe 16/24 Bit | x | x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | x | x |
-  <b>4. Farbmischmodi (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>4. Farbmischmodi (Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Verschiedene Farbmischmodi | x | x | x | x |
 ( I )  Verschiedene Farbmischmodi | x | x  | x | x |
