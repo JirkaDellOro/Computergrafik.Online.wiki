@@ -79,7 +79,7 @@ Rasterung | x | x | x | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren | x | x | x | x |
   <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
-Einleitung | x | x | x | x |
+Einleitung (Hendrik) | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x | x | x | x |
 Transformationen | x | x | x | x |
