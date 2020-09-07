@@ -4,11 +4,11 @@
 :--|:-:|:-:|:-:|:-:
 Einleitung  | x | x | x | x |
 Dezimalsystem | x | x | x | x |
-Binärsystem | x | x | x  | x |
-Hexadezimalsystem| x | x |  x | x |
+Binärsystem (Hendrik) | x | x | x  | x |
+Hexadezimalsystem (Hendrik)| x | x |  x | x |
 ( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x | x |
-Maßeinheiten für Datenmengen | x | x | x  | x |
+Maßeinheiten für Datenmengen (Hendrik) | x | x | x  | x |
   <b>2. Farbsysteme (Lisa, Daniel)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
