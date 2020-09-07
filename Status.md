@@ -29,7 +29,7 @@ Farbtiefe Graustufen | x | x | x | x |
 Hexadezimaler Farbcode | x | x | x | x |
 ( I )  Hexadezimaler Farbcode | x | x | x | x |
 Farbtiefe 16/24 Bit | x | x | x | x | x |
-( I )  Farbtiefe 16/24 Bit| x | x | x | x |
+( I )  Farbtiefe 16/24 Bit (Sarah)| x | x | x | x |
 Indizierte Farben| x | x | x | x | x |
 Speicherbedarf | x | x | x | x |
 ( I )  Speicherbedarf | x | x | x | x |
@@ -63,7 +63,7 @@ JPG | x  | x  | x  |  x |
 GIF | x  | x  | x  | x |
 PNG | x  | x  | x  | x |
 Tipps & Tricks | x | x | x | x |
-  <b>7. Vektorgrafik (Davide, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>7. Vektorgrafik (Davide, Sarah(Alle Interaktionen), Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Aufbau von Vektoren | x | x | x | x |
 ( I )  Aufbau von Vektoren| x | x | x | x |
@@ -85,7 +85,7 @@ Polygonnetze/Meshes| x | x | x | x |
 Transformationen | x | x | x | x |
 ( I )  Transformationen| x | x | x | x |
 Hierarchie | x | x  | x | x |
-( I )  Hierarchie | x  | x | x | x |
+( I )  Hierarchie (Sarah) | x  | x | x | x |
 Farbe und Licht | x | x  | x| x |
 Lichtquellen-Typen | x | x  | x | x |
 ( I )  Lichtquellen-Typen | x |  x |  x |  x |
@@ -99,7 +99,7 @@ Einleitung | x | x  | x  | x |
 Modell-Transformation | x | x  | x  | x |
 Kamera-Transformation | x |  x | x  | x |
 Projektions-Transformation | x | x  | x  | x |
-( I )  Projektions-Transformation | x |  x |  x | x |
+( I )  Projektions-Transformation (Sarah) | x |  x |  x | x |
 Clipping | x | x  |  x | o(neu) |
 Culling | x | x  |  x | o(neu) |
 Rasterisierung | x |  x | x  | (o)neu |
@@ -151,10 +151,10 @@ Einleitung | x | x | x |  x |
 Animationstechniken | x | x | x | x |
 ( I )  Animationstechniken | x |  o |   |
 Interpolationsmethoden | x | x | x | x |
-( I )  Interpolationsmethoden | x | x | x | x |
+( I )  Interpolationsmethoden (Sarah)| x | x | x | x |
 Kinematikmethoden | x | x | x | x |
 ( I )  Kinematikmethoden | x |   |   |
 Bones | x | x | x | x |
-( I )  Bones | x | x | x | x |
+( I )  Bones (Sarah)| x | x | x | x |
 Partikelsysteme | x | x | x | x |
-( I )  Partikelsysteme | x | x | x | x |
+( I )  Partikelsysteme (Daniel, Sarah nur Prototyp)| x | x | x | x |
