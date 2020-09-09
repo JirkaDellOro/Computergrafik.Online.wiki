@@ -22,7 +22,7 @@ YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
-  <b>3. Rastergrafik und Farbtiefe (Berdan, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>3. Rastergrafik und Farbtiefe (Berdan, Sarah, Kevin, Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | x | x | 
@@ -50,7 +50,7 @@ Druckraster | x | x |  x | x |
 ( I )  Druck (Claudia) | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung (Claudia) | x | x | x | x |
-  <b>6. Bilddatenreduktion (Steven, Claudia, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>6. Bilddatenreduktion (Steven, Claudia, Kevin, Stefan)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
