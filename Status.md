@@ -1,6 +1,6 @@
 **Legende:** o = in Arbeit, x = fertig
 
-<b>1. Bits und Bytes (Benedikt)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+<b>1. Bits und Bytes (Benedikt, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 :--|:-:|:-:|:-:|:-:
 Einleitung  | x | x | x | x |
 Dezimalsystem | x | x | x | x |
@@ -9,7 +9,7 @@ Hexadezimalsystem| x | x |  x | x |
 ( I )  Zahlensysteme | x | x | x | x |
 Bits und Bytes | x | x |  x | x |
 Maßeinheiten für Datenmengen | x | x | x  | x |
-  <b>2. Farbsysteme (Lisa, Daniel, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>2. Farbsysteme (Lisa, Daniel, Claudia, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbsehen| x | x | x | x |
 ( I )  Farbsehen| x | x | x | x |
@@ -22,7 +22,7 @@ YUV- und YCbCr-Farbsystem | x | x | x | x |
 Subtraktive Farbmischung (CMY) | x | x | x | x |
 CMYK-Farbsystem | x | x | x | x |
 LAB-Farbsystem | x | x | x | x |
-  <b>3. Rastergrafik und Farbtiefe (Berdan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>3. Rastergrafik und Farbtiefe (Berdan, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Farbtiefe Graustufen | x | x | x | x |
 ( I ) Farbtiefe Graustufen | x | x | x | x | 
@@ -38,7 +38,7 @@ Einleitung | x | x | x | x |
 Verschiedene Farbmischmodi | x | x | x | x |
 ( I )  Verschiedene Farbmischmodi | x | x  | x | x |
 Histogramme | x | x | x | x |
-  <b>5. Auflösung und Ausgabe (Melanie, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>5. Auflösung und Ausgabe (Melanie, Claudia, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x  | x |
 Auflösung | x | x | x  | x |
 Pixels per Inch | x | x |  x | x |
@@ -50,7 +50,7 @@ Druckraster | x | x |  x | x |
 ( I )  Druck (Claudia) | x | x | x | x |
 Rasterwinkelung | x  | x | x | x |
 ( I )  Rasterwinkelung (Claudia) | x | x | x | x |
-  <b>6. Bilddatenreduktion (Steven, Claudia)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>6. Bilddatenreduktion (Steven, Claudia, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung | x | x | x | x |
 Skalieren und Beschneiden | x | x | x | x |
 Farbtiefenreduktion | x | x  | x  | x |
@@ -78,7 +78,7 @@ Rasterung | x | x | x | x |
 ( I )  Rasterung (Sarah)| x | x | x | x |
 Vektorisieren| x | x |x | x |
 ( I )  Vektorisieren (Sarah)| x | x | x | x |
-  <b>8. Szenenaufbau (Daniel, Stefan, Sarah)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
+  <b>8. Szenenaufbau (Daniel, Stefan, Sarah, Kevin)|<b>Drehbuch|<b>Produktion|<b>Sprache|<b>Implementierung
 Einleitung (Hendrik) | x | x | x | x |
 Polygonnetze/Meshes| x | x | x | x |
 ( I )  Polygonnetze/Meshes | x | x | x | x |
